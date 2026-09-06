@@ -1,0 +1,13 @@
+# ROMs and local analysis artifacts
+Tatsujin*.md
+*.bin
+*.gen
+*.smd
+*.rom
+*.wav
+*.png
+*.dll
+*.state
+.analysis-deps/
+__pycache__/
+output/

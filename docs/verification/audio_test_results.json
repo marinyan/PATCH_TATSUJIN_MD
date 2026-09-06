@@ -1,0 +1,224 @@
+{
+  "revision": "v3-four-variants",
+  "method": "Controlled sound commands; compare all Z80 sound workspace bytes 1D02..1F6A after each of 600 accepted driver ticks; PCM captured independently.",
+  "comparisons": [
+    {
+      "file": "output/Tatsujin_MusicOnly_BombPauseFix.md",
+      "region": "ntsc-j",
+      "commands": 4,
+      "all_sequence_states_match_original_pal": true,
+      "command_1_seconds": 12.01547124005984,
+      "command_1_frames": 720,
+      "pcm_nonzero": true
+    },
+    {
+      "file": "output/Tatsujin_MusicOnly_BombPauseFix.md",
+      "region": "ntsc-u",
+      "commands": 39,
+      "all_sequence_states_match_original_pal": true,
+      "command_1_seconds": 12.01547124005984,
+      "command_1_frames": 720,
+      "pcm_nonzero": true
+    },
+    {
+      "file": "output/Tatsujin_MusicOnly_BombPauseFix.md",
+      "region": "pal",
+      "commands": 4,
+      "all_sequence_states_match_original_pal": true,
+      "command_1_seconds": 12.072080172885114,
+      "command_1_frames": 600,
+      "pcm_nonzero": true
+    },
+    {
+      "file": "output/Tatsujin_MusicOnly.md",
+      "region": "ntsc-j",
+      "commands": 4,
+      "all_sequence_states_match_original_pal": true,
+      "command_1_seconds": 12.01547124005984,
+      "command_1_frames": 720,
+      "pcm_nonzero": true
+    },
+    {
+      "file": "output/Tatsujin_MusicOnly.md",
+      "region": "ntsc-u",
+      "commands": 39,
+      "all_sequence_states_match_original_pal": true,
+      "command_1_seconds": 12.01547124005984,
+      "command_1_frames": 720,
+      "pcm_nonzero": true
+    },
+    {
+      "file": "output/Tatsujin_MusicOnly.md",
+      "region": "pal",
+      "commands": 4,
+      "all_sequence_states_match_original_pal": true,
+      "command_1_seconds": 12.072080172885114,
+      "command_1_frames": 600,
+      "pcm_nonzero": true
+    },
+    {
+      "file": "Tatsujin.md",
+      "region": "ntsc-u",
+      "commands": 4,
+      "all_sequence_states_match_original_pal": true,
+      "command_1_seconds": 10.012892700049866,
+      "command_1_frames": 600,
+      "pcm_nonzero": true
+    },
+    {
+      "file": "output/Tatsujin_PAL-speed_BombPauseFix.md",
+      "region": "ntsc-j",
+      "commands": 4,
+      "all_sequence_states_match_original_pal": true,
+      "command_1_seconds": 12.01547124005984,
+      "command_1_frames": 720,
+      "pcm_nonzero": true
+    },
+    {
+      "file": "output/Tatsujin_PAL-speed_BombPauseFix.md",
+      "region": "ntsc-u",
+      "commands": 4,
+      "all_sequence_states_match_original_pal": true,
+      "command_1_seconds": 12.01547124005984,
+      "command_1_frames": 720,
+      "pcm_nonzero": true
+    },
+    {
+      "file": "output/Tatsujin_PAL-speed_BombPauseFix.md",
+      "region": "pal",
+      "commands": 4,
+      "all_sequence_states_match_original_pal": true,
+      "command_1_seconds": 12.072080172885114,
+      "command_1_frames": 600,
+      "pcm_nonzero": true
+    },
+    {
+      "file": "output/Tatsujin_PAL-speed.md",
+      "region": "ntsc-j",
+      "commands": 4,
+      "all_sequence_states_match_original_pal": true,
+      "command_1_seconds": 12.01547124005984,
+      "command_1_frames": 720,
+      "pcm_nonzero": true
+    },
+    {
+      "file": "output/Tatsujin_PAL-speed.md",
+      "region": "ntsc-u",
+      "commands": 39,
+      "all_sequence_states_match_original_pal": true,
+      "command_1_seconds": 12.01547124005984,
+      "command_1_frames": 720,
+      "pcm_nonzero": true
+    },
+    {
+      "file": "output/Tatsujin_PAL-speed.md",
+      "region": "pal",
+      "commands": 4,
+      "all_sequence_states_match_original_pal": true,
+      "command_1_seconds": 12.072080172885114,
+      "command_1_frames": 600,
+      "pcm_nonzero": true
+    },
+    {
+      "file": "Tatsujin.md",
+      "region": "pal",
+      "commands": 39,
+      "all_sequence_states_match_original_pal": true,
+      "command_1_seconds": 12.072080172885114,
+      "command_1_frames": 600,
+      "pcm_nonzero": true
+    }
+  ],
+  "pause": [
+    {
+      "file": "output/Tatsujin_MusicOnly.md",
+      "region": "pal",
+      "active_channels_before": 4,
+      "while_paused": 0,
+      "after_resume": 3
+    },
+    {
+      "file": "output/Tatsujin_MusicOnly.md",
+      "region": "ntsc-u",
+      "active_channels_before": 4,
+      "while_paused": 0,
+      "after_resume": 3
+    },
+    {
+      "file": "output/Tatsujin_MusicOnly.md",
+      "region": "ntsc-j",
+      "active_channels_before": 4,
+      "while_paused": 0,
+      "after_resume": 3
+    },
+    {
+      "file": "output/Tatsujin_MusicOnly_BombPauseFix.md",
+      "region": "pal",
+      "active_channels_before": 4,
+      "while_paused": 0,
+      "after_resume": 3
+    },
+    {
+      "file": "output/Tatsujin_MusicOnly_BombPauseFix.md",
+      "region": "ntsc-u",
+      "active_channels_before": 4,
+      "while_paused": 0,
+      "after_resume": 3
+    },
+    {
+      "file": "output/Tatsujin_MusicOnly_BombPauseFix.md",
+      "region": "ntsc-j",
+      "active_channels_before": 4,
+      "while_paused": 0,
+      "after_resume": 3
+    },
+    {
+      "file": "output/Tatsujin_PAL-speed.md",
+      "region": "pal",
+      "active_channels_before": 4,
+      "while_paused": 0,
+      "after_resume": 3
+    },
+    {
+      "file": "output/Tatsujin_PAL-speed.md",
+      "region": "ntsc-u",
+      "active_channels_before": 4,
+      "while_paused": 0,
+      "after_resume": 3
+    },
+    {
+      "file": "output/Tatsujin_PAL-speed.md",
+      "region": "ntsc-j",
+      "active_channels_before": 4,
+      "while_paused": 0,
+      "after_resume": 3
+    },
+    {
+      "file": "output/Tatsujin_PAL-speed_BombPauseFix.md",
+      "region": "pal",
+      "active_channels_before": 4,
+      "while_paused": 0,
+      "after_resume": 3
+    },
+    {
+      "file": "output/Tatsujin_PAL-speed_BombPauseFix.md",
+      "region": "ntsc-u",
+      "active_channels_before": 4,
+      "while_paused": 0,
+      "after_resume": 3
+    },
+    {
+      "file": "output/Tatsujin_PAL-speed_BombPauseFix.md",
+      "region": "ntsc-j",
+      "active_channels_before": 4,
+      "while_paused": 0,
+      "after_resume": 3
+    }
+  ],
+  "rom_sha256": {
+    "Tatsujin_MusicOnly.md": "241914b029d059b73d8e92050525a637606e7f6bd0228b9f15ac6da8c8e8d063",
+    "Tatsujin_MusicOnly_BombPauseFix.md": "f3c0d27013db9869f71e6724d1c0a0c49844a66ebe25fe80ca4db9717ce135ef",
+    "Tatsujin_PAL-speed.md": "34666edfc604d2d8aac31d3af94b9547a98ae2d363da7aeb3c0bd3189f74a9aa",
+    "Tatsujin_PAL-speed_BombPauseFix.md": "7e911f35cbbe6207202ad6f96038030c66b7981af8f8414db3e1cd28fdf195c5"
+  }
+}

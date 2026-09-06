@@ -1,0 +1,1361 @@
+{
+  "core_sha256": "f99759ecb5cb39a16698434a532f0b950fdc6241d6ae30bdbf776ce0d3352756",
+  "timing": [
+    {
+      "file": "Tatsujin.md",
+      "region": "pal",
+      "fps": 49.7014591857706,
+      "updates_per_120_frames": 120,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "c28fabe785f5db2985705725d76b7d18de7c3d0624a9f1a8c33d13fe8fa1f82b",
+          "video": "719947525e64f81bd1b8c8fd6dc3a4b3afc39c6a27d843e04abcae6dafc1de38",
+          "state": {
+            "frame": 500,
+            "mode": 2,
+            "flags": "0x84",
+            "ticks": 397,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 10,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 800,
+          "ram": "ba3cb22638d836ba5a2e4dfe333a6e28dcb4ac02ac2a088d068bb428f4d8694c",
+          "video": "d9ffad67457802745d5225ce0001a4bc94ff8b71d6a424fdeba6ff4c8c47deed",
+          "state": {
+            "frame": 800,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 84,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 1200,
+          "ram": "63bc6b5198231dc37f73b405d6410f9d42c837b5bc1ec0683fce2af5741ab746",
+          "video": "25924ef98a77d7d48f2d3827634b547501cf94e9684eb83ad7f2b597c64251e3",
+          "state": {
+            "frame": 1200,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 484,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 2400,
+          "ram": "9fe033ff1ae54fd901e15a9694ed40375ae1bd74b1946f8d28e7ebfdc40464ee",
+          "video": "740c714c23fb538ffcbad7d313bfabb939de2f57329d165df7afb32ccae1ed87",
+          "state": {
+            "frame": 2400,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 1684,
+            "bomb": "0x0",
+            "bombtime": 48,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 5000,
+          "ram": "9a1fc6582f3f3bbd551628816b54a631bf08e363f210f5a74560125d9fb489cf",
+          "video": "3a1e71617180a9af13f12f1d923fd4e8eb4694d65cb5b6fb96796a88f9b53c60",
+          "state": {
+            "frame": 5000,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 461,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        }
+      ]
+    },
+    {
+      "file": "Tatsujin.md",
+      "region": "ntsc-u",
+      "fps": 59.92274340431231,
+      "updates_per_120_frames": 120,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "b2f4a4cb78f18c1dd3328295e95ddf3289a6fadba761c5f01c76f6d4bc904170",
+          "video": "719947525e64f81bd1b8c8fd6dc3a4b3afc39c6a27d843e04abcae6dafc1de38",
+          "state": {
+            "frame": 500,
+            "mode": 2,
+            "flags": "0x84",
+            "ticks": 394,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 10,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 800,
+          "ram": "1d8114850f26dcd8d4f57a17580df0300958b7f5404ad4a4057da9671df386ac",
+          "video": "6f5251f06e120097368af24daad14396738466c473d536d76190ec2457a0c93f",
+          "state": {
+            "frame": 800,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 79,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 1200,
+          "ram": "cd29c27f868b862ed3f7841ef4b6c685a6dddf52d9d843382f3fa0d6ca6b7663",
+          "video": "55518ed2f82dd14083936e8f5f0c971de69fc610237feb32f9e896349be48391",
+          "state": {
+            "frame": 1200,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 479,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 2400,
+          "ram": "0792326157896b5f6700cd1ad78abe18698d14cacd924f050869a21e24b507c1",
+          "video": "bd4a80068c349cfd01b33dec5fd959f5373978f809f0a1bfbfd9b86d03af9fcc",
+          "state": {
+            "frame": 2400,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 1679,
+            "bomb": "0x0",
+            "bombtime": 48,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 5000,
+          "ram": "fe32ae890c36fd5f53acc4ab6153cbc069477f9d1a1255aa0ed97763828da3a3",
+          "video": "2ebe8d874eb7833bf7866b5312f1a63465aeb6de17777cd80de68e8bef671c7c",
+          "state": {
+            "frame": 5000,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 452,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        }
+      ]
+    },
+    {
+      "file": "output/Tatsujin_MusicOnly.md",
+      "region": "pal",
+      "fps": 49.7014591857706,
+      "updates_per_120_frames": 120,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "c28fabe785f5db2985705725d76b7d18de7c3d0624a9f1a8c33d13fe8fa1f82b",
+          "video": "719947525e64f81bd1b8c8fd6dc3a4b3afc39c6a27d843e04abcae6dafc1de38",
+          "state": {
+            "frame": 500,
+            "mode": 2,
+            "flags": "0x84",
+            "ticks": 397,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 10,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 800,
+          "ram": "ba3cb22638d836ba5a2e4dfe333a6e28dcb4ac02ac2a088d068bb428f4d8694c",
+          "video": "d9ffad67457802745d5225ce0001a4bc94ff8b71d6a424fdeba6ff4c8c47deed",
+          "state": {
+            "frame": 800,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 84,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 1200,
+          "ram": "63bc6b5198231dc37f73b405d6410f9d42c837b5bc1ec0683fce2af5741ab746",
+          "video": "25924ef98a77d7d48f2d3827634b547501cf94e9684eb83ad7f2b597c64251e3",
+          "state": {
+            "frame": 1200,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 484,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 2400,
+          "ram": "9fe033ff1ae54fd901e15a9694ed40375ae1bd74b1946f8d28e7ebfdc40464ee",
+          "video": "740c714c23fb538ffcbad7d313bfabb939de2f57329d165df7afb32ccae1ed87",
+          "state": {
+            "frame": 2400,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 1684,
+            "bomb": "0x0",
+            "bombtime": 48,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 5000,
+          "ram": "9a1fc6582f3f3bbd551628816b54a631bf08e363f210f5a74560125d9fb489cf",
+          "video": "3a1e71617180a9af13f12f1d923fd4e8eb4694d65cb5b6fb96796a88f9b53c60",
+          "state": {
+            "frame": 5000,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 461,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        }
+      ]
+    },
+    {
+      "file": "output/Tatsujin_MusicOnly.md",
+      "region": "ntsc-u",
+      "fps": 59.92274340431231,
+      "updates_per_120_frames": 120,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "b2f4a4cb78f18c1dd3328295e95ddf3289a6fadba761c5f01c76f6d4bc904170",
+          "video": "719947525e64f81bd1b8c8fd6dc3a4b3afc39c6a27d843e04abcae6dafc1de38",
+          "state": {
+            "frame": 500,
+            "mode": 2,
+            "flags": "0x84",
+            "ticks": 394,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 10,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 800,
+          "ram": "1d8114850f26dcd8d4f57a17580df0300958b7f5404ad4a4057da9671df386ac",
+          "video": "6f5251f06e120097368af24daad14396738466c473d536d76190ec2457a0c93f",
+          "state": {
+            "frame": 800,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 79,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 1200,
+          "ram": "cd29c27f868b862ed3f7841ef4b6c685a6dddf52d9d843382f3fa0d6ca6b7663",
+          "video": "55518ed2f82dd14083936e8f5f0c971de69fc610237feb32f9e896349be48391",
+          "state": {
+            "frame": 1200,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 479,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 2400,
+          "ram": "0792326157896b5f6700cd1ad78abe18698d14cacd924f050869a21e24b507c1",
+          "video": "bd4a80068c349cfd01b33dec5fd959f5373978f809f0a1bfbfd9b86d03af9fcc",
+          "state": {
+            "frame": 2400,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 1679,
+            "bomb": "0x0",
+            "bombtime": 48,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 5000,
+          "ram": "fe32ae890c36fd5f53acc4ab6153cbc069477f9d1a1255aa0ed97763828da3a3",
+          "video": "2ebe8d874eb7833bf7866b5312f1a63465aeb6de17777cd80de68e8bef671c7c",
+          "state": {
+            "frame": 5000,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 452,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        }
+      ]
+    },
+    {
+      "file": "output/Tatsujin_MusicOnly.md",
+      "region": "ntsc-j",
+      "fps": 59.92274340431231,
+      "updates_per_120_frames": 120,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "5f2f68b162a7857e07bb01a621df0214254cde013d0be7c38db1a9f2247785a8",
+          "video": "00d23a2852ce17b880254b7bc12027fda7647a3fde984766d45f6a6d51bc3e57",
+          "state": {
+            "frame": 500,
+            "mode": 2,
+            "flags": "0x80",
+            "ticks": 394,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 10,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 800,
+          "ram": "c549bc70f9d0d9363b6d591277559397cd34d78fe32f9e8762dee27999900b46",
+          "video": "6f5251f06e120097368af24daad14396738466c473d536d76190ec2457a0c93f",
+          "state": {
+            "frame": 800,
+            "mode": 3,
+            "flags": "0x80",
+            "ticks": 79,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 1200,
+          "ram": "d7c47d9e1c6d685803fc32a8274e983adeb0a9aa5500bfb7bc6973cad58a285d",
+          "video": "55518ed2f82dd14083936e8f5f0c971de69fc610237feb32f9e896349be48391",
+          "state": {
+            "frame": 1200,
+            "mode": 3,
+            "flags": "0x80",
+            "ticks": 479,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 2400,
+          "ram": "5bb68b40fc4a907d788485c1ff0c3cca4ac7dfd05e9596b352975178d0fd2230",
+          "video": "bd4a80068c349cfd01b33dec5fd959f5373978f809f0a1bfbfd9b86d03af9fcc",
+          "state": {
+            "frame": 2400,
+            "mode": 3,
+            "flags": "0x80",
+            "ticks": 1679,
+            "bomb": "0x0",
+            "bombtime": 48,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 5000,
+          "ram": "c471ee7a661f0ce5a9d4dfe6e7b89f0203e029ce75b24f76a3292b7e7682da3e",
+          "video": "2ebe8d874eb7833bf7866b5312f1a63465aeb6de17777cd80de68e8bef671c7c",
+          "state": {
+            "frame": 5000,
+            "mode": 3,
+            "flags": "0x80",
+            "ticks": 452,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        }
+      ]
+    },
+    {
+      "file": "output/Tatsujin_MusicOnly_BombPauseFix.md",
+      "region": "pal",
+      "fps": 49.7014591857706,
+      "updates_per_120_frames": 120,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "c28fabe785f5db2985705725d76b7d18de7c3d0624a9f1a8c33d13fe8fa1f82b",
+          "video": "719947525e64f81bd1b8c8fd6dc3a4b3afc39c6a27d843e04abcae6dafc1de38",
+          "state": {
+            "frame": 500,
+            "mode": 2,
+            "flags": "0x84",
+            "ticks": 397,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 10,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 800,
+          "ram": "ba3cb22638d836ba5a2e4dfe333a6e28dcb4ac02ac2a088d068bb428f4d8694c",
+          "video": "d9ffad67457802745d5225ce0001a4bc94ff8b71d6a424fdeba6ff4c8c47deed",
+          "state": {
+            "frame": 800,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 84,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 1200,
+          "ram": "63bc6b5198231dc37f73b405d6410f9d42c837b5bc1ec0683fce2af5741ab746",
+          "video": "25924ef98a77d7d48f2d3827634b547501cf94e9684eb83ad7f2b597c64251e3",
+          "state": {
+            "frame": 1200,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 484,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 2400,
+          "ram": "9fe033ff1ae54fd901e15a9694ed40375ae1bd74b1946f8d28e7ebfdc40464ee",
+          "video": "740c714c23fb538ffcbad7d313bfabb939de2f57329d165df7afb32ccae1ed87",
+          "state": {
+            "frame": 2400,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 1684,
+            "bomb": "0x0",
+            "bombtime": 48,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 5000,
+          "ram": "9a1fc6582f3f3bbd551628816b54a631bf08e363f210f5a74560125d9fb489cf",
+          "video": "3a1e71617180a9af13f12f1d923fd4e8eb4694d65cb5b6fb96796a88f9b53c60",
+          "state": {
+            "frame": 5000,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 461,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        }
+      ]
+    },
+    {
+      "file": "output/Tatsujin_MusicOnly_BombPauseFix.md",
+      "region": "ntsc-u",
+      "fps": 59.92274340431231,
+      "updates_per_120_frames": 120,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "b2f4a4cb78f18c1dd3328295e95ddf3289a6fadba761c5f01c76f6d4bc904170",
+          "video": "719947525e64f81bd1b8c8fd6dc3a4b3afc39c6a27d843e04abcae6dafc1de38",
+          "state": {
+            "frame": 500,
+            "mode": 2,
+            "flags": "0x84",
+            "ticks": 394,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 10,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 800,
+          "ram": "1d8114850f26dcd8d4f57a17580df0300958b7f5404ad4a4057da9671df386ac",
+          "video": "6f5251f06e120097368af24daad14396738466c473d536d76190ec2457a0c93f",
+          "state": {
+            "frame": 800,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 79,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 1200,
+          "ram": "cd29c27f868b862ed3f7841ef4b6c685a6dddf52d9d843382f3fa0d6ca6b7663",
+          "video": "55518ed2f82dd14083936e8f5f0c971de69fc610237feb32f9e896349be48391",
+          "state": {
+            "frame": 1200,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 479,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 2400,
+          "ram": "0792326157896b5f6700cd1ad78abe18698d14cacd924f050869a21e24b507c1",
+          "video": "bd4a80068c349cfd01b33dec5fd959f5373978f809f0a1bfbfd9b86d03af9fcc",
+          "state": {
+            "frame": 2400,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 1679,
+            "bomb": "0x0",
+            "bombtime": 48,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 5000,
+          "ram": "fe32ae890c36fd5f53acc4ab6153cbc069477f9d1a1255aa0ed97763828da3a3",
+          "video": "2ebe8d874eb7833bf7866b5312f1a63465aeb6de17777cd80de68e8bef671c7c",
+          "state": {
+            "frame": 5000,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 452,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        }
+      ]
+    },
+    {
+      "file": "output/Tatsujin_MusicOnly_BombPauseFix.md",
+      "region": "ntsc-j",
+      "fps": 59.92274340431231,
+      "updates_per_120_frames": 120,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "5f2f68b162a7857e07bb01a621df0214254cde013d0be7c38db1a9f2247785a8",
+          "video": "00d23a2852ce17b880254b7bc12027fda7647a3fde984766d45f6a6d51bc3e57",
+          "state": {
+            "frame": 500,
+            "mode": 2,
+            "flags": "0x80",
+            "ticks": 394,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 10,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 800,
+          "ram": "c549bc70f9d0d9363b6d591277559397cd34d78fe32f9e8762dee27999900b46",
+          "video": "6f5251f06e120097368af24daad14396738466c473d536d76190ec2457a0c93f",
+          "state": {
+            "frame": 800,
+            "mode": 3,
+            "flags": "0x80",
+            "ticks": 79,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 1200,
+          "ram": "d7c47d9e1c6d685803fc32a8274e983adeb0a9aa5500bfb7bc6973cad58a285d",
+          "video": "55518ed2f82dd14083936e8f5f0c971de69fc610237feb32f9e896349be48391",
+          "state": {
+            "frame": 1200,
+            "mode": 3,
+            "flags": "0x80",
+            "ticks": 479,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 2400,
+          "ram": "5bb68b40fc4a907d788485c1ff0c3cca4ac7dfd05e9596b352975178d0fd2230",
+          "video": "bd4a80068c349cfd01b33dec5fd959f5373978f809f0a1bfbfd9b86d03af9fcc",
+          "state": {
+            "frame": 2400,
+            "mode": 3,
+            "flags": "0x80",
+            "ticks": 1679,
+            "bomb": "0x0",
+            "bombtime": 48,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 5000,
+          "ram": "c471ee7a661f0ce5a9d4dfe6e7b89f0203e029ce75b24f76a3292b7e7682da3e",
+          "video": "2ebe8d874eb7833bf7866b5312f1a63465aeb6de17777cd80de68e8bef671c7c",
+          "state": {
+            "frame": 5000,
+            "mode": 3,
+            "flags": "0x80",
+            "ticks": 452,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        }
+      ]
+    },
+    {
+      "file": "output/Tatsujin_PAL-speed.md",
+      "region": "pal",
+      "fps": 49.7014591857706,
+      "updates_per_120_frames": 120,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "c28fabe785f5db2985705725d76b7d18de7c3d0624a9f1a8c33d13fe8fa1f82b",
+          "video": "719947525e64f81bd1b8c8fd6dc3a4b3afc39c6a27d843e04abcae6dafc1de38",
+          "state": {
+            "frame": 500,
+            "mode": 2,
+            "flags": "0x84",
+            "ticks": 397,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 10,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 800,
+          "ram": "ba3cb22638d836ba5a2e4dfe333a6e28dcb4ac02ac2a088d068bb428f4d8694c",
+          "video": "d9ffad67457802745d5225ce0001a4bc94ff8b71d6a424fdeba6ff4c8c47deed",
+          "state": {
+            "frame": 800,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 84,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 1200,
+          "ram": "63bc6b5198231dc37f73b405d6410f9d42c837b5bc1ec0683fce2af5741ab746",
+          "video": "25924ef98a77d7d48f2d3827634b547501cf94e9684eb83ad7f2b597c64251e3",
+          "state": {
+            "frame": 1200,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 484,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 2400,
+          "ram": "9fe033ff1ae54fd901e15a9694ed40375ae1bd74b1946f8d28e7ebfdc40464ee",
+          "video": "740c714c23fb538ffcbad7d313bfabb939de2f57329d165df7afb32ccae1ed87",
+          "state": {
+            "frame": 2400,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 1684,
+            "bomb": "0x0",
+            "bombtime": 48,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 5000,
+          "ram": "9a1fc6582f3f3bbd551628816b54a631bf08e363f210f5a74560125d9fb489cf",
+          "video": "3a1e71617180a9af13f12f1d923fd4e8eb4694d65cb5b6fb96796a88f9b53c60",
+          "state": {
+            "frame": 5000,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 461,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        }
+      ]
+    },
+    {
+      "file": "output/Tatsujin_PAL-speed.md",
+      "region": "ntsc-u",
+      "fps": 59.92274340431231,
+      "updates_per_120_frames": 100,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "3c55e2da60e1f42f625bd84229b9d1d77df190b4231d7761541f2f8d1c3abbc5",
+          "video": "ec0619fa45f113e107ef8f9fc5f4e786cdd79a1cd43d477c79eb04457d0da5fe",
+          "state": {
+            "frame": 500,
+            "mode": 2,
+            "flags": "0x84",
+            "ticks": 313,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 10,
+            "phase": 3,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 800,
+          "ram": "89c14e1804f86298a7302fe651c99c9d28aa4ba76aba39e5aebad994254a3e36",
+          "video": "2b7e353ed78c74001870915ba81cb433b3923d636f6a0624324a709412ed93b5",
+          "state": {
+            "frame": 800,
+            "mode": 3,
+            "flags": "0x85",
+            "ticks": 28,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 4,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 1200,
+          "ram": "436ee19ba020e5946bbdf566b5c9cc3cc6a6d28f7a388a3db9cc569e81ff20b5",
+          "video": "f88ea7508a536a386fdc22a2b399a0dfc2b0931c0f2900cb93ff395fe721ae2c",
+          "state": {
+            "frame": 1200,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 282,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 2,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 2400,
+          "ram": "03a585f0c47891029ff9cec404d715cd6ebe3987da76088cacf95823624993b8",
+          "video": "fea6584be0705b91fbfa3957945f7777699b4c75e39f194c0714b037ddf6620d",
+          "state": {
+            "frame": 2400,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 1282,
+            "bomb": "0x0",
+            "bombtime": 48,
+            "lives": 2,
+            "phase": 2,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 5000,
+          "ram": "29b6bfb6122c9d5db7dcf4a83896d93302c0b793d4556ad5e35bb1749ef20b43",
+          "video": "91a6352849c494a586899748ff81a3c91bb6bfa9f5b865da45ad46f5a2496245",
+          "state": {
+            "frame": 5000,
+            "mode": 2,
+            "flags": "0x84",
+            "ticks": 237,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 10,
+            "phase": 0,
+            "pause": 0
+          }
+        }
+      ]
+    },
+    {
+      "file": "output/Tatsujin_PAL-speed.md",
+      "region": "ntsc-j",
+      "fps": 59.92274340431231,
+      "updates_per_120_frames": 100,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "022209a919434a2a8d23450805086f33b5ac406cfb589fbecf1a47664677e852",
+          "video": "6ed41cdfd808460d053b24cf8469ea392abb737a1da749d4e68c3df00abc6923",
+          "state": {
+            "frame": 500,
+            "mode": 2,
+            "flags": "0x80",
+            "ticks": 313,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 10,
+            "phase": 3,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 800,
+          "ram": "754b270bec936667be4fee97e9487c04c6702b01f4e7b7755205411b6c509e9e",
+          "video": "2b7e353ed78c74001870915ba81cb433b3923d636f6a0624324a709412ed93b5",
+          "state": {
+            "frame": 800,
+            "mode": 3,
+            "flags": "0x81",
+            "ticks": 28,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 4,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 1200,
+          "ram": "74bee57d9f5d3cc1b5bec484a9eda279f84c99f33b4b20993213466660e9afdd",
+          "video": "f88ea7508a536a386fdc22a2b399a0dfc2b0931c0f2900cb93ff395fe721ae2c",
+          "state": {
+            "frame": 1200,
+            "mode": 3,
+            "flags": "0x80",
+            "ticks": 282,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 2,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 2400,
+          "ram": "ef3498a62ba779bacd0ce5d51bb6e514df880c27a1ee74d69718733e0c49a592",
+          "video": "fea6584be0705b91fbfa3957945f7777699b4c75e39f194c0714b037ddf6620d",
+          "state": {
+            "frame": 2400,
+            "mode": 3,
+            "flags": "0x80",
+            "ticks": 1282,
+            "bomb": "0x0",
+            "bombtime": 48,
+            "lives": 2,
+            "phase": 2,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 5000,
+          "ram": "3b21ec0a77de6b803e55f9fd01e22dba25029c779f2893f2de5d1035bab0f155",
+          "video": "37513a212a19c02f3831e81c740ea127349e0b1ff7139fd54ccdf2067d1c4359",
+          "state": {
+            "frame": 5000,
+            "mode": 2,
+            "flags": "0x80",
+            "ticks": 237,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 10,
+            "phase": 0,
+            "pause": 0
+          }
+        }
+      ]
+    },
+    {
+      "file": "output/Tatsujin_PAL-speed_BombPauseFix.md",
+      "region": "pal",
+      "fps": 49.7014591857706,
+      "updates_per_120_frames": 120,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "c28fabe785f5db2985705725d76b7d18de7c3d0624a9f1a8c33d13fe8fa1f82b",
+          "video": "719947525e64f81bd1b8c8fd6dc3a4b3afc39c6a27d843e04abcae6dafc1de38",
+          "state": {
+            "frame": 500,
+            "mode": 2,
+            "flags": "0x84",
+            "ticks": 397,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 10,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 800,
+          "ram": "ba3cb22638d836ba5a2e4dfe333a6e28dcb4ac02ac2a088d068bb428f4d8694c",
+          "video": "d9ffad67457802745d5225ce0001a4bc94ff8b71d6a424fdeba6ff4c8c47deed",
+          "state": {
+            "frame": 800,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 84,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 1200,
+          "ram": "63bc6b5198231dc37f73b405d6410f9d42c837b5bc1ec0683fce2af5741ab746",
+          "video": "25924ef98a77d7d48f2d3827634b547501cf94e9684eb83ad7f2b597c64251e3",
+          "state": {
+            "frame": 1200,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 484,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 2400,
+          "ram": "9fe033ff1ae54fd901e15a9694ed40375ae1bd74b1946f8d28e7ebfdc40464ee",
+          "video": "740c714c23fb538ffcbad7d313bfabb939de2f57329d165df7afb32ccae1ed87",
+          "state": {
+            "frame": 2400,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 1684,
+            "bomb": "0x0",
+            "bombtime": 48,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 5000,
+          "ram": "9a1fc6582f3f3bbd551628816b54a631bf08e363f210f5a74560125d9fb489cf",
+          "video": "3a1e71617180a9af13f12f1d923fd4e8eb4694d65cb5b6fb96796a88f9b53c60",
+          "state": {
+            "frame": 5000,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 461,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 0,
+            "pause": 0
+          }
+        }
+      ]
+    },
+    {
+      "file": "output/Tatsujin_PAL-speed_BombPauseFix.md",
+      "region": "ntsc-u",
+      "fps": 59.92274340431231,
+      "updates_per_120_frames": 100,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "3c55e2da60e1f42f625bd84229b9d1d77df190b4231d7761541f2f8d1c3abbc5",
+          "video": "ec0619fa45f113e107ef8f9fc5f4e786cdd79a1cd43d477c79eb04457d0da5fe",
+          "state": {
+            "frame": 500,
+            "mode": 2,
+            "flags": "0x84",
+            "ticks": 313,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 10,
+            "phase": 3,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 800,
+          "ram": "89c14e1804f86298a7302fe651c99c9d28aa4ba76aba39e5aebad994254a3e36",
+          "video": "2b7e353ed78c74001870915ba81cb433b3923d636f6a0624324a709412ed93b5",
+          "state": {
+            "frame": 800,
+            "mode": 3,
+            "flags": "0x85",
+            "ticks": 28,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 4,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 1200,
+          "ram": "436ee19ba020e5946bbdf566b5c9cc3cc6a6d28f7a388a3db9cc569e81ff20b5",
+          "video": "f88ea7508a536a386fdc22a2b399a0dfc2b0931c0f2900cb93ff395fe721ae2c",
+          "state": {
+            "frame": 1200,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 282,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 2,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 2400,
+          "ram": "03a585f0c47891029ff9cec404d715cd6ebe3987da76088cacf95823624993b8",
+          "video": "fea6584be0705b91fbfa3957945f7777699b4c75e39f194c0714b037ddf6620d",
+          "state": {
+            "frame": 2400,
+            "mode": 3,
+            "flags": "0x84",
+            "ticks": 1282,
+            "bomb": "0x0",
+            "bombtime": 48,
+            "lives": 2,
+            "phase": 2,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 5000,
+          "ram": "29b6bfb6122c9d5db7dcf4a83896d93302c0b793d4556ad5e35bb1749ef20b43",
+          "video": "91a6352849c494a586899748ff81a3c91bb6bfa9f5b865da45ad46f5a2496245",
+          "state": {
+            "frame": 5000,
+            "mode": 2,
+            "flags": "0x84",
+            "ticks": 237,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 10,
+            "phase": 0,
+            "pause": 0
+          }
+        }
+      ]
+    },
+    {
+      "file": "output/Tatsujin_PAL-speed_BombPauseFix.md",
+      "region": "ntsc-j",
+      "fps": 59.92274340431231,
+      "updates_per_120_frames": 100,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "022209a919434a2a8d23450805086f33b5ac406cfb589fbecf1a47664677e852",
+          "video": "6ed41cdfd808460d053b24cf8469ea392abb737a1da749d4e68c3df00abc6923",
+          "state": {
+            "frame": 500,
+            "mode": 2,
+            "flags": "0x80",
+            "ticks": 313,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 10,
+            "phase": 3,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 800,
+          "ram": "754b270bec936667be4fee97e9487c04c6702b01f4e7b7755205411b6c509e9e",
+          "video": "2b7e353ed78c74001870915ba81cb433b3923d636f6a0624324a709412ed93b5",
+          "state": {
+            "frame": 800,
+            "mode": 3,
+            "flags": "0x81",
+            "ticks": 28,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 4,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 1200,
+          "ram": "74bee57d9f5d3cc1b5bec484a9eda279f84c99f33b4b20993213466660e9afdd",
+          "video": "f88ea7508a536a386fdc22a2b399a0dfc2b0931c0f2900cb93ff395fe721ae2c",
+          "state": {
+            "frame": 1200,
+            "mode": 3,
+            "flags": "0x80",
+            "ticks": 282,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 2,
+            "phase": 2,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 2400,
+          "ram": "ef3498a62ba779bacd0ce5d51bb6e514df880c27a1ee74d69718733e0c49a592",
+          "video": "fea6584be0705b91fbfa3957945f7777699b4c75e39f194c0714b037ddf6620d",
+          "state": {
+            "frame": 2400,
+            "mode": 3,
+            "flags": "0x80",
+            "ticks": 1282,
+            "bomb": "0x0",
+            "bombtime": 48,
+            "lives": 2,
+            "phase": 2,
+            "pause": 0
+          }
+        },
+        {
+          "frame": 5000,
+          "ram": "3b21ec0a77de6b803e55f9fd01e22dba25029c779f2893f2de5d1035bab0f155",
+          "video": "37513a212a19c02f3831e81c740ea127349e0b1ff7139fd54ccdf2067d1c4359",
+          "state": {
+            "frame": 5000,
+            "mode": 2,
+            "flags": "0x80",
+            "ticks": 237,
+            "bomb": "0x0",
+            "bombtime": 0,
+            "lives": 10,
+            "phase": 0,
+            "pause": 0
+          }
+        }
+      ]
+    }
+  ],
+  "collision": [
+    {
+      "file": "Tatsujin.md",
+      "region": "pal",
+      "paused_damage_after_120_frames": 1920,
+      "small_enemy_status": "0xc000",
+      "bullet_status": "0xc000",
+      "resume_and_three_pause_cycles": "PASS"
+    },
+    {
+      "file": "Tatsujin.md",
+      "region": "ntsc-u",
+      "paused_damage_after_120_frames": 1920,
+      "small_enemy_status": "0xc000",
+      "bullet_status": "0xc000",
+      "resume_and_three_pause_cycles": "PASS"
+    },
+    {
+      "file": "output/Tatsujin_MusicOnly.md",
+      "region": "pal",
+      "paused_damage_after_120_frames": 1920,
+      "small_enemy_status": "0xc000",
+      "bullet_status": "0xc000",
+      "resume_and_three_pause_cycles": "PASS"
+    },
+    {
+      "file": "output/Tatsujin_MusicOnly.md",
+      "region": "ntsc-u",
+      "paused_damage_after_120_frames": 1920,
+      "small_enemy_status": "0xc000",
+      "bullet_status": "0xc000",
+      "resume_and_three_pause_cycles": "PASS"
+    },
+    {
+      "file": "output/Tatsujin_MusicOnly.md",
+      "region": "ntsc-j",
+      "paused_damage_after_120_frames": 1920,
+      "small_enemy_status": "0xc000",
+      "bullet_status": "0xc000",
+      "resume_and_three_pause_cycles": "PASS"
+    },
+    {
+      "file": "output/Tatsujin_MusicOnly_BombPauseFix.md",
+      "region": "pal",
+      "paused_damage_after_120_frames": 0,
+      "small_enemy_status": "0x8000",
+      "bullet_status": "0x8000",
+      "resume_and_three_pause_cycles": "PASS"
+    },
+    {
+      "file": "output/Tatsujin_MusicOnly_BombPauseFix.md",
+      "region": "ntsc-u",
+      "paused_damage_after_120_frames": 0,
+      "small_enemy_status": "0x8000",
+      "bullet_status": "0x8000",
+      "resume_and_three_pause_cycles": "PASS"
+    },
+    {
+      "file": "output/Tatsujin_MusicOnly_BombPauseFix.md",
+      "region": "ntsc-j",
+      "paused_damage_after_120_frames": 0,
+      "small_enemy_status": "0x8000",
+      "bullet_status": "0x8000",
+      "resume_and_three_pause_cycles": "PASS"
+    },
+    {
+      "file": "output/Tatsujin_PAL-speed.md",
+      "region": "pal",
+      "paused_damage_after_120_frames": 1920,
+      "small_enemy_status": "0xc000",
+      "bullet_status": "0xc000",
+      "resume_and_three_pause_cycles": "PASS"
+    },
+    {
+      "file": "output/Tatsujin_PAL-speed.md",
+      "region": "ntsc-u",
+      "paused_damage_after_120_frames": 1600,
+      "small_enemy_status": "0xc000",
+      "bullet_status": "0xc000",
+      "resume_and_three_pause_cycles": "PASS"
+    },
+    {
+      "file": "output/Tatsujin_PAL-speed.md",
+      "region": "ntsc-j",
+      "paused_damage_after_120_frames": 1600,
+      "small_enemy_status": "0xc000",
+      "bullet_status": "0xc000",
+      "resume_and_three_pause_cycles": "PASS"
+    },
+    {
+      "file": "output/Tatsujin_PAL-speed_BombPauseFix.md",
+      "region": "pal",
+      "paused_damage_after_120_frames": 0,
+      "small_enemy_status": "0x8000",
+      "bullet_status": "0x8000",
+      "resume_and_three_pause_cycles": "PASS"
+    },
+    {
+      "file": "output/Tatsujin_PAL-speed_BombPauseFix.md",
+      "region": "ntsc-u",
+      "paused_damage_after_120_frames": 0,
+      "small_enemy_status": "0x8000",
+      "bullet_status": "0x8000",
+      "resume_and_three_pause_cycles": "PASS"
+    },
+    {
+      "file": "output/Tatsujin_PAL-speed_BombPauseFix.md",
+      "region": "ntsc-j",
+      "paused_damage_after_120_frames": 0,
+      "small_enemy_status": "0x8000",
+      "bullet_status": "0x8000",
+      "resume_and_three_pause_cycles": "PASS"
+    }
+  ],
+  "pal_original_equivalence": "PASS: game RAM and rendered frame hashes at 500, 800, 1200, 2400, 5000 frames",
+  "rom_checksums": "PASS",
+  "rom_sha256": {
+    "Tatsujin_MusicOnly.md": "241914b029d059b73d8e92050525a637606e7f6bd0228b9f15ac6da8c8e8d063",
+    "Tatsujin_MusicOnly_BombPauseFix.md": "f3c0d27013db9869f71e6724d1c0a0c49844a66ebe25fe80ca4db9717ce135ef",
+    "Tatsujin_PAL-speed.md": "34666edfc604d2d8aac31d3af94b9547a98ae2d363da7aeb3c0bd3189f74a9aa",
+    "Tatsujin_PAL-speed_BombPauseFix.md": "7e911f35cbbe6207202ad6f96038030c66b7981af8f8414db3e1cd28fdf195c5"
+  },
+  "music_only_gameplay_equivalence": "PASS: original NTSC-U gameplay RAM and frame hashes at all five sample points",
+  "v2_whole_speed_unchanged": "PASS: both whole-speed ROMs match the user-tested v2 SHA-256 hashes"
+}
