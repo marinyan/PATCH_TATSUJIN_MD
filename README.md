@@ -6,18 +6,24 @@ NTSC時のゲーム速度・音楽テンポをPAL相当に調整するパッチ�
 
 ## パッチを選ぶ
 
-バージョン：v3（4種類）。
+バージョン：v4（8種類、2026-09-07）。既存の4本は変更せず、ポーズ解除後に曲の続きから再開する `MusicResume` 版を4本追加しました。
 
-| 種類 | ゲーム速度 | 音楽テンポ | ボムポーズ | IPS |
-|---|---|---|---|---|
-| 音楽速度のみ | 元のまま | PAL相当 | 元のまま | [Tatsujin_MusicOnly.ips](patches/Tatsujin_MusicOnly.ips) |
-| 音楽速度のみ＋ボムポーズ修正 | 元のまま | PAL相当 | 修正 | [Tatsujin_MusicOnly_BombPauseFix.ips](patches/Tatsujin_MusicOnly_BombPauseFix.ips) |
-| 全体速度（ゲーム＋音楽） | PAL相当 | PAL相当 | 元のまま | [Tatsujin_PAL-speed.ips](patches/Tatsujin_PAL-speed.ips) |
-| 全体速度＋ボムポーズ修正 | PAL相当 | PAL相当 | 修正 | [Tatsujin_PAL-speed_BombPauseFix.ips](patches/Tatsujin_PAL-speed_BombPauseFix.ips) |
+| 速度補正 | ボムポーズ修正 | ポーズ解除後の曲 | IPS |
+|---|---|---|---|
+| 音楽速度のみ | なし | 先頭から再生（元の仕様） | [Tatsujin_MusicOnly.ips](patches/Tatsujin_MusicOnly.ips) |
+| 音楽速度のみ | あり | 先頭から再生（元の仕様） | [Tatsujin_MusicOnly_BombPauseFix.ips](patches/Tatsujin_MusicOnly_BombPauseFix.ips) |
+| 全体速度（ゲーム＋音楽） | なし | 先頭から再生（元の仕様） | [Tatsujin_PAL-speed.ips](patches/Tatsujin_PAL-speed.ips) |
+| 全体速度（ゲーム＋音楽） | あり | 先頭から再生（元の仕様） | [Tatsujin_PAL-speed_BombPauseFix.ips](patches/Tatsujin_PAL-speed_BombPauseFix.ips) |
+| 音楽速度のみ | なし | 続きから再開 | [Tatsujin_MusicOnly_MusicResume.ips](patches/Tatsujin_MusicOnly_MusicResume.ips) |
+| 音楽速度のみ | あり | 続きから再開 | [Tatsujin_MusicOnly_BombPauseFix_MusicResume.ips](patches/Tatsujin_MusicOnly_BombPauseFix_MusicResume.ips) |
+| 全体速度（ゲーム＋音楽） | なし | 続きから再開 | [Tatsujin_PAL-speed_MusicResume.ips](patches/Tatsujin_PAL-speed_MusicResume.ips) |
+| 全体速度（ゲーム＋音楽） | あり | 続きから再開 | [Tatsujin_PAL-speed_BombPauseFix_MusicResume.ips](patches/Tatsujin_PAL-speed_BombPauseFix_MusicResume.ips) |
 
 「音楽速度のみ」はゲームの移動・タイマー・通常の当たり判定更新を元の速さのままにします。音源は共通ドライバーのため、効果音の長さや音量・音程変化の速さもPAL相当に調整されます。音程・音色テーブルや曲データの変更はありません。
 
-全体速度版の2本は、音楽テンポ補正を追加したv2と同一内容です。PAL設定では、どのパッチも元の更新頻度を維持します。ボムポーズ修正付きはPAL／NTSCの両方で有効です。
+`MusicResume` が付かない4本はv3と同一内容です。PAL設定では、どのパッチも元の更新頻度を維持します。ボムポーズ修正と曲の継続再生はPAL／NTSCの両方で有効です。
+
+`MusicResume` 版はポーズ中に音源データの進行を止めて消音し、解除後は保持した位置から再開します。FM音源の内部エンベロープ自体は停止しないため、解除直後の伸ばしていた音の余韻まで完全に保存する方式ではありません。
 
 ## 適用対象
 

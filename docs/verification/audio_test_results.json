@@ -1,7 +1,34 @@
 {
-  "revision": "v3-four-variants",
+  "revision": "v4-resume-music-position",
   "method": "Controlled sound commands; compare all Z80 sound workspace bytes 1D02..1F6A after each of 600 accepted driver ticks; PCM captured independently.",
   "comparisons": [
+    {
+      "file": "output/Tatsujin_MusicOnly_BombPauseFix_MusicResume.md",
+      "region": "ntsc-j",
+      "commands": 39,
+      "all_sequence_states_match_original_pal": true,
+      "command_1_seconds": 12.01547124005984,
+      "command_1_frames": 720,
+      "pcm_nonzero": true
+    },
+    {
+      "file": "output/Tatsujin_MusicOnly_BombPauseFix_MusicResume.md",
+      "region": "ntsc-u",
+      "commands": 39,
+      "all_sequence_states_match_original_pal": true,
+      "command_1_seconds": 12.01547124005984,
+      "command_1_frames": 720,
+      "pcm_nonzero": true
+    },
+    {
+      "file": "output/Tatsujin_MusicOnly_BombPauseFix_MusicResume.md",
+      "region": "pal",
+      "commands": 39,
+      "all_sequence_states_match_original_pal": true,
+      "command_1_seconds": 12.072080172885114,
+      "command_1_frames": 600,
+      "pcm_nonzero": true
+    },
     {
       "file": "output/Tatsujin_MusicOnly_BombPauseFix.md",
       "region": "ntsc-j",
@@ -24,6 +51,33 @@
       "file": "output/Tatsujin_MusicOnly_BombPauseFix.md",
       "region": "pal",
       "commands": 4,
+      "all_sequence_states_match_original_pal": true,
+      "command_1_seconds": 12.072080172885114,
+      "command_1_frames": 600,
+      "pcm_nonzero": true
+    },
+    {
+      "file": "output/Tatsujin_MusicOnly_MusicResume.md",
+      "region": "ntsc-j",
+      "commands": 39,
+      "all_sequence_states_match_original_pal": true,
+      "command_1_seconds": 12.01547124005984,
+      "command_1_frames": 720,
+      "pcm_nonzero": true
+    },
+    {
+      "file": "output/Tatsujin_MusicOnly_MusicResume.md",
+      "region": "ntsc-u",
+      "commands": 39,
+      "all_sequence_states_match_original_pal": true,
+      "command_1_seconds": 12.01547124005984,
+      "command_1_frames": 720,
+      "pcm_nonzero": true
+    },
+    {
+      "file": "output/Tatsujin_MusicOnly_MusicResume.md",
+      "region": "pal",
+      "commands": 39,
       "all_sequence_states_match_original_pal": true,
       "command_1_seconds": 12.072080172885114,
       "command_1_frames": 600,
@@ -66,6 +120,33 @@
       "pcm_nonzero": true
     },
     {
+      "file": "output/Tatsujin_PAL-speed_BombPauseFix_MusicResume.md",
+      "region": "ntsc-j",
+      "commands": 39,
+      "all_sequence_states_match_original_pal": true,
+      "command_1_seconds": 12.01547124005984,
+      "command_1_frames": 720,
+      "pcm_nonzero": true
+    },
+    {
+      "file": "output/Tatsujin_PAL-speed_BombPauseFix_MusicResume.md",
+      "region": "ntsc-u",
+      "commands": 39,
+      "all_sequence_states_match_original_pal": true,
+      "command_1_seconds": 12.01547124005984,
+      "command_1_frames": 720,
+      "pcm_nonzero": true
+    },
+    {
+      "file": "output/Tatsujin_PAL-speed_BombPauseFix_MusicResume.md",
+      "region": "pal",
+      "commands": 39,
+      "all_sequence_states_match_original_pal": true,
+      "command_1_seconds": 12.072080172885114,
+      "command_1_frames": 600,
+      "pcm_nonzero": true
+    },
+    {
       "file": "output/Tatsujin_PAL-speed_BombPauseFix.md",
       "region": "ntsc-j",
       "commands": 4,
@@ -87,6 +168,33 @@
       "file": "output/Tatsujin_PAL-speed_BombPauseFix.md",
       "region": "pal",
       "commands": 4,
+      "all_sequence_states_match_original_pal": true,
+      "command_1_seconds": 12.072080172885114,
+      "command_1_frames": 600,
+      "pcm_nonzero": true
+    },
+    {
+      "file": "output/Tatsujin_PAL-speed_MusicResume.md",
+      "region": "ntsc-j",
+      "commands": 39,
+      "all_sequence_states_match_original_pal": true,
+      "command_1_seconds": 12.01547124005984,
+      "command_1_frames": 720,
+      "pcm_nonzero": true
+    },
+    {
+      "file": "output/Tatsujin_PAL-speed_MusicResume.md",
+      "region": "ntsc-u",
+      "commands": 39,
+      "all_sequence_states_match_original_pal": true,
+      "command_1_seconds": 12.01547124005984,
+      "command_1_frames": 720,
+      "pcm_nonzero": true
+    },
+    {
+      "file": "output/Tatsujin_PAL-speed_MusicResume.md",
+      "region": "pal",
+      "commands": 39,
       "all_sequence_states_match_original_pal": true,
       "command_1_seconds": 12.072080172885114,
       "command_1_frames": 600,
@@ -131,94 +239,446 @@
   ],
   "pause": [
     {
-      "file": "output/Tatsujin_MusicOnly.md",
+      "file": "output/Tatsujin_MusicOnly_MusicResume.md",
       "region": "pal",
-      "active_channels_before": 4,
-      "while_paused": 0,
-      "after_resume": 3
+      "cycles": [
+        {
+          "hold_frames": 90,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hold_frames": 660,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hold_frames": 180,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
     },
     {
-      "file": "output/Tatsujin_MusicOnly.md",
+      "file": "output/Tatsujin_MusicOnly_MusicResume.md",
       "region": "ntsc-u",
-      "active_channels_before": 4,
-      "while_paused": 0,
-      "after_resume": 3
+      "cycles": [
+        {
+          "hold_frames": 90,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hold_frames": 660,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hold_frames": 180,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
     },
     {
-      "file": "output/Tatsujin_MusicOnly.md",
+      "file": "output/Tatsujin_MusicOnly_MusicResume.md",
       "region": "ntsc-j",
-      "active_channels_before": 4,
-      "while_paused": 0,
-      "after_resume": 3
+      "cycles": [
+        {
+          "hold_frames": 90,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hold_frames": 660,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hold_frames": 180,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
     },
     {
-      "file": "output/Tatsujin_MusicOnly_BombPauseFix.md",
+      "file": "output/Tatsujin_MusicOnly_BombPauseFix_MusicResume.md",
       "region": "pal",
-      "active_channels_before": 4,
-      "while_paused": 0,
-      "after_resume": 3
+      "cycles": [
+        {
+          "hold_frames": 90,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hold_frames": 660,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hold_frames": 180,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
     },
     {
-      "file": "output/Tatsujin_MusicOnly_BombPauseFix.md",
+      "file": "output/Tatsujin_MusicOnly_BombPauseFix_MusicResume.md",
       "region": "ntsc-u",
-      "active_channels_before": 4,
-      "while_paused": 0,
-      "after_resume": 3
+      "cycles": [
+        {
+          "hold_frames": 90,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hold_frames": 660,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hold_frames": 180,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
     },
     {
-      "file": "output/Tatsujin_MusicOnly_BombPauseFix.md",
+      "file": "output/Tatsujin_MusicOnly_BombPauseFix_MusicResume.md",
       "region": "ntsc-j",
-      "active_channels_before": 4,
-      "while_paused": 0,
-      "after_resume": 3
+      "cycles": [
+        {
+          "hold_frames": 90,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hold_frames": 660,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hold_frames": 180,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
     },
     {
-      "file": "output/Tatsujin_PAL-speed.md",
+      "file": "output/Tatsujin_PAL-speed_MusicResume.md",
       "region": "pal",
-      "active_channels_before": 4,
-      "while_paused": 0,
-      "after_resume": 3
+      "cycles": [
+        {
+          "hold_frames": 90,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hold_frames": 660,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hold_frames": 180,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
     },
     {
-      "file": "output/Tatsujin_PAL-speed.md",
+      "file": "output/Tatsujin_PAL-speed_MusicResume.md",
       "region": "ntsc-u",
-      "active_channels_before": 4,
-      "while_paused": 0,
-      "after_resume": 3
+      "cycles": [
+        {
+          "hold_frames": 90,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hold_frames": 660,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hold_frames": 180,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
     },
     {
-      "file": "output/Tatsujin_PAL-speed.md",
+      "file": "output/Tatsujin_PAL-speed_MusicResume.md",
       "region": "ntsc-j",
-      "active_channels_before": 4,
-      "while_paused": 0,
-      "after_resume": 3
+      "cycles": [
+        {
+          "hold_frames": 90,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hold_frames": 660,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hold_frames": 180,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
     },
     {
-      "file": "output/Tatsujin_PAL-speed_BombPauseFix.md",
+      "file": "output/Tatsujin_PAL-speed_BombPauseFix_MusicResume.md",
       "region": "pal",
-      "active_channels_before": 4,
-      "while_paused": 0,
-      "after_resume": 3
+      "cycles": [
+        {
+          "hold_frames": 90,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hold_frames": 660,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hold_frames": 180,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
     },
     {
-      "file": "output/Tatsujin_PAL-speed_BombPauseFix.md",
+      "file": "output/Tatsujin_PAL-speed_BombPauseFix_MusicResume.md",
       "region": "ntsc-u",
-      "active_channels_before": 4,
-      "while_paused": 0,
-      "after_resume": 3
+      "cycles": [
+        {
+          "hold_frames": 90,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hold_frames": 660,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hold_frames": 180,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
     },
     {
-      "file": "output/Tatsujin_PAL-speed_BombPauseFix.md",
+      "file": "output/Tatsujin_PAL-speed_BombPauseFix_MusicResume.md",
       "region": "ntsc-j",
-      "active_channels_before": 4,
-      "while_paused": 0,
-      "after_resume": 3
+      "cycles": [
+        {
+          "hold_frames": 90,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hold_frames": 660,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "hold_frames": 180,
+          "sequencer_frozen": true,
+          "resume_preserves_position": true,
+          "continuation_matches_short_pause": true,
+          "paused_ac_rms": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
     }
   ],
   "rom_sha256": {
     "Tatsujin_MusicOnly.md": "241914b029d059b73d8e92050525a637606e7f6bd0228b9f15ac6da8c8e8d063",
     "Tatsujin_MusicOnly_BombPauseFix.md": "f3c0d27013db9869f71e6724d1c0a0c49844a66ebe25fe80ca4db9717ce135ef",
     "Tatsujin_PAL-speed.md": "34666edfc604d2d8aac31d3af94b9547a98ae2d363da7aeb3c0bd3189f74a9aa",
-    "Tatsujin_PAL-speed_BombPauseFix.md": "7e911f35cbbe6207202ad6f96038030c66b7981af8f8414db3e1cd28fdf195c5"
+    "Tatsujin_PAL-speed_BombPauseFix.md": "7e911f35cbbe6207202ad6f96038030c66b7981af8f8414db3e1cd28fdf195c5",
+    "Tatsujin_MusicOnly_MusicResume.md": "9ab7050c38bc6d9373104466b2c70dd86fba335cd2b81dc171532e2427c193ba",
+    "Tatsujin_MusicOnly_BombPauseFix_MusicResume.md": "96bb7b871b34cec12ab73964f7eb49cd5abd8d28e2253b14b7e506b2e3706766",
+    "Tatsujin_PAL-speed_MusicResume.md": "b5ef1985d0b468df34d6c78234c514e9247318b2c2a94fd011eae7c62c658b6a",
+    "Tatsujin_PAL-speed_BombPauseFix_MusicResume.md": "f2645b60ec8ce41077190b034f97f180b4d67c5fef70dcd0eca14cc13bde3808"
   }
 }

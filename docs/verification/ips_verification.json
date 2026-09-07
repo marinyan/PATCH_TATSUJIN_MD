@@ -38,5 +38,45 @@
     "result_bytes": 1048576,
     "result_sha256": "7e911f35cbbe6207202ad6f96038030c66b7981af8f8414db3e1cd28fdf195c5",
     "byte_for_byte_match": true
+  },
+  {
+    "patch": "Tatsujin_MusicOnly_MusicResume.ips",
+    "patch_bytes": 511,
+    "patch_sha256": "7dd8123e0e9842a2268370693f7519a73d213547d85e37da90a07300106f6340",
+    "source_sha256": "ea2ac534bf14ac6e75100ec29429db29e77b3f3ca80134def14a35c0eb0d387c",
+    "result_rom": "Tatsujin_MusicOnly_MusicResume.md",
+    "result_bytes": 1048576,
+    "result_sha256": "9ab7050c38bc6d9373104466b2c70dd86fba335cd2b81dc171532e2427c193ba",
+    "byte_for_byte_match": true
+  },
+  {
+    "patch": "Tatsujin_MusicOnly_BombPauseFix_MusicResume.ips",
+    "patch_bytes": 566,
+    "patch_sha256": "e076b418284cb8cc6b1d753cc15508d238bb15b4f598758cdb1c0f19fd402214",
+    "source_sha256": "ea2ac534bf14ac6e75100ec29429db29e77b3f3ca80134def14a35c0eb0d387c",
+    "result_rom": "Tatsujin_MusicOnly_BombPauseFix_MusicResume.md",
+    "result_bytes": 1048576,
+    "result_sha256": "96bb7b871b34cec12ab73964f7eb49cd5abd8d28e2253b14b7e506b2e3706766",
+    "byte_for_byte_match": true
+  },
+  {
+    "patch": "Tatsujin_PAL-speed_MusicResume.ips",
+    "patch_bytes": 594,
+    "patch_sha256": "063e9a97d79b0ce45911f2096af3ebb44bb1d0c7f521f5ee6823940dfeb13c0e",
+    "source_sha256": "ea2ac534bf14ac6e75100ec29429db29e77b3f3ca80134def14a35c0eb0d387c",
+    "result_rom": "Tatsujin_PAL-speed_MusicResume.md",
+    "result_bytes": 1048576,
+    "result_sha256": "b5ef1985d0b468df34d6c78234c514e9247318b2c2a94fd011eae7c62c658b6a",
+    "byte_for_byte_match": true
+  },
+  {
+    "patch": "Tatsujin_PAL-speed_BombPauseFix_MusicResume.ips",
+    "patch_bytes": 649,
+    "patch_sha256": "cda142392ec57127b2fd12ab7d7b6b288a0e138edb354c28f3ea3e3ba3098e7e",
+    "source_sha256": "ea2ac534bf14ac6e75100ec29429db29e77b3f3ca80134def14a35c0eb0d387c",
+    "result_rom": "Tatsujin_PAL-speed_BombPauseFix_MusicResume.md",
+    "result_bytes": 1048576,
+    "result_sha256": "f2645b60ec8ce41077190b034f97f180b4d67c5fef70dcd0eca14cc13bde3808",
+    "byte_for_byte_match": true
   }
 ]
