@@ -6,9 +6,7 @@ NTSC時のゲーム速度・音楽テンポをPAL相当に調整するパッチ�
 
 ## パッチを選ぶ
 
-バージョン：v5（計10種類、2026-12-07）。PALを旧NTSC相当に速める[逆速度版2本](docs/REVERSE.md)を追加しました。以下は従来の8種類です。
-
-既存の4本は変更せず、ポーズ解除後に曲の続きから再開する `MusicResume` 版を4本追加しました。
+バージョン：v6（計16種類、2026-12-07）。従来の8種類と、[逆速度版8種類](docs/REVERSE.md)を選べます。既存10本を維持し、ボムポーズ修正・曲の途中再開を組み合わせた逆速度版6本を追加しました。
 
 | 速度補正 | ボムポーズ修正 | ポーズ解除後の曲 | IPS |
 |---|---|---|---|
@@ -27,14 +25,22 @@ NTSC時のゲーム速度・音楽テンポをPAL相当に調整するパッチ�
 
 `MusicResume` 版はポーズ中に音源データの進行を止めて消音し、解除後は保持した位置から再開します。FM音源の内部エンベロープ自体は停止しないため、解除直後の伸ばしていた音の余韻まで完全に保存する方式ではありません。
 
-## PALを速める逆速度版（追加2種類）
+## PALを速める逆速度版（8種類）
 
-| パッチ | PALのゲーム速度 | PALの音楽テンポ |
-|---|---|---|
-| [Tatsujin_PAL-to-NTSC_GameOnly.ips](patches/Tatsujin_PAL-to-NTSC_GameOnly.ips) | 旧NTSC相当 | 元のPALのまま |
-| [Tatsujin_PAL-to-NTSC_GameAndMusic.ips](patches/Tatsujin_PAL-to-NTSC_GameAndMusic.ips) | 旧NTSC相当 | 旧NTSC相当 |
+すべてPALのゲーム速度を旧NTSC相当にします。
 
-NTSC設定では元の速度です。この2本にはボムポーズ修正・曲の継続再生修正は含みません。適用方法・制限は[逆速度版の説明](docs/REVERSE.md)を参照してください。
+| PALの音楽テンポ | ボムポーズ修正 | 曲の途中再開 | IPS |
+|---|---|---|---|
+| PALのまま | なし | なし | [Tatsujin_PAL-to-NTSC_GameOnly.ips](patches/Tatsujin_PAL-to-NTSC_GameOnly.ips) |
+| PALのまま | あり | なし | [Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix.ips](patches/Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix.ips) |
+| PALのまま | なし | あり | [Tatsujin_PAL-to-NTSC_GameOnly_MusicResume.ips](patches/Tatsujin_PAL-to-NTSC_GameOnly_MusicResume.ips) |
+| PALのまま | あり | あり | [Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix_MusicResume.ips](patches/Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix_MusicResume.ips) |
+| 旧NTSC相当 | なし | なし | [Tatsujin_PAL-to-NTSC_GameAndMusic.ips](patches/Tatsujin_PAL-to-NTSC_GameAndMusic.ips) |
+| 旧NTSC相当 | あり | なし | [Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix.ips](patches/Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix.ips) |
+| 旧NTSC相当 | なし | あり | [Tatsujin_PAL-to-NTSC_GameAndMusic_MusicResume.ips](patches/Tatsujin_PAL-to-NTSC_GameAndMusic_MusicResume.ips) |
+| 旧NTSC相当 | あり | あり | [Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix_MusicResume.ips](patches/Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix_MusicResume.ips) |
+
+NTSC設定では元の速度を維持します。適用方法・制限は[逆速度版の説明](docs/REVERSE.md)を参照してください。
 
 ## 適用対象
 

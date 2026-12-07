@@ -223,6 +223,339 @@
       ]
     },
     {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix.md",
+      "region": "pal",
+      "updates_per_120_frames": 144,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "e42c227a30f661b116aa8c381c079f03a0a57f823654ff0d025a642f2e420e05",
+          "video": "8977ee8091d3d7d7d8998fa479a0140493d05c1dd034dc870973348a9c2949cb"
+        },
+        {
+          "frame": 800,
+          "ram": "f0e3e42ca2999b4e8327e3dd55ab5f5ea8e8dbf07a02b4cb7e9c40dcb1dc6867",
+          "video": "fa9df9ec46a5e270d87cda7cdd8cc40da3f7bb533d54756cc32c8ac4700c19ec"
+        },
+        {
+          "frame": 1200,
+          "ram": "e845f0197be8d7ec7df2fd7abb0204b095be3b2d7dc09c6b73af77650600b712",
+          "video": "87c4bfd07d27fae8a2794d0bc09a5ca02cd865ce9c39b46e41f5e86404757878"
+        },
+        {
+          "frame": 2400,
+          "ram": "15cfc7a08b95f970c3b36d31bfbcc4bc7fd5ce48222fef59dd8d4da9a5933aac",
+          "video": "34e3c32528b837d039e8c4429d65993595538668a21d884e949e3191d765301c"
+        },
+        {
+          "frame": 5000,
+          "ram": "951a42dc5486a50687d94f430f0a0535330280bb82006a605010a34cb81e89ad",
+          "video": "b2e768f519c028e34e03ceeb193c166b85ea2dbb9185716bf2703b26bf195f61"
+        }
+      ],
+      "resume_updates_per_24_frames": [
+        29,
+        29,
+        29
+      ]
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix.md",
+      "region": "ntsc-u",
+      "updates_per_120_frames": 120,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "b2f4a4cb78f18c1dd3328295e95ddf3289a6fadba761c5f01c76f6d4bc904170",
+          "video": "719947525e64f81bd1b8c8fd6dc3a4b3afc39c6a27d843e04abcae6dafc1de38"
+        },
+        {
+          "frame": 800,
+          "ram": "1d8114850f26dcd8d4f57a17580df0300958b7f5404ad4a4057da9671df386ac",
+          "video": "6f5251f06e120097368af24daad14396738466c473d536d76190ec2457a0c93f"
+        },
+        {
+          "frame": 1200,
+          "ram": "cd29c27f868b862ed3f7841ef4b6c685a6dddf52d9d843382f3fa0d6ca6b7663",
+          "video": "55518ed2f82dd14083936e8f5f0c971de69fc610237feb32f9e896349be48391"
+        },
+        {
+          "frame": 2400,
+          "ram": "0792326157896b5f6700cd1ad78abe18698d14cacd924f050869a21e24b507c1",
+          "video": "bd4a80068c349cfd01b33dec5fd959f5373978f809f0a1bfbfd9b86d03af9fcc"
+        },
+        {
+          "frame": 5000,
+          "ram": "fe32ae890c36fd5f53acc4ab6153cbc069477f9d1a1255aa0ed97763828da3a3",
+          "video": "2ebe8d874eb7833bf7866b5312f1a63465aeb6de17777cd80de68e8bef671c7c"
+        }
+      ],
+      "resume_updates_per_24_frames": [
+        24,
+        24,
+        24
+      ]
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix.md",
+      "region": "ntsc-j",
+      "updates_per_120_frames": 120,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "5f2f68b162a7857e07bb01a621df0214254cde013d0be7c38db1a9f2247785a8",
+          "video": "00d23a2852ce17b880254b7bc12027fda7647a3fde984766d45f6a6d51bc3e57"
+        },
+        {
+          "frame": 800,
+          "ram": "c549bc70f9d0d9363b6d591277559397cd34d78fe32f9e8762dee27999900b46",
+          "video": "6f5251f06e120097368af24daad14396738466c473d536d76190ec2457a0c93f"
+        },
+        {
+          "frame": 1200,
+          "ram": "d7c47d9e1c6d685803fc32a8274e983adeb0a9aa5500bfb7bc6973cad58a285d",
+          "video": "55518ed2f82dd14083936e8f5f0c971de69fc610237feb32f9e896349be48391"
+        },
+        {
+          "frame": 2400,
+          "ram": "5bb68b40fc4a907d788485c1ff0c3cca4ac7dfd05e9596b352975178d0fd2230",
+          "video": "bd4a80068c349cfd01b33dec5fd959f5373978f809f0a1bfbfd9b86d03af9fcc"
+        },
+        {
+          "frame": 5000,
+          "ram": "c471ee7a661f0ce5a9d4dfe6e7b89f0203e029ce75b24f76a3292b7e7682da3e",
+          "video": "2ebe8d874eb7833bf7866b5312f1a63465aeb6de17777cd80de68e8bef671c7c"
+        }
+      ],
+      "resume_updates_per_24_frames": [
+        24,
+        24,
+        24
+      ]
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_MusicResume.md",
+      "region": "pal",
+      "updates_per_120_frames": 144,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "e42c227a30f661b116aa8c381c079f03a0a57f823654ff0d025a642f2e420e05",
+          "video": "8977ee8091d3d7d7d8998fa479a0140493d05c1dd034dc870973348a9c2949cb"
+        },
+        {
+          "frame": 800,
+          "ram": "f0e3e42ca2999b4e8327e3dd55ab5f5ea8e8dbf07a02b4cb7e9c40dcb1dc6867",
+          "video": "fa9df9ec46a5e270d87cda7cdd8cc40da3f7bb533d54756cc32c8ac4700c19ec"
+        },
+        {
+          "frame": 1200,
+          "ram": "e845f0197be8d7ec7df2fd7abb0204b095be3b2d7dc09c6b73af77650600b712",
+          "video": "87c4bfd07d27fae8a2794d0bc09a5ca02cd865ce9c39b46e41f5e86404757878"
+        },
+        {
+          "frame": 2400,
+          "ram": "15cfc7a08b95f970c3b36d31bfbcc4bc7fd5ce48222fef59dd8d4da9a5933aac",
+          "video": "34e3c32528b837d039e8c4429d65993595538668a21d884e949e3191d765301c"
+        },
+        {
+          "frame": 5000,
+          "ram": "951a42dc5486a50687d94f430f0a0535330280bb82006a605010a34cb81e89ad",
+          "video": "b2e768f519c028e34e03ceeb193c166b85ea2dbb9185716bf2703b26bf195f61"
+        }
+      ],
+      "resume_updates_per_24_frames": [
+        29,
+        29,
+        29
+      ]
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_MusicResume.md",
+      "region": "ntsc-u",
+      "updates_per_120_frames": 120,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "b2f4a4cb78f18c1dd3328295e95ddf3289a6fadba761c5f01c76f6d4bc904170",
+          "video": "719947525e64f81bd1b8c8fd6dc3a4b3afc39c6a27d843e04abcae6dafc1de38"
+        },
+        {
+          "frame": 800,
+          "ram": "1d8114850f26dcd8d4f57a17580df0300958b7f5404ad4a4057da9671df386ac",
+          "video": "6f5251f06e120097368af24daad14396738466c473d536d76190ec2457a0c93f"
+        },
+        {
+          "frame": 1200,
+          "ram": "cd29c27f868b862ed3f7841ef4b6c685a6dddf52d9d843382f3fa0d6ca6b7663",
+          "video": "55518ed2f82dd14083936e8f5f0c971de69fc610237feb32f9e896349be48391"
+        },
+        {
+          "frame": 2400,
+          "ram": "0792326157896b5f6700cd1ad78abe18698d14cacd924f050869a21e24b507c1",
+          "video": "bd4a80068c349cfd01b33dec5fd959f5373978f809f0a1bfbfd9b86d03af9fcc"
+        },
+        {
+          "frame": 5000,
+          "ram": "fe32ae890c36fd5f53acc4ab6153cbc069477f9d1a1255aa0ed97763828da3a3",
+          "video": "2ebe8d874eb7833bf7866b5312f1a63465aeb6de17777cd80de68e8bef671c7c"
+        }
+      ],
+      "resume_updates_per_24_frames": [
+        24,
+        24,
+        24
+      ]
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_MusicResume.md",
+      "region": "ntsc-j",
+      "updates_per_120_frames": 120,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "5f2f68b162a7857e07bb01a621df0214254cde013d0be7c38db1a9f2247785a8",
+          "video": "00d23a2852ce17b880254b7bc12027fda7647a3fde984766d45f6a6d51bc3e57"
+        },
+        {
+          "frame": 800,
+          "ram": "c549bc70f9d0d9363b6d591277559397cd34d78fe32f9e8762dee27999900b46",
+          "video": "6f5251f06e120097368af24daad14396738466c473d536d76190ec2457a0c93f"
+        },
+        {
+          "frame": 1200,
+          "ram": "d7c47d9e1c6d685803fc32a8274e983adeb0a9aa5500bfb7bc6973cad58a285d",
+          "video": "55518ed2f82dd14083936e8f5f0c971de69fc610237feb32f9e896349be48391"
+        },
+        {
+          "frame": 2400,
+          "ram": "5bb68b40fc4a907d788485c1ff0c3cca4ac7dfd05e9596b352975178d0fd2230",
+          "video": "bd4a80068c349cfd01b33dec5fd959f5373978f809f0a1bfbfd9b86d03af9fcc"
+        },
+        {
+          "frame": 5000,
+          "ram": "c471ee7a661f0ce5a9d4dfe6e7b89f0203e029ce75b24f76a3292b7e7682da3e",
+          "video": "2ebe8d874eb7833bf7866b5312f1a63465aeb6de17777cd80de68e8bef671c7c"
+        }
+      ],
+      "resume_updates_per_24_frames": [
+        24,
+        24,
+        24
+      ]
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix_MusicResume.md",
+      "region": "pal",
+      "updates_per_120_frames": 144,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "e42c227a30f661b116aa8c381c079f03a0a57f823654ff0d025a642f2e420e05",
+          "video": "8977ee8091d3d7d7d8998fa479a0140493d05c1dd034dc870973348a9c2949cb"
+        },
+        {
+          "frame": 800,
+          "ram": "f0e3e42ca2999b4e8327e3dd55ab5f5ea8e8dbf07a02b4cb7e9c40dcb1dc6867",
+          "video": "fa9df9ec46a5e270d87cda7cdd8cc40da3f7bb533d54756cc32c8ac4700c19ec"
+        },
+        {
+          "frame": 1200,
+          "ram": "e845f0197be8d7ec7df2fd7abb0204b095be3b2d7dc09c6b73af77650600b712",
+          "video": "87c4bfd07d27fae8a2794d0bc09a5ca02cd865ce9c39b46e41f5e86404757878"
+        },
+        {
+          "frame": 2400,
+          "ram": "15cfc7a08b95f970c3b36d31bfbcc4bc7fd5ce48222fef59dd8d4da9a5933aac",
+          "video": "34e3c32528b837d039e8c4429d65993595538668a21d884e949e3191d765301c"
+        },
+        {
+          "frame": 5000,
+          "ram": "951a42dc5486a50687d94f430f0a0535330280bb82006a605010a34cb81e89ad",
+          "video": "b2e768f519c028e34e03ceeb193c166b85ea2dbb9185716bf2703b26bf195f61"
+        }
+      ],
+      "resume_updates_per_24_frames": [
+        29,
+        29,
+        29
+      ]
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix_MusicResume.md",
+      "region": "ntsc-u",
+      "updates_per_120_frames": 120,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "b2f4a4cb78f18c1dd3328295e95ddf3289a6fadba761c5f01c76f6d4bc904170",
+          "video": "719947525e64f81bd1b8c8fd6dc3a4b3afc39c6a27d843e04abcae6dafc1de38"
+        },
+        {
+          "frame": 800,
+          "ram": "1d8114850f26dcd8d4f57a17580df0300958b7f5404ad4a4057da9671df386ac",
+          "video": "6f5251f06e120097368af24daad14396738466c473d536d76190ec2457a0c93f"
+        },
+        {
+          "frame": 1200,
+          "ram": "cd29c27f868b862ed3f7841ef4b6c685a6dddf52d9d843382f3fa0d6ca6b7663",
+          "video": "55518ed2f82dd14083936e8f5f0c971de69fc610237feb32f9e896349be48391"
+        },
+        {
+          "frame": 2400,
+          "ram": "0792326157896b5f6700cd1ad78abe18698d14cacd924f050869a21e24b507c1",
+          "video": "bd4a80068c349cfd01b33dec5fd959f5373978f809f0a1bfbfd9b86d03af9fcc"
+        },
+        {
+          "frame": 5000,
+          "ram": "fe32ae890c36fd5f53acc4ab6153cbc069477f9d1a1255aa0ed97763828da3a3",
+          "video": "2ebe8d874eb7833bf7866b5312f1a63465aeb6de17777cd80de68e8bef671c7c"
+        }
+      ],
+      "resume_updates_per_24_frames": [
+        24,
+        24,
+        24
+      ]
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix_MusicResume.md",
+      "region": "ntsc-j",
+      "updates_per_120_frames": 120,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "5f2f68b162a7857e07bb01a621df0214254cde013d0be7c38db1a9f2247785a8",
+          "video": "00d23a2852ce17b880254b7bc12027fda7647a3fde984766d45f6a6d51bc3e57"
+        },
+        {
+          "frame": 800,
+          "ram": "c549bc70f9d0d9363b6d591277559397cd34d78fe32f9e8762dee27999900b46",
+          "video": "6f5251f06e120097368af24daad14396738466c473d536d76190ec2457a0c93f"
+        },
+        {
+          "frame": 1200,
+          "ram": "d7c47d9e1c6d685803fc32a8274e983adeb0a9aa5500bfb7bc6973cad58a285d",
+          "video": "55518ed2f82dd14083936e8f5f0c971de69fc610237feb32f9e896349be48391"
+        },
+        {
+          "frame": 2400,
+          "ram": "5bb68b40fc4a907d788485c1ff0c3cca4ac7dfd05e9596b352975178d0fd2230",
+          "video": "bd4a80068c349cfd01b33dec5fd959f5373978f809f0a1bfbfd9b86d03af9fcc"
+        },
+        {
+          "frame": 5000,
+          "ram": "c471ee7a661f0ce5a9d4dfe6e7b89f0203e029ce75b24f76a3292b7e7682da3e",
+          "video": "2ebe8d874eb7833bf7866b5312f1a63465aeb6de17777cd80de68e8bef671c7c"
+        }
+      ],
+      "resume_updates_per_24_frames": [
+        24,
+        24,
+        24
+      ]
+    },
+    {
       "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic.md",
       "region": "pal",
       "updates_per_120_frames": 144,
@@ -298,6 +631,339 @@
     },
     {
       "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic.md",
+      "region": "ntsc-j",
+      "updates_per_120_frames": 120,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "5f2f68b162a7857e07bb01a621df0214254cde013d0be7c38db1a9f2247785a8",
+          "video": "00d23a2852ce17b880254b7bc12027fda7647a3fde984766d45f6a6d51bc3e57"
+        },
+        {
+          "frame": 800,
+          "ram": "c549bc70f9d0d9363b6d591277559397cd34d78fe32f9e8762dee27999900b46",
+          "video": "6f5251f06e120097368af24daad14396738466c473d536d76190ec2457a0c93f"
+        },
+        {
+          "frame": 1200,
+          "ram": "d7c47d9e1c6d685803fc32a8274e983adeb0a9aa5500bfb7bc6973cad58a285d",
+          "video": "55518ed2f82dd14083936e8f5f0c971de69fc610237feb32f9e896349be48391"
+        },
+        {
+          "frame": 2400,
+          "ram": "5bb68b40fc4a907d788485c1ff0c3cca4ac7dfd05e9596b352975178d0fd2230",
+          "video": "bd4a80068c349cfd01b33dec5fd959f5373978f809f0a1bfbfd9b86d03af9fcc"
+        },
+        {
+          "frame": 5000,
+          "ram": "c471ee7a661f0ce5a9d4dfe6e7b89f0203e029ce75b24f76a3292b7e7682da3e",
+          "video": "2ebe8d874eb7833bf7866b5312f1a63465aeb6de17777cd80de68e8bef671c7c"
+        }
+      ],
+      "resume_updates_per_24_frames": [
+        24,
+        24,
+        24
+      ]
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix.md",
+      "region": "pal",
+      "updates_per_120_frames": 144,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "e42c227a30f661b116aa8c381c079f03a0a57f823654ff0d025a642f2e420e05",
+          "video": "8977ee8091d3d7d7d8998fa479a0140493d05c1dd034dc870973348a9c2949cb"
+        },
+        {
+          "frame": 800,
+          "ram": "f0e3e42ca2999b4e8327e3dd55ab5f5ea8e8dbf07a02b4cb7e9c40dcb1dc6867",
+          "video": "fa9df9ec46a5e270d87cda7cdd8cc40da3f7bb533d54756cc32c8ac4700c19ec"
+        },
+        {
+          "frame": 1200,
+          "ram": "e845f0197be8d7ec7df2fd7abb0204b095be3b2d7dc09c6b73af77650600b712",
+          "video": "87c4bfd07d27fae8a2794d0bc09a5ca02cd865ce9c39b46e41f5e86404757878"
+        },
+        {
+          "frame": 2400,
+          "ram": "15cfc7a08b95f970c3b36d31bfbcc4bc7fd5ce48222fef59dd8d4da9a5933aac",
+          "video": "34e3c32528b837d039e8c4429d65993595538668a21d884e949e3191d765301c"
+        },
+        {
+          "frame": 5000,
+          "ram": "951a42dc5486a50687d94f430f0a0535330280bb82006a605010a34cb81e89ad",
+          "video": "b2e768f519c028e34e03ceeb193c166b85ea2dbb9185716bf2703b26bf195f61"
+        }
+      ],
+      "resume_updates_per_24_frames": [
+        29,
+        29,
+        29
+      ]
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix.md",
+      "region": "ntsc-u",
+      "updates_per_120_frames": 120,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "b2f4a4cb78f18c1dd3328295e95ddf3289a6fadba761c5f01c76f6d4bc904170",
+          "video": "719947525e64f81bd1b8c8fd6dc3a4b3afc39c6a27d843e04abcae6dafc1de38"
+        },
+        {
+          "frame": 800,
+          "ram": "1d8114850f26dcd8d4f57a17580df0300958b7f5404ad4a4057da9671df386ac",
+          "video": "6f5251f06e120097368af24daad14396738466c473d536d76190ec2457a0c93f"
+        },
+        {
+          "frame": 1200,
+          "ram": "cd29c27f868b862ed3f7841ef4b6c685a6dddf52d9d843382f3fa0d6ca6b7663",
+          "video": "55518ed2f82dd14083936e8f5f0c971de69fc610237feb32f9e896349be48391"
+        },
+        {
+          "frame": 2400,
+          "ram": "0792326157896b5f6700cd1ad78abe18698d14cacd924f050869a21e24b507c1",
+          "video": "bd4a80068c349cfd01b33dec5fd959f5373978f809f0a1bfbfd9b86d03af9fcc"
+        },
+        {
+          "frame": 5000,
+          "ram": "fe32ae890c36fd5f53acc4ab6153cbc069477f9d1a1255aa0ed97763828da3a3",
+          "video": "2ebe8d874eb7833bf7866b5312f1a63465aeb6de17777cd80de68e8bef671c7c"
+        }
+      ],
+      "resume_updates_per_24_frames": [
+        24,
+        24,
+        24
+      ]
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix.md",
+      "region": "ntsc-j",
+      "updates_per_120_frames": 120,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "5f2f68b162a7857e07bb01a621df0214254cde013d0be7c38db1a9f2247785a8",
+          "video": "00d23a2852ce17b880254b7bc12027fda7647a3fde984766d45f6a6d51bc3e57"
+        },
+        {
+          "frame": 800,
+          "ram": "c549bc70f9d0d9363b6d591277559397cd34d78fe32f9e8762dee27999900b46",
+          "video": "6f5251f06e120097368af24daad14396738466c473d536d76190ec2457a0c93f"
+        },
+        {
+          "frame": 1200,
+          "ram": "d7c47d9e1c6d685803fc32a8274e983adeb0a9aa5500bfb7bc6973cad58a285d",
+          "video": "55518ed2f82dd14083936e8f5f0c971de69fc610237feb32f9e896349be48391"
+        },
+        {
+          "frame": 2400,
+          "ram": "5bb68b40fc4a907d788485c1ff0c3cca4ac7dfd05e9596b352975178d0fd2230",
+          "video": "bd4a80068c349cfd01b33dec5fd959f5373978f809f0a1bfbfd9b86d03af9fcc"
+        },
+        {
+          "frame": 5000,
+          "ram": "c471ee7a661f0ce5a9d4dfe6e7b89f0203e029ce75b24f76a3292b7e7682da3e",
+          "video": "2ebe8d874eb7833bf7866b5312f1a63465aeb6de17777cd80de68e8bef671c7c"
+        }
+      ],
+      "resume_updates_per_24_frames": [
+        24,
+        24,
+        24
+      ]
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_MusicResume.md",
+      "region": "pal",
+      "updates_per_120_frames": 144,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "e42c227a30f661b116aa8c381c079f03a0a57f823654ff0d025a642f2e420e05",
+          "video": "8977ee8091d3d7d7d8998fa479a0140493d05c1dd034dc870973348a9c2949cb"
+        },
+        {
+          "frame": 800,
+          "ram": "f0e3e42ca2999b4e8327e3dd55ab5f5ea8e8dbf07a02b4cb7e9c40dcb1dc6867",
+          "video": "fa9df9ec46a5e270d87cda7cdd8cc40da3f7bb533d54756cc32c8ac4700c19ec"
+        },
+        {
+          "frame": 1200,
+          "ram": "e845f0197be8d7ec7df2fd7abb0204b095be3b2d7dc09c6b73af77650600b712",
+          "video": "87c4bfd07d27fae8a2794d0bc09a5ca02cd865ce9c39b46e41f5e86404757878"
+        },
+        {
+          "frame": 2400,
+          "ram": "15cfc7a08b95f970c3b36d31bfbcc4bc7fd5ce48222fef59dd8d4da9a5933aac",
+          "video": "34e3c32528b837d039e8c4429d65993595538668a21d884e949e3191d765301c"
+        },
+        {
+          "frame": 5000,
+          "ram": "951a42dc5486a50687d94f430f0a0535330280bb82006a605010a34cb81e89ad",
+          "video": "b2e768f519c028e34e03ceeb193c166b85ea2dbb9185716bf2703b26bf195f61"
+        }
+      ],
+      "resume_updates_per_24_frames": [
+        29,
+        29,
+        29
+      ]
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_MusicResume.md",
+      "region": "ntsc-u",
+      "updates_per_120_frames": 120,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "b2f4a4cb78f18c1dd3328295e95ddf3289a6fadba761c5f01c76f6d4bc904170",
+          "video": "719947525e64f81bd1b8c8fd6dc3a4b3afc39c6a27d843e04abcae6dafc1de38"
+        },
+        {
+          "frame": 800,
+          "ram": "1d8114850f26dcd8d4f57a17580df0300958b7f5404ad4a4057da9671df386ac",
+          "video": "6f5251f06e120097368af24daad14396738466c473d536d76190ec2457a0c93f"
+        },
+        {
+          "frame": 1200,
+          "ram": "cd29c27f868b862ed3f7841ef4b6c685a6dddf52d9d843382f3fa0d6ca6b7663",
+          "video": "55518ed2f82dd14083936e8f5f0c971de69fc610237feb32f9e896349be48391"
+        },
+        {
+          "frame": 2400,
+          "ram": "0792326157896b5f6700cd1ad78abe18698d14cacd924f050869a21e24b507c1",
+          "video": "bd4a80068c349cfd01b33dec5fd959f5373978f809f0a1bfbfd9b86d03af9fcc"
+        },
+        {
+          "frame": 5000,
+          "ram": "fe32ae890c36fd5f53acc4ab6153cbc069477f9d1a1255aa0ed97763828da3a3",
+          "video": "2ebe8d874eb7833bf7866b5312f1a63465aeb6de17777cd80de68e8bef671c7c"
+        }
+      ],
+      "resume_updates_per_24_frames": [
+        24,
+        24,
+        24
+      ]
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_MusicResume.md",
+      "region": "ntsc-j",
+      "updates_per_120_frames": 120,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "5f2f68b162a7857e07bb01a621df0214254cde013d0be7c38db1a9f2247785a8",
+          "video": "00d23a2852ce17b880254b7bc12027fda7647a3fde984766d45f6a6d51bc3e57"
+        },
+        {
+          "frame": 800,
+          "ram": "c549bc70f9d0d9363b6d591277559397cd34d78fe32f9e8762dee27999900b46",
+          "video": "6f5251f06e120097368af24daad14396738466c473d536d76190ec2457a0c93f"
+        },
+        {
+          "frame": 1200,
+          "ram": "d7c47d9e1c6d685803fc32a8274e983adeb0a9aa5500bfb7bc6973cad58a285d",
+          "video": "55518ed2f82dd14083936e8f5f0c971de69fc610237feb32f9e896349be48391"
+        },
+        {
+          "frame": 2400,
+          "ram": "5bb68b40fc4a907d788485c1ff0c3cca4ac7dfd05e9596b352975178d0fd2230",
+          "video": "bd4a80068c349cfd01b33dec5fd959f5373978f809f0a1bfbfd9b86d03af9fcc"
+        },
+        {
+          "frame": 5000,
+          "ram": "c471ee7a661f0ce5a9d4dfe6e7b89f0203e029ce75b24f76a3292b7e7682da3e",
+          "video": "2ebe8d874eb7833bf7866b5312f1a63465aeb6de17777cd80de68e8bef671c7c"
+        }
+      ],
+      "resume_updates_per_24_frames": [
+        24,
+        24,
+        24
+      ]
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix_MusicResume.md",
+      "region": "pal",
+      "updates_per_120_frames": 144,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "e42c227a30f661b116aa8c381c079f03a0a57f823654ff0d025a642f2e420e05",
+          "video": "8977ee8091d3d7d7d8998fa479a0140493d05c1dd034dc870973348a9c2949cb"
+        },
+        {
+          "frame": 800,
+          "ram": "f0e3e42ca2999b4e8327e3dd55ab5f5ea8e8dbf07a02b4cb7e9c40dcb1dc6867",
+          "video": "fa9df9ec46a5e270d87cda7cdd8cc40da3f7bb533d54756cc32c8ac4700c19ec"
+        },
+        {
+          "frame": 1200,
+          "ram": "e845f0197be8d7ec7df2fd7abb0204b095be3b2d7dc09c6b73af77650600b712",
+          "video": "87c4bfd07d27fae8a2794d0bc09a5ca02cd865ce9c39b46e41f5e86404757878"
+        },
+        {
+          "frame": 2400,
+          "ram": "15cfc7a08b95f970c3b36d31bfbcc4bc7fd5ce48222fef59dd8d4da9a5933aac",
+          "video": "34e3c32528b837d039e8c4429d65993595538668a21d884e949e3191d765301c"
+        },
+        {
+          "frame": 5000,
+          "ram": "951a42dc5486a50687d94f430f0a0535330280bb82006a605010a34cb81e89ad",
+          "video": "b2e768f519c028e34e03ceeb193c166b85ea2dbb9185716bf2703b26bf195f61"
+        }
+      ],
+      "resume_updates_per_24_frames": [
+        29,
+        29,
+        29
+      ]
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix_MusicResume.md",
+      "region": "ntsc-u",
+      "updates_per_120_frames": 120,
+      "samples": [
+        {
+          "frame": 500,
+          "ram": "b2f4a4cb78f18c1dd3328295e95ddf3289a6fadba761c5f01c76f6d4bc904170",
+          "video": "719947525e64f81bd1b8c8fd6dc3a4b3afc39c6a27d843e04abcae6dafc1de38"
+        },
+        {
+          "frame": 800,
+          "ram": "1d8114850f26dcd8d4f57a17580df0300958b7f5404ad4a4057da9671df386ac",
+          "video": "6f5251f06e120097368af24daad14396738466c473d536d76190ec2457a0c93f"
+        },
+        {
+          "frame": 1200,
+          "ram": "cd29c27f868b862ed3f7841ef4b6c685a6dddf52d9d843382f3fa0d6ca6b7663",
+          "video": "55518ed2f82dd14083936e8f5f0c971de69fc610237feb32f9e896349be48391"
+        },
+        {
+          "frame": 2400,
+          "ram": "0792326157896b5f6700cd1ad78abe18698d14cacd924f050869a21e24b507c1",
+          "video": "bd4a80068c349cfd01b33dec5fd959f5373978f809f0a1bfbfd9b86d03af9fcc"
+        },
+        {
+          "frame": 5000,
+          "ram": "fe32ae890c36fd5f53acc4ab6153cbc069477f9d1a1255aa0ed97763828da3a3",
+          "video": "2ebe8d874eb7833bf7866b5312f1a63465aeb6de17777cd80de68e8bef671c7c"
+        }
+      ],
+      "resume_updates_per_24_frames": [
+        24,
+        24,
+        24
+      ]
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix_MusicResume.md",
       "region": "ntsc-j",
       "updates_per_120_frames": 120,
       "samples": [
@@ -1320,6 +1986,1482 @@
       "lowpass_range": 40
     },
     {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix.md",
+      "region": "pal",
+      "commands": [
+        {
+          "command": 1,
+          "sequence_sha256": "31b9fad8ab9636ffc71b80b0da087b17f5b2546cfe56bc3d81a38b7a9ce88e88"
+        },
+        {
+          "command": 2,
+          "sequence_sha256": "265f810b6005d0fbddf7d9e7b4c112a79013756562b595b6058a819fac6a0e4c"
+        },
+        {
+          "command": 3,
+          "sequence_sha256": "bae636f62ec1661f5d4f13dec5f0f522eb0ee4ddd5a000eeec944195ef8cb7a0"
+        },
+        {
+          "command": 4,
+          "sequence_sha256": "aa120e81093663d6ce1abf6438c3b396d78edc19028590448ffa7c3f62136287"
+        },
+        {
+          "command": 5,
+          "sequence_sha256": "4905f7481ed412e0dba8ddb4fa071e04b6239f9c6ee152a8c9aedf93b8d561ca"
+        },
+        {
+          "command": 6,
+          "sequence_sha256": "351e0a1b019a3fcc413d5bc562c2554406b6da11ee03967c31c200fa50fa3016"
+        },
+        {
+          "command": 7,
+          "sequence_sha256": "6835cbec3f005374abd3e089cfe7c7c1aef9a4b9d3fe55382b3d387a11ec9454"
+        },
+        {
+          "command": 8,
+          "sequence_sha256": "9aab288eaac96149318f16ccb228b358dcc0da2b884749d5f6868fe71380a73f"
+        },
+        {
+          "command": 9,
+          "sequence_sha256": "30ccd49da8b522befc8d306b3df9fd95594f3d1fcdd55f5c1fde11ca4514b2c0"
+        },
+        {
+          "command": 10,
+          "sequence_sha256": "66a5195353760ec877bdb24a33869e872d66b59eab2514dd72a74d1183280c64"
+        },
+        {
+          "command": 11,
+          "sequence_sha256": "e4433774ca14facc02aba0141dbb75742dbebd2a8e67160a4707bb21234dcc76"
+        },
+        {
+          "command": 12,
+          "sequence_sha256": "e63a69bb1e6004594cb0c3540e984d6da0bbd558300620ec2ce3efead46c67a7"
+        },
+        {
+          "command": 13,
+          "sequence_sha256": "ad5768310548c87a411aa996dba6f01bfb541f137cc79b5b1ff8c7b546d222d0"
+        },
+        {
+          "command": 14,
+          "sequence_sha256": "ba17e6f3b774675acd64ecc9cb6d1727e4788d0ff8eddbc2787ef6172cb59797"
+        },
+        {
+          "command": 15,
+          "sequence_sha256": "f41939fe801d4cddc4d89fe53d54ab9147c28688faa2908ee9ab5a6720b0c714"
+        },
+        {
+          "command": 16,
+          "sequence_sha256": "7c0c4697322808e36f8efe51620d803f349aa13a36065f20540b427e419da522"
+        },
+        {
+          "command": 17,
+          "sequence_sha256": "6bee5b040db00186b8d26402e4496328a66c175960f9fd303906ada9084427f0"
+        },
+        {
+          "command": 18,
+          "sequence_sha256": "c411f8707a2b0ea8c9f0de5e4a24161e79da017df44134def3b5d0ce0326f970"
+        },
+        {
+          "command": 19,
+          "sequence_sha256": "02e1f31fbc7c1a5efb78231f4be5664d11a2a57c34c86115debb828369fbe604"
+        },
+        {
+          "command": 20,
+          "sequence_sha256": "d38c14d46a2fa9d72d0ce295a7d5f5e9757475de800270e75f48dbd5621920df"
+        },
+        {
+          "command": 21,
+          "sequence_sha256": "ab377e872c0749ccbc0435aa6cc4c88ead1742e5ba0a59c19a2cf099e02495f8"
+        },
+        {
+          "command": 22,
+          "sequence_sha256": "3db90ec5a6d1c5ee43a0903e04c9a3dc6815e107e93e85dfeeaf701e3e8fad5a"
+        },
+        {
+          "command": 23,
+          "sequence_sha256": "add5a861b33ec5f510152d8aaf56d4029361922a52654666afd6fe35a48784b8"
+        },
+        {
+          "command": 24,
+          "sequence_sha256": "555c86aeb720605d4f15157d0410faed1be9ca46fcc10ef4972adaa82b62d34f"
+        },
+        {
+          "command": 25,
+          "sequence_sha256": "9edab72b39338b3ca90d91cb1c66695910ed41fde44d50dd417917efc3d40ce6"
+        },
+        {
+          "command": 26,
+          "sequence_sha256": "8ac53be065846def7ea75362042ed6f6673f4e589bedeabec89aa22ec48a93d1"
+        },
+        {
+          "command": 27,
+          "sequence_sha256": "8e1be735840c9397c3b2b4e950f5578c017fb2ac87be5438f375cc7d65abcd8c"
+        },
+        {
+          "command": 28,
+          "sequence_sha256": "94b283a4ef1aa6642e29c1b770269059ab8ed97507afb0142c9b923bfe8a3bdb"
+        },
+        {
+          "command": 29,
+          "sequence_sha256": "4b8a1fa9250bcf57484d271346d48b030995470d47e8d35b436abecac4f9ebed"
+        },
+        {
+          "command": 30,
+          "sequence_sha256": "1e8692930b12dd1172723972dd192c5f70aae4c5d042d9b3e565ab6871dace73"
+        },
+        {
+          "command": 31,
+          "sequence_sha256": "119bddc31123ae21687acf3bd5cef0d13391b941bdd9cb83b035d730c603d74f"
+        },
+        {
+          "command": 32,
+          "sequence_sha256": "5f6659cef819c37f03b0930f454245b031a3f61106b4112555d7ac9c952e83d8"
+        },
+        {
+          "command": 33,
+          "sequence_sha256": "6814aeab7494086bfc6a3c73aef4de7635cdbc70f2e07b8e46e7e10038b176c8"
+        },
+        {
+          "command": 34,
+          "sequence_sha256": "4e0dad080d8cc57a6979909f8050d5928c883ca44d82e37345de51ddb594217a"
+        },
+        {
+          "command": 35,
+          "sequence_sha256": "4c986e74f7d7ff8093d924fcf997a37b9f1fb4a8460d81e0856c95bcd83935e9"
+        },
+        {
+          "command": 36,
+          "sequence_sha256": "225498b488dff55cda3555658fc163e0d10b49473c4f56950bfd7b06129dbf0a"
+        },
+        {
+          "command": 37,
+          "sequence_sha256": "87e781f78636c98f85d706d7ac369572309786b43eb331b7bfab0d489ee34b38"
+        },
+        {
+          "command": 38,
+          "sequence_sha256": "6d1fc0d7f3318ae351074d034b27b43ec6c2c1bb78733ce8d77e47e35d2cde24"
+        },
+        {
+          "command": 39,
+          "sequence_sha256": "5555e5043eafdc07b74b6ec3565d45f926d908e2672194cc777be584762a5667"
+        }
+      ],
+      "audio_filter": "low-pass",
+      "lowpass_range": 40
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix.md",
+      "region": "ntsc-u",
+      "commands": [
+        {
+          "command": 1,
+          "sequence_sha256": "31b9fad8ab9636ffc71b80b0da087b17f5b2546cfe56bc3d81a38b7a9ce88e88"
+        },
+        {
+          "command": 2,
+          "sequence_sha256": "265f810b6005d0fbddf7d9e7b4c112a79013756562b595b6058a819fac6a0e4c"
+        },
+        {
+          "command": 3,
+          "sequence_sha256": "bae636f62ec1661f5d4f13dec5f0f522eb0ee4ddd5a000eeec944195ef8cb7a0"
+        },
+        {
+          "command": 4,
+          "sequence_sha256": "aa120e81093663d6ce1abf6438c3b396d78edc19028590448ffa7c3f62136287"
+        },
+        {
+          "command": 5,
+          "sequence_sha256": "4905f7481ed412e0dba8ddb4fa071e04b6239f9c6ee152a8c9aedf93b8d561ca"
+        },
+        {
+          "command": 6,
+          "sequence_sha256": "351e0a1b019a3fcc413d5bc562c2554406b6da11ee03967c31c200fa50fa3016"
+        },
+        {
+          "command": 7,
+          "sequence_sha256": "6835cbec3f005374abd3e089cfe7c7c1aef9a4b9d3fe55382b3d387a11ec9454"
+        },
+        {
+          "command": 8,
+          "sequence_sha256": "9aab288eaac96149318f16ccb228b358dcc0da2b884749d5f6868fe71380a73f"
+        },
+        {
+          "command": 9,
+          "sequence_sha256": "30ccd49da8b522befc8d306b3df9fd95594f3d1fcdd55f5c1fde11ca4514b2c0"
+        },
+        {
+          "command": 10,
+          "sequence_sha256": "66a5195353760ec877bdb24a33869e872d66b59eab2514dd72a74d1183280c64"
+        },
+        {
+          "command": 11,
+          "sequence_sha256": "e4433774ca14facc02aba0141dbb75742dbebd2a8e67160a4707bb21234dcc76"
+        },
+        {
+          "command": 12,
+          "sequence_sha256": "e63a69bb1e6004594cb0c3540e984d6da0bbd558300620ec2ce3efead46c67a7"
+        },
+        {
+          "command": 13,
+          "sequence_sha256": "ad5768310548c87a411aa996dba6f01bfb541f137cc79b5b1ff8c7b546d222d0"
+        },
+        {
+          "command": 14,
+          "sequence_sha256": "ba17e6f3b774675acd64ecc9cb6d1727e4788d0ff8eddbc2787ef6172cb59797"
+        },
+        {
+          "command": 15,
+          "sequence_sha256": "f41939fe801d4cddc4d89fe53d54ab9147c28688faa2908ee9ab5a6720b0c714"
+        },
+        {
+          "command": 16,
+          "sequence_sha256": "7c0c4697322808e36f8efe51620d803f349aa13a36065f20540b427e419da522"
+        },
+        {
+          "command": 17,
+          "sequence_sha256": "6bee5b040db00186b8d26402e4496328a66c175960f9fd303906ada9084427f0"
+        },
+        {
+          "command": 18,
+          "sequence_sha256": "c411f8707a2b0ea8c9f0de5e4a24161e79da017df44134def3b5d0ce0326f970"
+        },
+        {
+          "command": 19,
+          "sequence_sha256": "02e1f31fbc7c1a5efb78231f4be5664d11a2a57c34c86115debb828369fbe604"
+        },
+        {
+          "command": 20,
+          "sequence_sha256": "d38c14d46a2fa9d72d0ce295a7d5f5e9757475de800270e75f48dbd5621920df"
+        },
+        {
+          "command": 21,
+          "sequence_sha256": "ab377e872c0749ccbc0435aa6cc4c88ead1742e5ba0a59c19a2cf099e02495f8"
+        },
+        {
+          "command": 22,
+          "sequence_sha256": "3db90ec5a6d1c5ee43a0903e04c9a3dc6815e107e93e85dfeeaf701e3e8fad5a"
+        },
+        {
+          "command": 23,
+          "sequence_sha256": "add5a861b33ec5f510152d8aaf56d4029361922a52654666afd6fe35a48784b8"
+        },
+        {
+          "command": 24,
+          "sequence_sha256": "555c86aeb720605d4f15157d0410faed1be9ca46fcc10ef4972adaa82b62d34f"
+        },
+        {
+          "command": 25,
+          "sequence_sha256": "9edab72b39338b3ca90d91cb1c66695910ed41fde44d50dd417917efc3d40ce6"
+        },
+        {
+          "command": 26,
+          "sequence_sha256": "8ac53be065846def7ea75362042ed6f6673f4e589bedeabec89aa22ec48a93d1"
+        },
+        {
+          "command": 27,
+          "sequence_sha256": "8e1be735840c9397c3b2b4e950f5578c017fb2ac87be5438f375cc7d65abcd8c"
+        },
+        {
+          "command": 28,
+          "sequence_sha256": "94b283a4ef1aa6642e29c1b770269059ab8ed97507afb0142c9b923bfe8a3bdb"
+        },
+        {
+          "command": 29,
+          "sequence_sha256": "4b8a1fa9250bcf57484d271346d48b030995470d47e8d35b436abecac4f9ebed"
+        },
+        {
+          "command": 30,
+          "sequence_sha256": "1e8692930b12dd1172723972dd192c5f70aae4c5d042d9b3e565ab6871dace73"
+        },
+        {
+          "command": 31,
+          "sequence_sha256": "119bddc31123ae21687acf3bd5cef0d13391b941bdd9cb83b035d730c603d74f"
+        },
+        {
+          "command": 32,
+          "sequence_sha256": "5f6659cef819c37f03b0930f454245b031a3f61106b4112555d7ac9c952e83d8"
+        },
+        {
+          "command": 33,
+          "sequence_sha256": "6814aeab7494086bfc6a3c73aef4de7635cdbc70f2e07b8e46e7e10038b176c8"
+        },
+        {
+          "command": 34,
+          "sequence_sha256": "4e0dad080d8cc57a6979909f8050d5928c883ca44d82e37345de51ddb594217a"
+        },
+        {
+          "command": 35,
+          "sequence_sha256": "4c986e74f7d7ff8093d924fcf997a37b9f1fb4a8460d81e0856c95bcd83935e9"
+        },
+        {
+          "command": 36,
+          "sequence_sha256": "225498b488dff55cda3555658fc163e0d10b49473c4f56950bfd7b06129dbf0a"
+        },
+        {
+          "command": 37,
+          "sequence_sha256": "87e781f78636c98f85d706d7ac369572309786b43eb331b7bfab0d489ee34b38"
+        },
+        {
+          "command": 38,
+          "sequence_sha256": "6d1fc0d7f3318ae351074d034b27b43ec6c2c1bb78733ce8d77e47e35d2cde24"
+        },
+        {
+          "command": 39,
+          "sequence_sha256": "5555e5043eafdc07b74b6ec3565d45f926d908e2672194cc777be584762a5667"
+        }
+      ],
+      "audio_filter": "low-pass",
+      "lowpass_range": 40
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix.md",
+      "region": "ntsc-j",
+      "commands": [
+        {
+          "command": 1,
+          "sequence_sha256": "31b9fad8ab9636ffc71b80b0da087b17f5b2546cfe56bc3d81a38b7a9ce88e88"
+        },
+        {
+          "command": 2,
+          "sequence_sha256": "265f810b6005d0fbddf7d9e7b4c112a79013756562b595b6058a819fac6a0e4c"
+        },
+        {
+          "command": 3,
+          "sequence_sha256": "bae636f62ec1661f5d4f13dec5f0f522eb0ee4ddd5a000eeec944195ef8cb7a0"
+        },
+        {
+          "command": 4,
+          "sequence_sha256": "aa120e81093663d6ce1abf6438c3b396d78edc19028590448ffa7c3f62136287"
+        },
+        {
+          "command": 5,
+          "sequence_sha256": "4905f7481ed412e0dba8ddb4fa071e04b6239f9c6ee152a8c9aedf93b8d561ca"
+        },
+        {
+          "command": 6,
+          "sequence_sha256": "351e0a1b019a3fcc413d5bc562c2554406b6da11ee03967c31c200fa50fa3016"
+        },
+        {
+          "command": 7,
+          "sequence_sha256": "6835cbec3f005374abd3e089cfe7c7c1aef9a4b9d3fe55382b3d387a11ec9454"
+        },
+        {
+          "command": 8,
+          "sequence_sha256": "9aab288eaac96149318f16ccb228b358dcc0da2b884749d5f6868fe71380a73f"
+        },
+        {
+          "command": 9,
+          "sequence_sha256": "30ccd49da8b522befc8d306b3df9fd95594f3d1fcdd55f5c1fde11ca4514b2c0"
+        },
+        {
+          "command": 10,
+          "sequence_sha256": "66a5195353760ec877bdb24a33869e872d66b59eab2514dd72a74d1183280c64"
+        },
+        {
+          "command": 11,
+          "sequence_sha256": "e4433774ca14facc02aba0141dbb75742dbebd2a8e67160a4707bb21234dcc76"
+        },
+        {
+          "command": 12,
+          "sequence_sha256": "e63a69bb1e6004594cb0c3540e984d6da0bbd558300620ec2ce3efead46c67a7"
+        },
+        {
+          "command": 13,
+          "sequence_sha256": "ad5768310548c87a411aa996dba6f01bfb541f137cc79b5b1ff8c7b546d222d0"
+        },
+        {
+          "command": 14,
+          "sequence_sha256": "ba17e6f3b774675acd64ecc9cb6d1727e4788d0ff8eddbc2787ef6172cb59797"
+        },
+        {
+          "command": 15,
+          "sequence_sha256": "f41939fe801d4cddc4d89fe53d54ab9147c28688faa2908ee9ab5a6720b0c714"
+        },
+        {
+          "command": 16,
+          "sequence_sha256": "7c0c4697322808e36f8efe51620d803f349aa13a36065f20540b427e419da522"
+        },
+        {
+          "command": 17,
+          "sequence_sha256": "6bee5b040db00186b8d26402e4496328a66c175960f9fd303906ada9084427f0"
+        },
+        {
+          "command": 18,
+          "sequence_sha256": "c411f8707a2b0ea8c9f0de5e4a24161e79da017df44134def3b5d0ce0326f970"
+        },
+        {
+          "command": 19,
+          "sequence_sha256": "02e1f31fbc7c1a5efb78231f4be5664d11a2a57c34c86115debb828369fbe604"
+        },
+        {
+          "command": 20,
+          "sequence_sha256": "d38c14d46a2fa9d72d0ce295a7d5f5e9757475de800270e75f48dbd5621920df"
+        },
+        {
+          "command": 21,
+          "sequence_sha256": "ab377e872c0749ccbc0435aa6cc4c88ead1742e5ba0a59c19a2cf099e02495f8"
+        },
+        {
+          "command": 22,
+          "sequence_sha256": "3db90ec5a6d1c5ee43a0903e04c9a3dc6815e107e93e85dfeeaf701e3e8fad5a"
+        },
+        {
+          "command": 23,
+          "sequence_sha256": "add5a861b33ec5f510152d8aaf56d4029361922a52654666afd6fe35a48784b8"
+        },
+        {
+          "command": 24,
+          "sequence_sha256": "555c86aeb720605d4f15157d0410faed1be9ca46fcc10ef4972adaa82b62d34f"
+        },
+        {
+          "command": 25,
+          "sequence_sha256": "9edab72b39338b3ca90d91cb1c66695910ed41fde44d50dd417917efc3d40ce6"
+        },
+        {
+          "command": 26,
+          "sequence_sha256": "8ac53be065846def7ea75362042ed6f6673f4e589bedeabec89aa22ec48a93d1"
+        },
+        {
+          "command": 27,
+          "sequence_sha256": "8e1be735840c9397c3b2b4e950f5578c017fb2ac87be5438f375cc7d65abcd8c"
+        },
+        {
+          "command": 28,
+          "sequence_sha256": "94b283a4ef1aa6642e29c1b770269059ab8ed97507afb0142c9b923bfe8a3bdb"
+        },
+        {
+          "command": 29,
+          "sequence_sha256": "4b8a1fa9250bcf57484d271346d48b030995470d47e8d35b436abecac4f9ebed"
+        },
+        {
+          "command": 30,
+          "sequence_sha256": "1e8692930b12dd1172723972dd192c5f70aae4c5d042d9b3e565ab6871dace73"
+        },
+        {
+          "command": 31,
+          "sequence_sha256": "119bddc31123ae21687acf3bd5cef0d13391b941bdd9cb83b035d730c603d74f"
+        },
+        {
+          "command": 32,
+          "sequence_sha256": "5f6659cef819c37f03b0930f454245b031a3f61106b4112555d7ac9c952e83d8"
+        },
+        {
+          "command": 33,
+          "sequence_sha256": "6814aeab7494086bfc6a3c73aef4de7635cdbc70f2e07b8e46e7e10038b176c8"
+        },
+        {
+          "command": 34,
+          "sequence_sha256": "4e0dad080d8cc57a6979909f8050d5928c883ca44d82e37345de51ddb594217a"
+        },
+        {
+          "command": 35,
+          "sequence_sha256": "4c986e74f7d7ff8093d924fcf997a37b9f1fb4a8460d81e0856c95bcd83935e9"
+        },
+        {
+          "command": 36,
+          "sequence_sha256": "225498b488dff55cda3555658fc163e0d10b49473c4f56950bfd7b06129dbf0a"
+        },
+        {
+          "command": 37,
+          "sequence_sha256": "87e781f78636c98f85d706d7ac369572309786b43eb331b7bfab0d489ee34b38"
+        },
+        {
+          "command": 38,
+          "sequence_sha256": "6d1fc0d7f3318ae351074d034b27b43ec6c2c1bb78733ce8d77e47e35d2cde24"
+        },
+        {
+          "command": 39,
+          "sequence_sha256": "5555e5043eafdc07b74b6ec3565d45f926d908e2672194cc777be584762a5667"
+        }
+      ],
+      "audio_filter": "low-pass",
+      "lowpass_range": 40
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_MusicResume.md",
+      "region": "pal",
+      "commands": [
+        {
+          "command": 1,
+          "sequence_sha256": "31b9fad8ab9636ffc71b80b0da087b17f5b2546cfe56bc3d81a38b7a9ce88e88"
+        },
+        {
+          "command": 2,
+          "sequence_sha256": "265f810b6005d0fbddf7d9e7b4c112a79013756562b595b6058a819fac6a0e4c"
+        },
+        {
+          "command": 3,
+          "sequence_sha256": "bae636f62ec1661f5d4f13dec5f0f522eb0ee4ddd5a000eeec944195ef8cb7a0"
+        },
+        {
+          "command": 4,
+          "sequence_sha256": "aa120e81093663d6ce1abf6438c3b396d78edc19028590448ffa7c3f62136287"
+        },
+        {
+          "command": 5,
+          "sequence_sha256": "4905f7481ed412e0dba8ddb4fa071e04b6239f9c6ee152a8c9aedf93b8d561ca"
+        },
+        {
+          "command": 6,
+          "sequence_sha256": "351e0a1b019a3fcc413d5bc562c2554406b6da11ee03967c31c200fa50fa3016"
+        },
+        {
+          "command": 7,
+          "sequence_sha256": "6835cbec3f005374abd3e089cfe7c7c1aef9a4b9d3fe55382b3d387a11ec9454"
+        },
+        {
+          "command": 8,
+          "sequence_sha256": "9aab288eaac96149318f16ccb228b358dcc0da2b884749d5f6868fe71380a73f"
+        },
+        {
+          "command": 9,
+          "sequence_sha256": "30ccd49da8b522befc8d306b3df9fd95594f3d1fcdd55f5c1fde11ca4514b2c0"
+        },
+        {
+          "command": 10,
+          "sequence_sha256": "66a5195353760ec877bdb24a33869e872d66b59eab2514dd72a74d1183280c64"
+        },
+        {
+          "command": 11,
+          "sequence_sha256": "e4433774ca14facc02aba0141dbb75742dbebd2a8e67160a4707bb21234dcc76"
+        },
+        {
+          "command": 12,
+          "sequence_sha256": "e63a69bb1e6004594cb0c3540e984d6da0bbd558300620ec2ce3efead46c67a7"
+        },
+        {
+          "command": 13,
+          "sequence_sha256": "ad5768310548c87a411aa996dba6f01bfb541f137cc79b5b1ff8c7b546d222d0"
+        },
+        {
+          "command": 14,
+          "sequence_sha256": "ba17e6f3b774675acd64ecc9cb6d1727e4788d0ff8eddbc2787ef6172cb59797"
+        },
+        {
+          "command": 15,
+          "sequence_sha256": "f41939fe801d4cddc4d89fe53d54ab9147c28688faa2908ee9ab5a6720b0c714"
+        },
+        {
+          "command": 16,
+          "sequence_sha256": "7c0c4697322808e36f8efe51620d803f349aa13a36065f20540b427e419da522"
+        },
+        {
+          "command": 17,
+          "sequence_sha256": "6bee5b040db00186b8d26402e4496328a66c175960f9fd303906ada9084427f0"
+        },
+        {
+          "command": 18,
+          "sequence_sha256": "c411f8707a2b0ea8c9f0de5e4a24161e79da017df44134def3b5d0ce0326f970"
+        },
+        {
+          "command": 19,
+          "sequence_sha256": "02e1f31fbc7c1a5efb78231f4be5664d11a2a57c34c86115debb828369fbe604"
+        },
+        {
+          "command": 20,
+          "sequence_sha256": "d38c14d46a2fa9d72d0ce295a7d5f5e9757475de800270e75f48dbd5621920df"
+        },
+        {
+          "command": 21,
+          "sequence_sha256": "ab377e872c0749ccbc0435aa6cc4c88ead1742e5ba0a59c19a2cf099e02495f8"
+        },
+        {
+          "command": 22,
+          "sequence_sha256": "3db90ec5a6d1c5ee43a0903e04c9a3dc6815e107e93e85dfeeaf701e3e8fad5a"
+        },
+        {
+          "command": 23,
+          "sequence_sha256": "add5a861b33ec5f510152d8aaf56d4029361922a52654666afd6fe35a48784b8"
+        },
+        {
+          "command": 24,
+          "sequence_sha256": "555c86aeb720605d4f15157d0410faed1be9ca46fcc10ef4972adaa82b62d34f"
+        },
+        {
+          "command": 25,
+          "sequence_sha256": "9edab72b39338b3ca90d91cb1c66695910ed41fde44d50dd417917efc3d40ce6"
+        },
+        {
+          "command": 26,
+          "sequence_sha256": "8ac53be065846def7ea75362042ed6f6673f4e589bedeabec89aa22ec48a93d1"
+        },
+        {
+          "command": 27,
+          "sequence_sha256": "8e1be735840c9397c3b2b4e950f5578c017fb2ac87be5438f375cc7d65abcd8c"
+        },
+        {
+          "command": 28,
+          "sequence_sha256": "94b283a4ef1aa6642e29c1b770269059ab8ed97507afb0142c9b923bfe8a3bdb"
+        },
+        {
+          "command": 29,
+          "sequence_sha256": "4b8a1fa9250bcf57484d271346d48b030995470d47e8d35b436abecac4f9ebed"
+        },
+        {
+          "command": 30,
+          "sequence_sha256": "1e8692930b12dd1172723972dd192c5f70aae4c5d042d9b3e565ab6871dace73"
+        },
+        {
+          "command": 31,
+          "sequence_sha256": "119bddc31123ae21687acf3bd5cef0d13391b941bdd9cb83b035d730c603d74f"
+        },
+        {
+          "command": 32,
+          "sequence_sha256": "5f6659cef819c37f03b0930f454245b031a3f61106b4112555d7ac9c952e83d8"
+        },
+        {
+          "command": 33,
+          "sequence_sha256": "6814aeab7494086bfc6a3c73aef4de7635cdbc70f2e07b8e46e7e10038b176c8"
+        },
+        {
+          "command": 34,
+          "sequence_sha256": "4e0dad080d8cc57a6979909f8050d5928c883ca44d82e37345de51ddb594217a"
+        },
+        {
+          "command": 35,
+          "sequence_sha256": "4c986e74f7d7ff8093d924fcf997a37b9f1fb4a8460d81e0856c95bcd83935e9"
+        },
+        {
+          "command": 36,
+          "sequence_sha256": "225498b488dff55cda3555658fc163e0d10b49473c4f56950bfd7b06129dbf0a"
+        },
+        {
+          "command": 37,
+          "sequence_sha256": "87e781f78636c98f85d706d7ac369572309786b43eb331b7bfab0d489ee34b38"
+        },
+        {
+          "command": 38,
+          "sequence_sha256": "6d1fc0d7f3318ae351074d034b27b43ec6c2c1bb78733ce8d77e47e35d2cde24"
+        },
+        {
+          "command": 39,
+          "sequence_sha256": "5555e5043eafdc07b74b6ec3565d45f926d908e2672194cc777be584762a5667"
+        }
+      ],
+      "audio_filter": "low-pass",
+      "lowpass_range": 40
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_MusicResume.md",
+      "region": "ntsc-u",
+      "commands": [
+        {
+          "command": 1,
+          "sequence_sha256": "31b9fad8ab9636ffc71b80b0da087b17f5b2546cfe56bc3d81a38b7a9ce88e88"
+        },
+        {
+          "command": 2,
+          "sequence_sha256": "265f810b6005d0fbddf7d9e7b4c112a79013756562b595b6058a819fac6a0e4c"
+        },
+        {
+          "command": 3,
+          "sequence_sha256": "bae636f62ec1661f5d4f13dec5f0f522eb0ee4ddd5a000eeec944195ef8cb7a0"
+        },
+        {
+          "command": 4,
+          "sequence_sha256": "aa120e81093663d6ce1abf6438c3b396d78edc19028590448ffa7c3f62136287"
+        },
+        {
+          "command": 5,
+          "sequence_sha256": "4905f7481ed412e0dba8ddb4fa071e04b6239f9c6ee152a8c9aedf93b8d561ca"
+        },
+        {
+          "command": 6,
+          "sequence_sha256": "351e0a1b019a3fcc413d5bc562c2554406b6da11ee03967c31c200fa50fa3016"
+        },
+        {
+          "command": 7,
+          "sequence_sha256": "6835cbec3f005374abd3e089cfe7c7c1aef9a4b9d3fe55382b3d387a11ec9454"
+        },
+        {
+          "command": 8,
+          "sequence_sha256": "9aab288eaac96149318f16ccb228b358dcc0da2b884749d5f6868fe71380a73f"
+        },
+        {
+          "command": 9,
+          "sequence_sha256": "30ccd49da8b522befc8d306b3df9fd95594f3d1fcdd55f5c1fde11ca4514b2c0"
+        },
+        {
+          "command": 10,
+          "sequence_sha256": "66a5195353760ec877bdb24a33869e872d66b59eab2514dd72a74d1183280c64"
+        },
+        {
+          "command": 11,
+          "sequence_sha256": "e4433774ca14facc02aba0141dbb75742dbebd2a8e67160a4707bb21234dcc76"
+        },
+        {
+          "command": 12,
+          "sequence_sha256": "e63a69bb1e6004594cb0c3540e984d6da0bbd558300620ec2ce3efead46c67a7"
+        },
+        {
+          "command": 13,
+          "sequence_sha256": "ad5768310548c87a411aa996dba6f01bfb541f137cc79b5b1ff8c7b546d222d0"
+        },
+        {
+          "command": 14,
+          "sequence_sha256": "ba17e6f3b774675acd64ecc9cb6d1727e4788d0ff8eddbc2787ef6172cb59797"
+        },
+        {
+          "command": 15,
+          "sequence_sha256": "f41939fe801d4cddc4d89fe53d54ab9147c28688faa2908ee9ab5a6720b0c714"
+        },
+        {
+          "command": 16,
+          "sequence_sha256": "7c0c4697322808e36f8efe51620d803f349aa13a36065f20540b427e419da522"
+        },
+        {
+          "command": 17,
+          "sequence_sha256": "6bee5b040db00186b8d26402e4496328a66c175960f9fd303906ada9084427f0"
+        },
+        {
+          "command": 18,
+          "sequence_sha256": "c411f8707a2b0ea8c9f0de5e4a24161e79da017df44134def3b5d0ce0326f970"
+        },
+        {
+          "command": 19,
+          "sequence_sha256": "02e1f31fbc7c1a5efb78231f4be5664d11a2a57c34c86115debb828369fbe604"
+        },
+        {
+          "command": 20,
+          "sequence_sha256": "d38c14d46a2fa9d72d0ce295a7d5f5e9757475de800270e75f48dbd5621920df"
+        },
+        {
+          "command": 21,
+          "sequence_sha256": "ab377e872c0749ccbc0435aa6cc4c88ead1742e5ba0a59c19a2cf099e02495f8"
+        },
+        {
+          "command": 22,
+          "sequence_sha256": "3db90ec5a6d1c5ee43a0903e04c9a3dc6815e107e93e85dfeeaf701e3e8fad5a"
+        },
+        {
+          "command": 23,
+          "sequence_sha256": "add5a861b33ec5f510152d8aaf56d4029361922a52654666afd6fe35a48784b8"
+        },
+        {
+          "command": 24,
+          "sequence_sha256": "555c86aeb720605d4f15157d0410faed1be9ca46fcc10ef4972adaa82b62d34f"
+        },
+        {
+          "command": 25,
+          "sequence_sha256": "9edab72b39338b3ca90d91cb1c66695910ed41fde44d50dd417917efc3d40ce6"
+        },
+        {
+          "command": 26,
+          "sequence_sha256": "8ac53be065846def7ea75362042ed6f6673f4e589bedeabec89aa22ec48a93d1"
+        },
+        {
+          "command": 27,
+          "sequence_sha256": "8e1be735840c9397c3b2b4e950f5578c017fb2ac87be5438f375cc7d65abcd8c"
+        },
+        {
+          "command": 28,
+          "sequence_sha256": "94b283a4ef1aa6642e29c1b770269059ab8ed97507afb0142c9b923bfe8a3bdb"
+        },
+        {
+          "command": 29,
+          "sequence_sha256": "4b8a1fa9250bcf57484d271346d48b030995470d47e8d35b436abecac4f9ebed"
+        },
+        {
+          "command": 30,
+          "sequence_sha256": "1e8692930b12dd1172723972dd192c5f70aae4c5d042d9b3e565ab6871dace73"
+        },
+        {
+          "command": 31,
+          "sequence_sha256": "119bddc31123ae21687acf3bd5cef0d13391b941bdd9cb83b035d730c603d74f"
+        },
+        {
+          "command": 32,
+          "sequence_sha256": "5f6659cef819c37f03b0930f454245b031a3f61106b4112555d7ac9c952e83d8"
+        },
+        {
+          "command": 33,
+          "sequence_sha256": "6814aeab7494086bfc6a3c73aef4de7635cdbc70f2e07b8e46e7e10038b176c8"
+        },
+        {
+          "command": 34,
+          "sequence_sha256": "4e0dad080d8cc57a6979909f8050d5928c883ca44d82e37345de51ddb594217a"
+        },
+        {
+          "command": 35,
+          "sequence_sha256": "4c986e74f7d7ff8093d924fcf997a37b9f1fb4a8460d81e0856c95bcd83935e9"
+        },
+        {
+          "command": 36,
+          "sequence_sha256": "225498b488dff55cda3555658fc163e0d10b49473c4f56950bfd7b06129dbf0a"
+        },
+        {
+          "command": 37,
+          "sequence_sha256": "87e781f78636c98f85d706d7ac369572309786b43eb331b7bfab0d489ee34b38"
+        },
+        {
+          "command": 38,
+          "sequence_sha256": "6d1fc0d7f3318ae351074d034b27b43ec6c2c1bb78733ce8d77e47e35d2cde24"
+        },
+        {
+          "command": 39,
+          "sequence_sha256": "5555e5043eafdc07b74b6ec3565d45f926d908e2672194cc777be584762a5667"
+        }
+      ],
+      "audio_filter": "low-pass",
+      "lowpass_range": 40
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_MusicResume.md",
+      "region": "ntsc-j",
+      "commands": [
+        {
+          "command": 1,
+          "sequence_sha256": "31b9fad8ab9636ffc71b80b0da087b17f5b2546cfe56bc3d81a38b7a9ce88e88"
+        },
+        {
+          "command": 2,
+          "sequence_sha256": "265f810b6005d0fbddf7d9e7b4c112a79013756562b595b6058a819fac6a0e4c"
+        },
+        {
+          "command": 3,
+          "sequence_sha256": "bae636f62ec1661f5d4f13dec5f0f522eb0ee4ddd5a000eeec944195ef8cb7a0"
+        },
+        {
+          "command": 4,
+          "sequence_sha256": "aa120e81093663d6ce1abf6438c3b396d78edc19028590448ffa7c3f62136287"
+        },
+        {
+          "command": 5,
+          "sequence_sha256": "4905f7481ed412e0dba8ddb4fa071e04b6239f9c6ee152a8c9aedf93b8d561ca"
+        },
+        {
+          "command": 6,
+          "sequence_sha256": "351e0a1b019a3fcc413d5bc562c2554406b6da11ee03967c31c200fa50fa3016"
+        },
+        {
+          "command": 7,
+          "sequence_sha256": "6835cbec3f005374abd3e089cfe7c7c1aef9a4b9d3fe55382b3d387a11ec9454"
+        },
+        {
+          "command": 8,
+          "sequence_sha256": "9aab288eaac96149318f16ccb228b358dcc0da2b884749d5f6868fe71380a73f"
+        },
+        {
+          "command": 9,
+          "sequence_sha256": "30ccd49da8b522befc8d306b3df9fd95594f3d1fcdd55f5c1fde11ca4514b2c0"
+        },
+        {
+          "command": 10,
+          "sequence_sha256": "66a5195353760ec877bdb24a33869e872d66b59eab2514dd72a74d1183280c64"
+        },
+        {
+          "command": 11,
+          "sequence_sha256": "e4433774ca14facc02aba0141dbb75742dbebd2a8e67160a4707bb21234dcc76"
+        },
+        {
+          "command": 12,
+          "sequence_sha256": "e63a69bb1e6004594cb0c3540e984d6da0bbd558300620ec2ce3efead46c67a7"
+        },
+        {
+          "command": 13,
+          "sequence_sha256": "ad5768310548c87a411aa996dba6f01bfb541f137cc79b5b1ff8c7b546d222d0"
+        },
+        {
+          "command": 14,
+          "sequence_sha256": "ba17e6f3b774675acd64ecc9cb6d1727e4788d0ff8eddbc2787ef6172cb59797"
+        },
+        {
+          "command": 15,
+          "sequence_sha256": "f41939fe801d4cddc4d89fe53d54ab9147c28688faa2908ee9ab5a6720b0c714"
+        },
+        {
+          "command": 16,
+          "sequence_sha256": "7c0c4697322808e36f8efe51620d803f349aa13a36065f20540b427e419da522"
+        },
+        {
+          "command": 17,
+          "sequence_sha256": "6bee5b040db00186b8d26402e4496328a66c175960f9fd303906ada9084427f0"
+        },
+        {
+          "command": 18,
+          "sequence_sha256": "c411f8707a2b0ea8c9f0de5e4a24161e79da017df44134def3b5d0ce0326f970"
+        },
+        {
+          "command": 19,
+          "sequence_sha256": "02e1f31fbc7c1a5efb78231f4be5664d11a2a57c34c86115debb828369fbe604"
+        },
+        {
+          "command": 20,
+          "sequence_sha256": "d38c14d46a2fa9d72d0ce295a7d5f5e9757475de800270e75f48dbd5621920df"
+        },
+        {
+          "command": 21,
+          "sequence_sha256": "ab377e872c0749ccbc0435aa6cc4c88ead1742e5ba0a59c19a2cf099e02495f8"
+        },
+        {
+          "command": 22,
+          "sequence_sha256": "3db90ec5a6d1c5ee43a0903e04c9a3dc6815e107e93e85dfeeaf701e3e8fad5a"
+        },
+        {
+          "command": 23,
+          "sequence_sha256": "add5a861b33ec5f510152d8aaf56d4029361922a52654666afd6fe35a48784b8"
+        },
+        {
+          "command": 24,
+          "sequence_sha256": "555c86aeb720605d4f15157d0410faed1be9ca46fcc10ef4972adaa82b62d34f"
+        },
+        {
+          "command": 25,
+          "sequence_sha256": "9edab72b39338b3ca90d91cb1c66695910ed41fde44d50dd417917efc3d40ce6"
+        },
+        {
+          "command": 26,
+          "sequence_sha256": "8ac53be065846def7ea75362042ed6f6673f4e589bedeabec89aa22ec48a93d1"
+        },
+        {
+          "command": 27,
+          "sequence_sha256": "8e1be735840c9397c3b2b4e950f5578c017fb2ac87be5438f375cc7d65abcd8c"
+        },
+        {
+          "command": 28,
+          "sequence_sha256": "94b283a4ef1aa6642e29c1b770269059ab8ed97507afb0142c9b923bfe8a3bdb"
+        },
+        {
+          "command": 29,
+          "sequence_sha256": "4b8a1fa9250bcf57484d271346d48b030995470d47e8d35b436abecac4f9ebed"
+        },
+        {
+          "command": 30,
+          "sequence_sha256": "1e8692930b12dd1172723972dd192c5f70aae4c5d042d9b3e565ab6871dace73"
+        },
+        {
+          "command": 31,
+          "sequence_sha256": "119bddc31123ae21687acf3bd5cef0d13391b941bdd9cb83b035d730c603d74f"
+        },
+        {
+          "command": 32,
+          "sequence_sha256": "5f6659cef819c37f03b0930f454245b031a3f61106b4112555d7ac9c952e83d8"
+        },
+        {
+          "command": 33,
+          "sequence_sha256": "6814aeab7494086bfc6a3c73aef4de7635cdbc70f2e07b8e46e7e10038b176c8"
+        },
+        {
+          "command": 34,
+          "sequence_sha256": "4e0dad080d8cc57a6979909f8050d5928c883ca44d82e37345de51ddb594217a"
+        },
+        {
+          "command": 35,
+          "sequence_sha256": "4c986e74f7d7ff8093d924fcf997a37b9f1fb4a8460d81e0856c95bcd83935e9"
+        },
+        {
+          "command": 36,
+          "sequence_sha256": "225498b488dff55cda3555658fc163e0d10b49473c4f56950bfd7b06129dbf0a"
+        },
+        {
+          "command": 37,
+          "sequence_sha256": "87e781f78636c98f85d706d7ac369572309786b43eb331b7bfab0d489ee34b38"
+        },
+        {
+          "command": 38,
+          "sequence_sha256": "6d1fc0d7f3318ae351074d034b27b43ec6c2c1bb78733ce8d77e47e35d2cde24"
+        },
+        {
+          "command": 39,
+          "sequence_sha256": "5555e5043eafdc07b74b6ec3565d45f926d908e2672194cc777be584762a5667"
+        }
+      ],
+      "audio_filter": "low-pass",
+      "lowpass_range": 40
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix_MusicResume.md",
+      "region": "pal",
+      "commands": [
+        {
+          "command": 1,
+          "sequence_sha256": "31b9fad8ab9636ffc71b80b0da087b17f5b2546cfe56bc3d81a38b7a9ce88e88"
+        },
+        {
+          "command": 2,
+          "sequence_sha256": "265f810b6005d0fbddf7d9e7b4c112a79013756562b595b6058a819fac6a0e4c"
+        },
+        {
+          "command": 3,
+          "sequence_sha256": "bae636f62ec1661f5d4f13dec5f0f522eb0ee4ddd5a000eeec944195ef8cb7a0"
+        },
+        {
+          "command": 4,
+          "sequence_sha256": "aa120e81093663d6ce1abf6438c3b396d78edc19028590448ffa7c3f62136287"
+        },
+        {
+          "command": 5,
+          "sequence_sha256": "4905f7481ed412e0dba8ddb4fa071e04b6239f9c6ee152a8c9aedf93b8d561ca"
+        },
+        {
+          "command": 6,
+          "sequence_sha256": "351e0a1b019a3fcc413d5bc562c2554406b6da11ee03967c31c200fa50fa3016"
+        },
+        {
+          "command": 7,
+          "sequence_sha256": "6835cbec3f005374abd3e089cfe7c7c1aef9a4b9d3fe55382b3d387a11ec9454"
+        },
+        {
+          "command": 8,
+          "sequence_sha256": "9aab288eaac96149318f16ccb228b358dcc0da2b884749d5f6868fe71380a73f"
+        },
+        {
+          "command": 9,
+          "sequence_sha256": "30ccd49da8b522befc8d306b3df9fd95594f3d1fcdd55f5c1fde11ca4514b2c0"
+        },
+        {
+          "command": 10,
+          "sequence_sha256": "66a5195353760ec877bdb24a33869e872d66b59eab2514dd72a74d1183280c64"
+        },
+        {
+          "command": 11,
+          "sequence_sha256": "e4433774ca14facc02aba0141dbb75742dbebd2a8e67160a4707bb21234dcc76"
+        },
+        {
+          "command": 12,
+          "sequence_sha256": "e63a69bb1e6004594cb0c3540e984d6da0bbd558300620ec2ce3efead46c67a7"
+        },
+        {
+          "command": 13,
+          "sequence_sha256": "ad5768310548c87a411aa996dba6f01bfb541f137cc79b5b1ff8c7b546d222d0"
+        },
+        {
+          "command": 14,
+          "sequence_sha256": "ba17e6f3b774675acd64ecc9cb6d1727e4788d0ff8eddbc2787ef6172cb59797"
+        },
+        {
+          "command": 15,
+          "sequence_sha256": "f41939fe801d4cddc4d89fe53d54ab9147c28688faa2908ee9ab5a6720b0c714"
+        },
+        {
+          "command": 16,
+          "sequence_sha256": "7c0c4697322808e36f8efe51620d803f349aa13a36065f20540b427e419da522"
+        },
+        {
+          "command": 17,
+          "sequence_sha256": "6bee5b040db00186b8d26402e4496328a66c175960f9fd303906ada9084427f0"
+        },
+        {
+          "command": 18,
+          "sequence_sha256": "c411f8707a2b0ea8c9f0de5e4a24161e79da017df44134def3b5d0ce0326f970"
+        },
+        {
+          "command": 19,
+          "sequence_sha256": "02e1f31fbc7c1a5efb78231f4be5664d11a2a57c34c86115debb828369fbe604"
+        },
+        {
+          "command": 20,
+          "sequence_sha256": "d38c14d46a2fa9d72d0ce295a7d5f5e9757475de800270e75f48dbd5621920df"
+        },
+        {
+          "command": 21,
+          "sequence_sha256": "ab377e872c0749ccbc0435aa6cc4c88ead1742e5ba0a59c19a2cf099e02495f8"
+        },
+        {
+          "command": 22,
+          "sequence_sha256": "3db90ec5a6d1c5ee43a0903e04c9a3dc6815e107e93e85dfeeaf701e3e8fad5a"
+        },
+        {
+          "command": 23,
+          "sequence_sha256": "add5a861b33ec5f510152d8aaf56d4029361922a52654666afd6fe35a48784b8"
+        },
+        {
+          "command": 24,
+          "sequence_sha256": "555c86aeb720605d4f15157d0410faed1be9ca46fcc10ef4972adaa82b62d34f"
+        },
+        {
+          "command": 25,
+          "sequence_sha256": "9edab72b39338b3ca90d91cb1c66695910ed41fde44d50dd417917efc3d40ce6"
+        },
+        {
+          "command": 26,
+          "sequence_sha256": "8ac53be065846def7ea75362042ed6f6673f4e589bedeabec89aa22ec48a93d1"
+        },
+        {
+          "command": 27,
+          "sequence_sha256": "8e1be735840c9397c3b2b4e950f5578c017fb2ac87be5438f375cc7d65abcd8c"
+        },
+        {
+          "command": 28,
+          "sequence_sha256": "94b283a4ef1aa6642e29c1b770269059ab8ed97507afb0142c9b923bfe8a3bdb"
+        },
+        {
+          "command": 29,
+          "sequence_sha256": "4b8a1fa9250bcf57484d271346d48b030995470d47e8d35b436abecac4f9ebed"
+        },
+        {
+          "command": 30,
+          "sequence_sha256": "1e8692930b12dd1172723972dd192c5f70aae4c5d042d9b3e565ab6871dace73"
+        },
+        {
+          "command": 31,
+          "sequence_sha256": "119bddc31123ae21687acf3bd5cef0d13391b941bdd9cb83b035d730c603d74f"
+        },
+        {
+          "command": 32,
+          "sequence_sha256": "5f6659cef819c37f03b0930f454245b031a3f61106b4112555d7ac9c952e83d8"
+        },
+        {
+          "command": 33,
+          "sequence_sha256": "6814aeab7494086bfc6a3c73aef4de7635cdbc70f2e07b8e46e7e10038b176c8"
+        },
+        {
+          "command": 34,
+          "sequence_sha256": "4e0dad080d8cc57a6979909f8050d5928c883ca44d82e37345de51ddb594217a"
+        },
+        {
+          "command": 35,
+          "sequence_sha256": "4c986e74f7d7ff8093d924fcf997a37b9f1fb4a8460d81e0856c95bcd83935e9"
+        },
+        {
+          "command": 36,
+          "sequence_sha256": "225498b488dff55cda3555658fc163e0d10b49473c4f56950bfd7b06129dbf0a"
+        },
+        {
+          "command": 37,
+          "sequence_sha256": "87e781f78636c98f85d706d7ac369572309786b43eb331b7bfab0d489ee34b38"
+        },
+        {
+          "command": 38,
+          "sequence_sha256": "6d1fc0d7f3318ae351074d034b27b43ec6c2c1bb78733ce8d77e47e35d2cde24"
+        },
+        {
+          "command": 39,
+          "sequence_sha256": "5555e5043eafdc07b74b6ec3565d45f926d908e2672194cc777be584762a5667"
+        }
+      ],
+      "audio_filter": "low-pass",
+      "lowpass_range": 40
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix_MusicResume.md",
+      "region": "ntsc-u",
+      "commands": [
+        {
+          "command": 1,
+          "sequence_sha256": "31b9fad8ab9636ffc71b80b0da087b17f5b2546cfe56bc3d81a38b7a9ce88e88"
+        },
+        {
+          "command": 2,
+          "sequence_sha256": "265f810b6005d0fbddf7d9e7b4c112a79013756562b595b6058a819fac6a0e4c"
+        },
+        {
+          "command": 3,
+          "sequence_sha256": "bae636f62ec1661f5d4f13dec5f0f522eb0ee4ddd5a000eeec944195ef8cb7a0"
+        },
+        {
+          "command": 4,
+          "sequence_sha256": "aa120e81093663d6ce1abf6438c3b396d78edc19028590448ffa7c3f62136287"
+        },
+        {
+          "command": 5,
+          "sequence_sha256": "4905f7481ed412e0dba8ddb4fa071e04b6239f9c6ee152a8c9aedf93b8d561ca"
+        },
+        {
+          "command": 6,
+          "sequence_sha256": "351e0a1b019a3fcc413d5bc562c2554406b6da11ee03967c31c200fa50fa3016"
+        },
+        {
+          "command": 7,
+          "sequence_sha256": "6835cbec3f005374abd3e089cfe7c7c1aef9a4b9d3fe55382b3d387a11ec9454"
+        },
+        {
+          "command": 8,
+          "sequence_sha256": "9aab288eaac96149318f16ccb228b358dcc0da2b884749d5f6868fe71380a73f"
+        },
+        {
+          "command": 9,
+          "sequence_sha256": "30ccd49da8b522befc8d306b3df9fd95594f3d1fcdd55f5c1fde11ca4514b2c0"
+        },
+        {
+          "command": 10,
+          "sequence_sha256": "66a5195353760ec877bdb24a33869e872d66b59eab2514dd72a74d1183280c64"
+        },
+        {
+          "command": 11,
+          "sequence_sha256": "e4433774ca14facc02aba0141dbb75742dbebd2a8e67160a4707bb21234dcc76"
+        },
+        {
+          "command": 12,
+          "sequence_sha256": "e63a69bb1e6004594cb0c3540e984d6da0bbd558300620ec2ce3efead46c67a7"
+        },
+        {
+          "command": 13,
+          "sequence_sha256": "ad5768310548c87a411aa996dba6f01bfb541f137cc79b5b1ff8c7b546d222d0"
+        },
+        {
+          "command": 14,
+          "sequence_sha256": "ba17e6f3b774675acd64ecc9cb6d1727e4788d0ff8eddbc2787ef6172cb59797"
+        },
+        {
+          "command": 15,
+          "sequence_sha256": "f41939fe801d4cddc4d89fe53d54ab9147c28688faa2908ee9ab5a6720b0c714"
+        },
+        {
+          "command": 16,
+          "sequence_sha256": "7c0c4697322808e36f8efe51620d803f349aa13a36065f20540b427e419da522"
+        },
+        {
+          "command": 17,
+          "sequence_sha256": "6bee5b040db00186b8d26402e4496328a66c175960f9fd303906ada9084427f0"
+        },
+        {
+          "command": 18,
+          "sequence_sha256": "c411f8707a2b0ea8c9f0de5e4a24161e79da017df44134def3b5d0ce0326f970"
+        },
+        {
+          "command": 19,
+          "sequence_sha256": "02e1f31fbc7c1a5efb78231f4be5664d11a2a57c34c86115debb828369fbe604"
+        },
+        {
+          "command": 20,
+          "sequence_sha256": "d38c14d46a2fa9d72d0ce295a7d5f5e9757475de800270e75f48dbd5621920df"
+        },
+        {
+          "command": 21,
+          "sequence_sha256": "ab377e872c0749ccbc0435aa6cc4c88ead1742e5ba0a59c19a2cf099e02495f8"
+        },
+        {
+          "command": 22,
+          "sequence_sha256": "3db90ec5a6d1c5ee43a0903e04c9a3dc6815e107e93e85dfeeaf701e3e8fad5a"
+        },
+        {
+          "command": 23,
+          "sequence_sha256": "add5a861b33ec5f510152d8aaf56d4029361922a52654666afd6fe35a48784b8"
+        },
+        {
+          "command": 24,
+          "sequence_sha256": "555c86aeb720605d4f15157d0410faed1be9ca46fcc10ef4972adaa82b62d34f"
+        },
+        {
+          "command": 25,
+          "sequence_sha256": "9edab72b39338b3ca90d91cb1c66695910ed41fde44d50dd417917efc3d40ce6"
+        },
+        {
+          "command": 26,
+          "sequence_sha256": "8ac53be065846def7ea75362042ed6f6673f4e589bedeabec89aa22ec48a93d1"
+        },
+        {
+          "command": 27,
+          "sequence_sha256": "8e1be735840c9397c3b2b4e950f5578c017fb2ac87be5438f375cc7d65abcd8c"
+        },
+        {
+          "command": 28,
+          "sequence_sha256": "94b283a4ef1aa6642e29c1b770269059ab8ed97507afb0142c9b923bfe8a3bdb"
+        },
+        {
+          "command": 29,
+          "sequence_sha256": "4b8a1fa9250bcf57484d271346d48b030995470d47e8d35b436abecac4f9ebed"
+        },
+        {
+          "command": 30,
+          "sequence_sha256": "1e8692930b12dd1172723972dd192c5f70aae4c5d042d9b3e565ab6871dace73"
+        },
+        {
+          "command": 31,
+          "sequence_sha256": "119bddc31123ae21687acf3bd5cef0d13391b941bdd9cb83b035d730c603d74f"
+        },
+        {
+          "command": 32,
+          "sequence_sha256": "5f6659cef819c37f03b0930f454245b031a3f61106b4112555d7ac9c952e83d8"
+        },
+        {
+          "command": 33,
+          "sequence_sha256": "6814aeab7494086bfc6a3c73aef4de7635cdbc70f2e07b8e46e7e10038b176c8"
+        },
+        {
+          "command": 34,
+          "sequence_sha256": "4e0dad080d8cc57a6979909f8050d5928c883ca44d82e37345de51ddb594217a"
+        },
+        {
+          "command": 35,
+          "sequence_sha256": "4c986e74f7d7ff8093d924fcf997a37b9f1fb4a8460d81e0856c95bcd83935e9"
+        },
+        {
+          "command": 36,
+          "sequence_sha256": "225498b488dff55cda3555658fc163e0d10b49473c4f56950bfd7b06129dbf0a"
+        },
+        {
+          "command": 37,
+          "sequence_sha256": "87e781f78636c98f85d706d7ac369572309786b43eb331b7bfab0d489ee34b38"
+        },
+        {
+          "command": 38,
+          "sequence_sha256": "6d1fc0d7f3318ae351074d034b27b43ec6c2c1bb78733ce8d77e47e35d2cde24"
+        },
+        {
+          "command": 39,
+          "sequence_sha256": "5555e5043eafdc07b74b6ec3565d45f926d908e2672194cc777be584762a5667"
+        }
+      ],
+      "audio_filter": "low-pass",
+      "lowpass_range": 40
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix_MusicResume.md",
+      "region": "ntsc-j",
+      "commands": [
+        {
+          "command": 1,
+          "sequence_sha256": "31b9fad8ab9636ffc71b80b0da087b17f5b2546cfe56bc3d81a38b7a9ce88e88"
+        },
+        {
+          "command": 2,
+          "sequence_sha256": "265f810b6005d0fbddf7d9e7b4c112a79013756562b595b6058a819fac6a0e4c"
+        },
+        {
+          "command": 3,
+          "sequence_sha256": "bae636f62ec1661f5d4f13dec5f0f522eb0ee4ddd5a000eeec944195ef8cb7a0"
+        },
+        {
+          "command": 4,
+          "sequence_sha256": "aa120e81093663d6ce1abf6438c3b396d78edc19028590448ffa7c3f62136287"
+        },
+        {
+          "command": 5,
+          "sequence_sha256": "4905f7481ed412e0dba8ddb4fa071e04b6239f9c6ee152a8c9aedf93b8d561ca"
+        },
+        {
+          "command": 6,
+          "sequence_sha256": "351e0a1b019a3fcc413d5bc562c2554406b6da11ee03967c31c200fa50fa3016"
+        },
+        {
+          "command": 7,
+          "sequence_sha256": "6835cbec3f005374abd3e089cfe7c7c1aef9a4b9d3fe55382b3d387a11ec9454"
+        },
+        {
+          "command": 8,
+          "sequence_sha256": "9aab288eaac96149318f16ccb228b358dcc0da2b884749d5f6868fe71380a73f"
+        },
+        {
+          "command": 9,
+          "sequence_sha256": "30ccd49da8b522befc8d306b3df9fd95594f3d1fcdd55f5c1fde11ca4514b2c0"
+        },
+        {
+          "command": 10,
+          "sequence_sha256": "66a5195353760ec877bdb24a33869e872d66b59eab2514dd72a74d1183280c64"
+        },
+        {
+          "command": 11,
+          "sequence_sha256": "e4433774ca14facc02aba0141dbb75742dbebd2a8e67160a4707bb21234dcc76"
+        },
+        {
+          "command": 12,
+          "sequence_sha256": "e63a69bb1e6004594cb0c3540e984d6da0bbd558300620ec2ce3efead46c67a7"
+        },
+        {
+          "command": 13,
+          "sequence_sha256": "ad5768310548c87a411aa996dba6f01bfb541f137cc79b5b1ff8c7b546d222d0"
+        },
+        {
+          "command": 14,
+          "sequence_sha256": "ba17e6f3b774675acd64ecc9cb6d1727e4788d0ff8eddbc2787ef6172cb59797"
+        },
+        {
+          "command": 15,
+          "sequence_sha256": "f41939fe801d4cddc4d89fe53d54ab9147c28688faa2908ee9ab5a6720b0c714"
+        },
+        {
+          "command": 16,
+          "sequence_sha256": "7c0c4697322808e36f8efe51620d803f349aa13a36065f20540b427e419da522"
+        },
+        {
+          "command": 17,
+          "sequence_sha256": "6bee5b040db00186b8d26402e4496328a66c175960f9fd303906ada9084427f0"
+        },
+        {
+          "command": 18,
+          "sequence_sha256": "c411f8707a2b0ea8c9f0de5e4a24161e79da017df44134def3b5d0ce0326f970"
+        },
+        {
+          "command": 19,
+          "sequence_sha256": "02e1f31fbc7c1a5efb78231f4be5664d11a2a57c34c86115debb828369fbe604"
+        },
+        {
+          "command": 20,
+          "sequence_sha256": "d38c14d46a2fa9d72d0ce295a7d5f5e9757475de800270e75f48dbd5621920df"
+        },
+        {
+          "command": 21,
+          "sequence_sha256": "ab377e872c0749ccbc0435aa6cc4c88ead1742e5ba0a59c19a2cf099e02495f8"
+        },
+        {
+          "command": 22,
+          "sequence_sha256": "3db90ec5a6d1c5ee43a0903e04c9a3dc6815e107e93e85dfeeaf701e3e8fad5a"
+        },
+        {
+          "command": 23,
+          "sequence_sha256": "add5a861b33ec5f510152d8aaf56d4029361922a52654666afd6fe35a48784b8"
+        },
+        {
+          "command": 24,
+          "sequence_sha256": "555c86aeb720605d4f15157d0410faed1be9ca46fcc10ef4972adaa82b62d34f"
+        },
+        {
+          "command": 25,
+          "sequence_sha256": "9edab72b39338b3ca90d91cb1c66695910ed41fde44d50dd417917efc3d40ce6"
+        },
+        {
+          "command": 26,
+          "sequence_sha256": "8ac53be065846def7ea75362042ed6f6673f4e589bedeabec89aa22ec48a93d1"
+        },
+        {
+          "command": 27,
+          "sequence_sha256": "8e1be735840c9397c3b2b4e950f5578c017fb2ac87be5438f375cc7d65abcd8c"
+        },
+        {
+          "command": 28,
+          "sequence_sha256": "94b283a4ef1aa6642e29c1b770269059ab8ed97507afb0142c9b923bfe8a3bdb"
+        },
+        {
+          "command": 29,
+          "sequence_sha256": "4b8a1fa9250bcf57484d271346d48b030995470d47e8d35b436abecac4f9ebed"
+        },
+        {
+          "command": 30,
+          "sequence_sha256": "1e8692930b12dd1172723972dd192c5f70aae4c5d042d9b3e565ab6871dace73"
+        },
+        {
+          "command": 31,
+          "sequence_sha256": "119bddc31123ae21687acf3bd5cef0d13391b941bdd9cb83b035d730c603d74f"
+        },
+        {
+          "command": 32,
+          "sequence_sha256": "5f6659cef819c37f03b0930f454245b031a3f61106b4112555d7ac9c952e83d8"
+        },
+        {
+          "command": 33,
+          "sequence_sha256": "6814aeab7494086bfc6a3c73aef4de7635cdbc70f2e07b8e46e7e10038b176c8"
+        },
+        {
+          "command": 34,
+          "sequence_sha256": "4e0dad080d8cc57a6979909f8050d5928c883ca44d82e37345de51ddb594217a"
+        },
+        {
+          "command": 35,
+          "sequence_sha256": "4c986e74f7d7ff8093d924fcf997a37b9f1fb4a8460d81e0856c95bcd83935e9"
+        },
+        {
+          "command": 36,
+          "sequence_sha256": "225498b488dff55cda3555658fc163e0d10b49473c4f56950bfd7b06129dbf0a"
+        },
+        {
+          "command": 37,
+          "sequence_sha256": "87e781f78636c98f85d706d7ac369572309786b43eb331b7bfab0d489ee34b38"
+        },
+        {
+          "command": 38,
+          "sequence_sha256": "6d1fc0d7f3318ae351074d034b27b43ec6c2c1bb78733ce8d77e47e35d2cde24"
+        },
+        {
+          "command": 39,
+          "sequence_sha256": "5555e5043eafdc07b74b6ec3565d45f926d908e2672194cc777be584762a5667"
+        }
+      ],
+      "audio_filter": "low-pass",
+      "lowpass_range": 40
+    },
+    {
       "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic.md",
       "region": "pal",
       "commands": [
@@ -1810,11 +3952,1493 @@
       ],
       "audio_filter": "low-pass",
       "lowpass_range": 40
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix.md",
+      "region": "pal",
+      "commands": [
+        {
+          "command": 1,
+          "sequence_sha256": "31b9fad8ab9636ffc71b80b0da087b17f5b2546cfe56bc3d81a38b7a9ce88e88"
+        },
+        {
+          "command": 2,
+          "sequence_sha256": "265f810b6005d0fbddf7d9e7b4c112a79013756562b595b6058a819fac6a0e4c"
+        },
+        {
+          "command": 3,
+          "sequence_sha256": "bae636f62ec1661f5d4f13dec5f0f522eb0ee4ddd5a000eeec944195ef8cb7a0"
+        },
+        {
+          "command": 4,
+          "sequence_sha256": "aa120e81093663d6ce1abf6438c3b396d78edc19028590448ffa7c3f62136287"
+        },
+        {
+          "command": 5,
+          "sequence_sha256": "4905f7481ed412e0dba8ddb4fa071e04b6239f9c6ee152a8c9aedf93b8d561ca"
+        },
+        {
+          "command": 6,
+          "sequence_sha256": "351e0a1b019a3fcc413d5bc562c2554406b6da11ee03967c31c200fa50fa3016"
+        },
+        {
+          "command": 7,
+          "sequence_sha256": "6835cbec3f005374abd3e089cfe7c7c1aef9a4b9d3fe55382b3d387a11ec9454"
+        },
+        {
+          "command": 8,
+          "sequence_sha256": "9aab288eaac96149318f16ccb228b358dcc0da2b884749d5f6868fe71380a73f"
+        },
+        {
+          "command": 9,
+          "sequence_sha256": "30ccd49da8b522befc8d306b3df9fd95594f3d1fcdd55f5c1fde11ca4514b2c0"
+        },
+        {
+          "command": 10,
+          "sequence_sha256": "66a5195353760ec877bdb24a33869e872d66b59eab2514dd72a74d1183280c64"
+        },
+        {
+          "command": 11,
+          "sequence_sha256": "e4433774ca14facc02aba0141dbb75742dbebd2a8e67160a4707bb21234dcc76"
+        },
+        {
+          "command": 12,
+          "sequence_sha256": "e63a69bb1e6004594cb0c3540e984d6da0bbd558300620ec2ce3efead46c67a7"
+        },
+        {
+          "command": 13,
+          "sequence_sha256": "ad5768310548c87a411aa996dba6f01bfb541f137cc79b5b1ff8c7b546d222d0"
+        },
+        {
+          "command": 14,
+          "sequence_sha256": "ba17e6f3b774675acd64ecc9cb6d1727e4788d0ff8eddbc2787ef6172cb59797"
+        },
+        {
+          "command": 15,
+          "sequence_sha256": "f41939fe801d4cddc4d89fe53d54ab9147c28688faa2908ee9ab5a6720b0c714"
+        },
+        {
+          "command": 16,
+          "sequence_sha256": "7c0c4697322808e36f8efe51620d803f349aa13a36065f20540b427e419da522"
+        },
+        {
+          "command": 17,
+          "sequence_sha256": "6bee5b040db00186b8d26402e4496328a66c175960f9fd303906ada9084427f0"
+        },
+        {
+          "command": 18,
+          "sequence_sha256": "c411f8707a2b0ea8c9f0de5e4a24161e79da017df44134def3b5d0ce0326f970"
+        },
+        {
+          "command": 19,
+          "sequence_sha256": "02e1f31fbc7c1a5efb78231f4be5664d11a2a57c34c86115debb828369fbe604"
+        },
+        {
+          "command": 20,
+          "sequence_sha256": "d38c14d46a2fa9d72d0ce295a7d5f5e9757475de800270e75f48dbd5621920df"
+        },
+        {
+          "command": 21,
+          "sequence_sha256": "ab377e872c0749ccbc0435aa6cc4c88ead1742e5ba0a59c19a2cf099e02495f8"
+        },
+        {
+          "command": 22,
+          "sequence_sha256": "3db90ec5a6d1c5ee43a0903e04c9a3dc6815e107e93e85dfeeaf701e3e8fad5a"
+        },
+        {
+          "command": 23,
+          "sequence_sha256": "add5a861b33ec5f510152d8aaf56d4029361922a52654666afd6fe35a48784b8"
+        },
+        {
+          "command": 24,
+          "sequence_sha256": "555c86aeb720605d4f15157d0410faed1be9ca46fcc10ef4972adaa82b62d34f"
+        },
+        {
+          "command": 25,
+          "sequence_sha256": "9edab72b39338b3ca90d91cb1c66695910ed41fde44d50dd417917efc3d40ce6"
+        },
+        {
+          "command": 26,
+          "sequence_sha256": "8ac53be065846def7ea75362042ed6f6673f4e589bedeabec89aa22ec48a93d1"
+        },
+        {
+          "command": 27,
+          "sequence_sha256": "8e1be735840c9397c3b2b4e950f5578c017fb2ac87be5438f375cc7d65abcd8c"
+        },
+        {
+          "command": 28,
+          "sequence_sha256": "94b283a4ef1aa6642e29c1b770269059ab8ed97507afb0142c9b923bfe8a3bdb"
+        },
+        {
+          "command": 29,
+          "sequence_sha256": "4b8a1fa9250bcf57484d271346d48b030995470d47e8d35b436abecac4f9ebed"
+        },
+        {
+          "command": 30,
+          "sequence_sha256": "1e8692930b12dd1172723972dd192c5f70aae4c5d042d9b3e565ab6871dace73"
+        },
+        {
+          "command": 31,
+          "sequence_sha256": "119bddc31123ae21687acf3bd5cef0d13391b941bdd9cb83b035d730c603d74f"
+        },
+        {
+          "command": 32,
+          "sequence_sha256": "5f6659cef819c37f03b0930f454245b031a3f61106b4112555d7ac9c952e83d8"
+        },
+        {
+          "command": 33,
+          "sequence_sha256": "6814aeab7494086bfc6a3c73aef4de7635cdbc70f2e07b8e46e7e10038b176c8"
+        },
+        {
+          "command": 34,
+          "sequence_sha256": "4e0dad080d8cc57a6979909f8050d5928c883ca44d82e37345de51ddb594217a"
+        },
+        {
+          "command": 35,
+          "sequence_sha256": "4c986e74f7d7ff8093d924fcf997a37b9f1fb4a8460d81e0856c95bcd83935e9"
+        },
+        {
+          "command": 36,
+          "sequence_sha256": "225498b488dff55cda3555658fc163e0d10b49473c4f56950bfd7b06129dbf0a"
+        },
+        {
+          "command": 37,
+          "sequence_sha256": "87e781f78636c98f85d706d7ac369572309786b43eb331b7bfab0d489ee34b38"
+        },
+        {
+          "command": 38,
+          "sequence_sha256": "6d1fc0d7f3318ae351074d034b27b43ec6c2c1bb78733ce8d77e47e35d2cde24"
+        },
+        {
+          "command": 39,
+          "sequence_sha256": "5555e5043eafdc07b74b6ec3565d45f926d908e2672194cc777be584762a5667"
+        }
+      ],
+      "audio_filter": "low-pass",
+      "lowpass_range": 40
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix.md",
+      "region": "ntsc-u",
+      "commands": [
+        {
+          "command": 1,
+          "sequence_sha256": "31b9fad8ab9636ffc71b80b0da087b17f5b2546cfe56bc3d81a38b7a9ce88e88"
+        },
+        {
+          "command": 2,
+          "sequence_sha256": "265f810b6005d0fbddf7d9e7b4c112a79013756562b595b6058a819fac6a0e4c"
+        },
+        {
+          "command": 3,
+          "sequence_sha256": "bae636f62ec1661f5d4f13dec5f0f522eb0ee4ddd5a000eeec944195ef8cb7a0"
+        },
+        {
+          "command": 4,
+          "sequence_sha256": "aa120e81093663d6ce1abf6438c3b396d78edc19028590448ffa7c3f62136287"
+        },
+        {
+          "command": 5,
+          "sequence_sha256": "4905f7481ed412e0dba8ddb4fa071e04b6239f9c6ee152a8c9aedf93b8d561ca"
+        },
+        {
+          "command": 6,
+          "sequence_sha256": "351e0a1b019a3fcc413d5bc562c2554406b6da11ee03967c31c200fa50fa3016"
+        },
+        {
+          "command": 7,
+          "sequence_sha256": "6835cbec3f005374abd3e089cfe7c7c1aef9a4b9d3fe55382b3d387a11ec9454"
+        },
+        {
+          "command": 8,
+          "sequence_sha256": "9aab288eaac96149318f16ccb228b358dcc0da2b884749d5f6868fe71380a73f"
+        },
+        {
+          "command": 9,
+          "sequence_sha256": "30ccd49da8b522befc8d306b3df9fd95594f3d1fcdd55f5c1fde11ca4514b2c0"
+        },
+        {
+          "command": 10,
+          "sequence_sha256": "66a5195353760ec877bdb24a33869e872d66b59eab2514dd72a74d1183280c64"
+        },
+        {
+          "command": 11,
+          "sequence_sha256": "e4433774ca14facc02aba0141dbb75742dbebd2a8e67160a4707bb21234dcc76"
+        },
+        {
+          "command": 12,
+          "sequence_sha256": "e63a69bb1e6004594cb0c3540e984d6da0bbd558300620ec2ce3efead46c67a7"
+        },
+        {
+          "command": 13,
+          "sequence_sha256": "ad5768310548c87a411aa996dba6f01bfb541f137cc79b5b1ff8c7b546d222d0"
+        },
+        {
+          "command": 14,
+          "sequence_sha256": "ba17e6f3b774675acd64ecc9cb6d1727e4788d0ff8eddbc2787ef6172cb59797"
+        },
+        {
+          "command": 15,
+          "sequence_sha256": "f41939fe801d4cddc4d89fe53d54ab9147c28688faa2908ee9ab5a6720b0c714"
+        },
+        {
+          "command": 16,
+          "sequence_sha256": "7c0c4697322808e36f8efe51620d803f349aa13a36065f20540b427e419da522"
+        },
+        {
+          "command": 17,
+          "sequence_sha256": "6bee5b040db00186b8d26402e4496328a66c175960f9fd303906ada9084427f0"
+        },
+        {
+          "command": 18,
+          "sequence_sha256": "c411f8707a2b0ea8c9f0de5e4a24161e79da017df44134def3b5d0ce0326f970"
+        },
+        {
+          "command": 19,
+          "sequence_sha256": "02e1f31fbc7c1a5efb78231f4be5664d11a2a57c34c86115debb828369fbe604"
+        },
+        {
+          "command": 20,
+          "sequence_sha256": "d38c14d46a2fa9d72d0ce295a7d5f5e9757475de800270e75f48dbd5621920df"
+        },
+        {
+          "command": 21,
+          "sequence_sha256": "ab377e872c0749ccbc0435aa6cc4c88ead1742e5ba0a59c19a2cf099e02495f8"
+        },
+        {
+          "command": 22,
+          "sequence_sha256": "3db90ec5a6d1c5ee43a0903e04c9a3dc6815e107e93e85dfeeaf701e3e8fad5a"
+        },
+        {
+          "command": 23,
+          "sequence_sha256": "add5a861b33ec5f510152d8aaf56d4029361922a52654666afd6fe35a48784b8"
+        },
+        {
+          "command": 24,
+          "sequence_sha256": "555c86aeb720605d4f15157d0410faed1be9ca46fcc10ef4972adaa82b62d34f"
+        },
+        {
+          "command": 25,
+          "sequence_sha256": "9edab72b39338b3ca90d91cb1c66695910ed41fde44d50dd417917efc3d40ce6"
+        },
+        {
+          "command": 26,
+          "sequence_sha256": "8ac53be065846def7ea75362042ed6f6673f4e589bedeabec89aa22ec48a93d1"
+        },
+        {
+          "command": 27,
+          "sequence_sha256": "8e1be735840c9397c3b2b4e950f5578c017fb2ac87be5438f375cc7d65abcd8c"
+        },
+        {
+          "command": 28,
+          "sequence_sha256": "94b283a4ef1aa6642e29c1b770269059ab8ed97507afb0142c9b923bfe8a3bdb"
+        },
+        {
+          "command": 29,
+          "sequence_sha256": "4b8a1fa9250bcf57484d271346d48b030995470d47e8d35b436abecac4f9ebed"
+        },
+        {
+          "command": 30,
+          "sequence_sha256": "1e8692930b12dd1172723972dd192c5f70aae4c5d042d9b3e565ab6871dace73"
+        },
+        {
+          "command": 31,
+          "sequence_sha256": "119bddc31123ae21687acf3bd5cef0d13391b941bdd9cb83b035d730c603d74f"
+        },
+        {
+          "command": 32,
+          "sequence_sha256": "5f6659cef819c37f03b0930f454245b031a3f61106b4112555d7ac9c952e83d8"
+        },
+        {
+          "command": 33,
+          "sequence_sha256": "6814aeab7494086bfc6a3c73aef4de7635cdbc70f2e07b8e46e7e10038b176c8"
+        },
+        {
+          "command": 34,
+          "sequence_sha256": "4e0dad080d8cc57a6979909f8050d5928c883ca44d82e37345de51ddb594217a"
+        },
+        {
+          "command": 35,
+          "sequence_sha256": "4c986e74f7d7ff8093d924fcf997a37b9f1fb4a8460d81e0856c95bcd83935e9"
+        },
+        {
+          "command": 36,
+          "sequence_sha256": "225498b488dff55cda3555658fc163e0d10b49473c4f56950bfd7b06129dbf0a"
+        },
+        {
+          "command": 37,
+          "sequence_sha256": "87e781f78636c98f85d706d7ac369572309786b43eb331b7bfab0d489ee34b38"
+        },
+        {
+          "command": 38,
+          "sequence_sha256": "6d1fc0d7f3318ae351074d034b27b43ec6c2c1bb78733ce8d77e47e35d2cde24"
+        },
+        {
+          "command": 39,
+          "sequence_sha256": "5555e5043eafdc07b74b6ec3565d45f926d908e2672194cc777be584762a5667"
+        }
+      ],
+      "audio_filter": "low-pass",
+      "lowpass_range": 40
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix.md",
+      "region": "ntsc-j",
+      "commands": [
+        {
+          "command": 1,
+          "sequence_sha256": "31b9fad8ab9636ffc71b80b0da087b17f5b2546cfe56bc3d81a38b7a9ce88e88"
+        },
+        {
+          "command": 2,
+          "sequence_sha256": "265f810b6005d0fbddf7d9e7b4c112a79013756562b595b6058a819fac6a0e4c"
+        },
+        {
+          "command": 3,
+          "sequence_sha256": "bae636f62ec1661f5d4f13dec5f0f522eb0ee4ddd5a000eeec944195ef8cb7a0"
+        },
+        {
+          "command": 4,
+          "sequence_sha256": "aa120e81093663d6ce1abf6438c3b396d78edc19028590448ffa7c3f62136287"
+        },
+        {
+          "command": 5,
+          "sequence_sha256": "4905f7481ed412e0dba8ddb4fa071e04b6239f9c6ee152a8c9aedf93b8d561ca"
+        },
+        {
+          "command": 6,
+          "sequence_sha256": "351e0a1b019a3fcc413d5bc562c2554406b6da11ee03967c31c200fa50fa3016"
+        },
+        {
+          "command": 7,
+          "sequence_sha256": "6835cbec3f005374abd3e089cfe7c7c1aef9a4b9d3fe55382b3d387a11ec9454"
+        },
+        {
+          "command": 8,
+          "sequence_sha256": "9aab288eaac96149318f16ccb228b358dcc0da2b884749d5f6868fe71380a73f"
+        },
+        {
+          "command": 9,
+          "sequence_sha256": "30ccd49da8b522befc8d306b3df9fd95594f3d1fcdd55f5c1fde11ca4514b2c0"
+        },
+        {
+          "command": 10,
+          "sequence_sha256": "66a5195353760ec877bdb24a33869e872d66b59eab2514dd72a74d1183280c64"
+        },
+        {
+          "command": 11,
+          "sequence_sha256": "e4433774ca14facc02aba0141dbb75742dbebd2a8e67160a4707bb21234dcc76"
+        },
+        {
+          "command": 12,
+          "sequence_sha256": "e63a69bb1e6004594cb0c3540e984d6da0bbd558300620ec2ce3efead46c67a7"
+        },
+        {
+          "command": 13,
+          "sequence_sha256": "ad5768310548c87a411aa996dba6f01bfb541f137cc79b5b1ff8c7b546d222d0"
+        },
+        {
+          "command": 14,
+          "sequence_sha256": "ba17e6f3b774675acd64ecc9cb6d1727e4788d0ff8eddbc2787ef6172cb59797"
+        },
+        {
+          "command": 15,
+          "sequence_sha256": "f41939fe801d4cddc4d89fe53d54ab9147c28688faa2908ee9ab5a6720b0c714"
+        },
+        {
+          "command": 16,
+          "sequence_sha256": "7c0c4697322808e36f8efe51620d803f349aa13a36065f20540b427e419da522"
+        },
+        {
+          "command": 17,
+          "sequence_sha256": "6bee5b040db00186b8d26402e4496328a66c175960f9fd303906ada9084427f0"
+        },
+        {
+          "command": 18,
+          "sequence_sha256": "c411f8707a2b0ea8c9f0de5e4a24161e79da017df44134def3b5d0ce0326f970"
+        },
+        {
+          "command": 19,
+          "sequence_sha256": "02e1f31fbc7c1a5efb78231f4be5664d11a2a57c34c86115debb828369fbe604"
+        },
+        {
+          "command": 20,
+          "sequence_sha256": "d38c14d46a2fa9d72d0ce295a7d5f5e9757475de800270e75f48dbd5621920df"
+        },
+        {
+          "command": 21,
+          "sequence_sha256": "ab377e872c0749ccbc0435aa6cc4c88ead1742e5ba0a59c19a2cf099e02495f8"
+        },
+        {
+          "command": 22,
+          "sequence_sha256": "3db90ec5a6d1c5ee43a0903e04c9a3dc6815e107e93e85dfeeaf701e3e8fad5a"
+        },
+        {
+          "command": 23,
+          "sequence_sha256": "add5a861b33ec5f510152d8aaf56d4029361922a52654666afd6fe35a48784b8"
+        },
+        {
+          "command": 24,
+          "sequence_sha256": "555c86aeb720605d4f15157d0410faed1be9ca46fcc10ef4972adaa82b62d34f"
+        },
+        {
+          "command": 25,
+          "sequence_sha256": "9edab72b39338b3ca90d91cb1c66695910ed41fde44d50dd417917efc3d40ce6"
+        },
+        {
+          "command": 26,
+          "sequence_sha256": "8ac53be065846def7ea75362042ed6f6673f4e589bedeabec89aa22ec48a93d1"
+        },
+        {
+          "command": 27,
+          "sequence_sha256": "8e1be735840c9397c3b2b4e950f5578c017fb2ac87be5438f375cc7d65abcd8c"
+        },
+        {
+          "command": 28,
+          "sequence_sha256": "94b283a4ef1aa6642e29c1b770269059ab8ed97507afb0142c9b923bfe8a3bdb"
+        },
+        {
+          "command": 29,
+          "sequence_sha256": "4b8a1fa9250bcf57484d271346d48b030995470d47e8d35b436abecac4f9ebed"
+        },
+        {
+          "command": 30,
+          "sequence_sha256": "1e8692930b12dd1172723972dd192c5f70aae4c5d042d9b3e565ab6871dace73"
+        },
+        {
+          "command": 31,
+          "sequence_sha256": "119bddc31123ae21687acf3bd5cef0d13391b941bdd9cb83b035d730c603d74f"
+        },
+        {
+          "command": 32,
+          "sequence_sha256": "5f6659cef819c37f03b0930f454245b031a3f61106b4112555d7ac9c952e83d8"
+        },
+        {
+          "command": 33,
+          "sequence_sha256": "6814aeab7494086bfc6a3c73aef4de7635cdbc70f2e07b8e46e7e10038b176c8"
+        },
+        {
+          "command": 34,
+          "sequence_sha256": "4e0dad080d8cc57a6979909f8050d5928c883ca44d82e37345de51ddb594217a"
+        },
+        {
+          "command": 35,
+          "sequence_sha256": "4c986e74f7d7ff8093d924fcf997a37b9f1fb4a8460d81e0856c95bcd83935e9"
+        },
+        {
+          "command": 36,
+          "sequence_sha256": "225498b488dff55cda3555658fc163e0d10b49473c4f56950bfd7b06129dbf0a"
+        },
+        {
+          "command": 37,
+          "sequence_sha256": "87e781f78636c98f85d706d7ac369572309786b43eb331b7bfab0d489ee34b38"
+        },
+        {
+          "command": 38,
+          "sequence_sha256": "6d1fc0d7f3318ae351074d034b27b43ec6c2c1bb78733ce8d77e47e35d2cde24"
+        },
+        {
+          "command": 39,
+          "sequence_sha256": "5555e5043eafdc07b74b6ec3565d45f926d908e2672194cc777be584762a5667"
+        }
+      ],
+      "audio_filter": "low-pass",
+      "lowpass_range": 40
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_MusicResume.md",
+      "region": "pal",
+      "commands": [
+        {
+          "command": 1,
+          "sequence_sha256": "31b9fad8ab9636ffc71b80b0da087b17f5b2546cfe56bc3d81a38b7a9ce88e88"
+        },
+        {
+          "command": 2,
+          "sequence_sha256": "265f810b6005d0fbddf7d9e7b4c112a79013756562b595b6058a819fac6a0e4c"
+        },
+        {
+          "command": 3,
+          "sequence_sha256": "bae636f62ec1661f5d4f13dec5f0f522eb0ee4ddd5a000eeec944195ef8cb7a0"
+        },
+        {
+          "command": 4,
+          "sequence_sha256": "aa120e81093663d6ce1abf6438c3b396d78edc19028590448ffa7c3f62136287"
+        },
+        {
+          "command": 5,
+          "sequence_sha256": "4905f7481ed412e0dba8ddb4fa071e04b6239f9c6ee152a8c9aedf93b8d561ca"
+        },
+        {
+          "command": 6,
+          "sequence_sha256": "351e0a1b019a3fcc413d5bc562c2554406b6da11ee03967c31c200fa50fa3016"
+        },
+        {
+          "command": 7,
+          "sequence_sha256": "6835cbec3f005374abd3e089cfe7c7c1aef9a4b9d3fe55382b3d387a11ec9454"
+        },
+        {
+          "command": 8,
+          "sequence_sha256": "9aab288eaac96149318f16ccb228b358dcc0da2b884749d5f6868fe71380a73f"
+        },
+        {
+          "command": 9,
+          "sequence_sha256": "30ccd49da8b522befc8d306b3df9fd95594f3d1fcdd55f5c1fde11ca4514b2c0"
+        },
+        {
+          "command": 10,
+          "sequence_sha256": "66a5195353760ec877bdb24a33869e872d66b59eab2514dd72a74d1183280c64"
+        },
+        {
+          "command": 11,
+          "sequence_sha256": "e4433774ca14facc02aba0141dbb75742dbebd2a8e67160a4707bb21234dcc76"
+        },
+        {
+          "command": 12,
+          "sequence_sha256": "e63a69bb1e6004594cb0c3540e984d6da0bbd558300620ec2ce3efead46c67a7"
+        },
+        {
+          "command": 13,
+          "sequence_sha256": "ad5768310548c87a411aa996dba6f01bfb541f137cc79b5b1ff8c7b546d222d0"
+        },
+        {
+          "command": 14,
+          "sequence_sha256": "ba17e6f3b774675acd64ecc9cb6d1727e4788d0ff8eddbc2787ef6172cb59797"
+        },
+        {
+          "command": 15,
+          "sequence_sha256": "f41939fe801d4cddc4d89fe53d54ab9147c28688faa2908ee9ab5a6720b0c714"
+        },
+        {
+          "command": 16,
+          "sequence_sha256": "7c0c4697322808e36f8efe51620d803f349aa13a36065f20540b427e419da522"
+        },
+        {
+          "command": 17,
+          "sequence_sha256": "6bee5b040db00186b8d26402e4496328a66c175960f9fd303906ada9084427f0"
+        },
+        {
+          "command": 18,
+          "sequence_sha256": "c411f8707a2b0ea8c9f0de5e4a24161e79da017df44134def3b5d0ce0326f970"
+        },
+        {
+          "command": 19,
+          "sequence_sha256": "02e1f31fbc7c1a5efb78231f4be5664d11a2a57c34c86115debb828369fbe604"
+        },
+        {
+          "command": 20,
+          "sequence_sha256": "d38c14d46a2fa9d72d0ce295a7d5f5e9757475de800270e75f48dbd5621920df"
+        },
+        {
+          "command": 21,
+          "sequence_sha256": "ab377e872c0749ccbc0435aa6cc4c88ead1742e5ba0a59c19a2cf099e02495f8"
+        },
+        {
+          "command": 22,
+          "sequence_sha256": "3db90ec5a6d1c5ee43a0903e04c9a3dc6815e107e93e85dfeeaf701e3e8fad5a"
+        },
+        {
+          "command": 23,
+          "sequence_sha256": "add5a861b33ec5f510152d8aaf56d4029361922a52654666afd6fe35a48784b8"
+        },
+        {
+          "command": 24,
+          "sequence_sha256": "555c86aeb720605d4f15157d0410faed1be9ca46fcc10ef4972adaa82b62d34f"
+        },
+        {
+          "command": 25,
+          "sequence_sha256": "9edab72b39338b3ca90d91cb1c66695910ed41fde44d50dd417917efc3d40ce6"
+        },
+        {
+          "command": 26,
+          "sequence_sha256": "8ac53be065846def7ea75362042ed6f6673f4e589bedeabec89aa22ec48a93d1"
+        },
+        {
+          "command": 27,
+          "sequence_sha256": "8e1be735840c9397c3b2b4e950f5578c017fb2ac87be5438f375cc7d65abcd8c"
+        },
+        {
+          "command": 28,
+          "sequence_sha256": "94b283a4ef1aa6642e29c1b770269059ab8ed97507afb0142c9b923bfe8a3bdb"
+        },
+        {
+          "command": 29,
+          "sequence_sha256": "4b8a1fa9250bcf57484d271346d48b030995470d47e8d35b436abecac4f9ebed"
+        },
+        {
+          "command": 30,
+          "sequence_sha256": "1e8692930b12dd1172723972dd192c5f70aae4c5d042d9b3e565ab6871dace73"
+        },
+        {
+          "command": 31,
+          "sequence_sha256": "119bddc31123ae21687acf3bd5cef0d13391b941bdd9cb83b035d730c603d74f"
+        },
+        {
+          "command": 32,
+          "sequence_sha256": "5f6659cef819c37f03b0930f454245b031a3f61106b4112555d7ac9c952e83d8"
+        },
+        {
+          "command": 33,
+          "sequence_sha256": "6814aeab7494086bfc6a3c73aef4de7635cdbc70f2e07b8e46e7e10038b176c8"
+        },
+        {
+          "command": 34,
+          "sequence_sha256": "4e0dad080d8cc57a6979909f8050d5928c883ca44d82e37345de51ddb594217a"
+        },
+        {
+          "command": 35,
+          "sequence_sha256": "4c986e74f7d7ff8093d924fcf997a37b9f1fb4a8460d81e0856c95bcd83935e9"
+        },
+        {
+          "command": 36,
+          "sequence_sha256": "225498b488dff55cda3555658fc163e0d10b49473c4f56950bfd7b06129dbf0a"
+        },
+        {
+          "command": 37,
+          "sequence_sha256": "87e781f78636c98f85d706d7ac369572309786b43eb331b7bfab0d489ee34b38"
+        },
+        {
+          "command": 38,
+          "sequence_sha256": "6d1fc0d7f3318ae351074d034b27b43ec6c2c1bb78733ce8d77e47e35d2cde24"
+        },
+        {
+          "command": 39,
+          "sequence_sha256": "5555e5043eafdc07b74b6ec3565d45f926d908e2672194cc777be584762a5667"
+        }
+      ],
+      "audio_filter": "low-pass",
+      "lowpass_range": 40
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_MusicResume.md",
+      "region": "ntsc-u",
+      "commands": [
+        {
+          "command": 1,
+          "sequence_sha256": "31b9fad8ab9636ffc71b80b0da087b17f5b2546cfe56bc3d81a38b7a9ce88e88"
+        },
+        {
+          "command": 2,
+          "sequence_sha256": "265f810b6005d0fbddf7d9e7b4c112a79013756562b595b6058a819fac6a0e4c"
+        },
+        {
+          "command": 3,
+          "sequence_sha256": "bae636f62ec1661f5d4f13dec5f0f522eb0ee4ddd5a000eeec944195ef8cb7a0"
+        },
+        {
+          "command": 4,
+          "sequence_sha256": "aa120e81093663d6ce1abf6438c3b396d78edc19028590448ffa7c3f62136287"
+        },
+        {
+          "command": 5,
+          "sequence_sha256": "4905f7481ed412e0dba8ddb4fa071e04b6239f9c6ee152a8c9aedf93b8d561ca"
+        },
+        {
+          "command": 6,
+          "sequence_sha256": "351e0a1b019a3fcc413d5bc562c2554406b6da11ee03967c31c200fa50fa3016"
+        },
+        {
+          "command": 7,
+          "sequence_sha256": "6835cbec3f005374abd3e089cfe7c7c1aef9a4b9d3fe55382b3d387a11ec9454"
+        },
+        {
+          "command": 8,
+          "sequence_sha256": "9aab288eaac96149318f16ccb228b358dcc0da2b884749d5f6868fe71380a73f"
+        },
+        {
+          "command": 9,
+          "sequence_sha256": "30ccd49da8b522befc8d306b3df9fd95594f3d1fcdd55f5c1fde11ca4514b2c0"
+        },
+        {
+          "command": 10,
+          "sequence_sha256": "66a5195353760ec877bdb24a33869e872d66b59eab2514dd72a74d1183280c64"
+        },
+        {
+          "command": 11,
+          "sequence_sha256": "e4433774ca14facc02aba0141dbb75742dbebd2a8e67160a4707bb21234dcc76"
+        },
+        {
+          "command": 12,
+          "sequence_sha256": "e63a69bb1e6004594cb0c3540e984d6da0bbd558300620ec2ce3efead46c67a7"
+        },
+        {
+          "command": 13,
+          "sequence_sha256": "ad5768310548c87a411aa996dba6f01bfb541f137cc79b5b1ff8c7b546d222d0"
+        },
+        {
+          "command": 14,
+          "sequence_sha256": "ba17e6f3b774675acd64ecc9cb6d1727e4788d0ff8eddbc2787ef6172cb59797"
+        },
+        {
+          "command": 15,
+          "sequence_sha256": "f41939fe801d4cddc4d89fe53d54ab9147c28688faa2908ee9ab5a6720b0c714"
+        },
+        {
+          "command": 16,
+          "sequence_sha256": "7c0c4697322808e36f8efe51620d803f349aa13a36065f20540b427e419da522"
+        },
+        {
+          "command": 17,
+          "sequence_sha256": "6bee5b040db00186b8d26402e4496328a66c175960f9fd303906ada9084427f0"
+        },
+        {
+          "command": 18,
+          "sequence_sha256": "c411f8707a2b0ea8c9f0de5e4a24161e79da017df44134def3b5d0ce0326f970"
+        },
+        {
+          "command": 19,
+          "sequence_sha256": "02e1f31fbc7c1a5efb78231f4be5664d11a2a57c34c86115debb828369fbe604"
+        },
+        {
+          "command": 20,
+          "sequence_sha256": "d38c14d46a2fa9d72d0ce295a7d5f5e9757475de800270e75f48dbd5621920df"
+        },
+        {
+          "command": 21,
+          "sequence_sha256": "ab377e872c0749ccbc0435aa6cc4c88ead1742e5ba0a59c19a2cf099e02495f8"
+        },
+        {
+          "command": 22,
+          "sequence_sha256": "3db90ec5a6d1c5ee43a0903e04c9a3dc6815e107e93e85dfeeaf701e3e8fad5a"
+        },
+        {
+          "command": 23,
+          "sequence_sha256": "add5a861b33ec5f510152d8aaf56d4029361922a52654666afd6fe35a48784b8"
+        },
+        {
+          "command": 24,
+          "sequence_sha256": "555c86aeb720605d4f15157d0410faed1be9ca46fcc10ef4972adaa82b62d34f"
+        },
+        {
+          "command": 25,
+          "sequence_sha256": "9edab72b39338b3ca90d91cb1c66695910ed41fde44d50dd417917efc3d40ce6"
+        },
+        {
+          "command": 26,
+          "sequence_sha256": "8ac53be065846def7ea75362042ed6f6673f4e589bedeabec89aa22ec48a93d1"
+        },
+        {
+          "command": 27,
+          "sequence_sha256": "8e1be735840c9397c3b2b4e950f5578c017fb2ac87be5438f375cc7d65abcd8c"
+        },
+        {
+          "command": 28,
+          "sequence_sha256": "94b283a4ef1aa6642e29c1b770269059ab8ed97507afb0142c9b923bfe8a3bdb"
+        },
+        {
+          "command": 29,
+          "sequence_sha256": "4b8a1fa9250bcf57484d271346d48b030995470d47e8d35b436abecac4f9ebed"
+        },
+        {
+          "command": 30,
+          "sequence_sha256": "1e8692930b12dd1172723972dd192c5f70aae4c5d042d9b3e565ab6871dace73"
+        },
+        {
+          "command": 31,
+          "sequence_sha256": "119bddc31123ae21687acf3bd5cef0d13391b941bdd9cb83b035d730c603d74f"
+        },
+        {
+          "command": 32,
+          "sequence_sha256": "5f6659cef819c37f03b0930f454245b031a3f61106b4112555d7ac9c952e83d8"
+        },
+        {
+          "command": 33,
+          "sequence_sha256": "6814aeab7494086bfc6a3c73aef4de7635cdbc70f2e07b8e46e7e10038b176c8"
+        },
+        {
+          "command": 34,
+          "sequence_sha256": "4e0dad080d8cc57a6979909f8050d5928c883ca44d82e37345de51ddb594217a"
+        },
+        {
+          "command": 35,
+          "sequence_sha256": "4c986e74f7d7ff8093d924fcf997a37b9f1fb4a8460d81e0856c95bcd83935e9"
+        },
+        {
+          "command": 36,
+          "sequence_sha256": "225498b488dff55cda3555658fc163e0d10b49473c4f56950bfd7b06129dbf0a"
+        },
+        {
+          "command": 37,
+          "sequence_sha256": "87e781f78636c98f85d706d7ac369572309786b43eb331b7bfab0d489ee34b38"
+        },
+        {
+          "command": 38,
+          "sequence_sha256": "6d1fc0d7f3318ae351074d034b27b43ec6c2c1bb78733ce8d77e47e35d2cde24"
+        },
+        {
+          "command": 39,
+          "sequence_sha256": "5555e5043eafdc07b74b6ec3565d45f926d908e2672194cc777be584762a5667"
+        }
+      ],
+      "audio_filter": "low-pass",
+      "lowpass_range": 40
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_MusicResume.md",
+      "region": "ntsc-j",
+      "commands": [
+        {
+          "command": 1,
+          "sequence_sha256": "31b9fad8ab9636ffc71b80b0da087b17f5b2546cfe56bc3d81a38b7a9ce88e88"
+        },
+        {
+          "command": 2,
+          "sequence_sha256": "265f810b6005d0fbddf7d9e7b4c112a79013756562b595b6058a819fac6a0e4c"
+        },
+        {
+          "command": 3,
+          "sequence_sha256": "bae636f62ec1661f5d4f13dec5f0f522eb0ee4ddd5a000eeec944195ef8cb7a0"
+        },
+        {
+          "command": 4,
+          "sequence_sha256": "aa120e81093663d6ce1abf6438c3b396d78edc19028590448ffa7c3f62136287"
+        },
+        {
+          "command": 5,
+          "sequence_sha256": "4905f7481ed412e0dba8ddb4fa071e04b6239f9c6ee152a8c9aedf93b8d561ca"
+        },
+        {
+          "command": 6,
+          "sequence_sha256": "351e0a1b019a3fcc413d5bc562c2554406b6da11ee03967c31c200fa50fa3016"
+        },
+        {
+          "command": 7,
+          "sequence_sha256": "6835cbec3f005374abd3e089cfe7c7c1aef9a4b9d3fe55382b3d387a11ec9454"
+        },
+        {
+          "command": 8,
+          "sequence_sha256": "9aab288eaac96149318f16ccb228b358dcc0da2b884749d5f6868fe71380a73f"
+        },
+        {
+          "command": 9,
+          "sequence_sha256": "30ccd49da8b522befc8d306b3df9fd95594f3d1fcdd55f5c1fde11ca4514b2c0"
+        },
+        {
+          "command": 10,
+          "sequence_sha256": "66a5195353760ec877bdb24a33869e872d66b59eab2514dd72a74d1183280c64"
+        },
+        {
+          "command": 11,
+          "sequence_sha256": "e4433774ca14facc02aba0141dbb75742dbebd2a8e67160a4707bb21234dcc76"
+        },
+        {
+          "command": 12,
+          "sequence_sha256": "e63a69bb1e6004594cb0c3540e984d6da0bbd558300620ec2ce3efead46c67a7"
+        },
+        {
+          "command": 13,
+          "sequence_sha256": "ad5768310548c87a411aa996dba6f01bfb541f137cc79b5b1ff8c7b546d222d0"
+        },
+        {
+          "command": 14,
+          "sequence_sha256": "ba17e6f3b774675acd64ecc9cb6d1727e4788d0ff8eddbc2787ef6172cb59797"
+        },
+        {
+          "command": 15,
+          "sequence_sha256": "f41939fe801d4cddc4d89fe53d54ab9147c28688faa2908ee9ab5a6720b0c714"
+        },
+        {
+          "command": 16,
+          "sequence_sha256": "7c0c4697322808e36f8efe51620d803f349aa13a36065f20540b427e419da522"
+        },
+        {
+          "command": 17,
+          "sequence_sha256": "6bee5b040db00186b8d26402e4496328a66c175960f9fd303906ada9084427f0"
+        },
+        {
+          "command": 18,
+          "sequence_sha256": "c411f8707a2b0ea8c9f0de5e4a24161e79da017df44134def3b5d0ce0326f970"
+        },
+        {
+          "command": 19,
+          "sequence_sha256": "02e1f31fbc7c1a5efb78231f4be5664d11a2a57c34c86115debb828369fbe604"
+        },
+        {
+          "command": 20,
+          "sequence_sha256": "d38c14d46a2fa9d72d0ce295a7d5f5e9757475de800270e75f48dbd5621920df"
+        },
+        {
+          "command": 21,
+          "sequence_sha256": "ab377e872c0749ccbc0435aa6cc4c88ead1742e5ba0a59c19a2cf099e02495f8"
+        },
+        {
+          "command": 22,
+          "sequence_sha256": "3db90ec5a6d1c5ee43a0903e04c9a3dc6815e107e93e85dfeeaf701e3e8fad5a"
+        },
+        {
+          "command": 23,
+          "sequence_sha256": "add5a861b33ec5f510152d8aaf56d4029361922a52654666afd6fe35a48784b8"
+        },
+        {
+          "command": 24,
+          "sequence_sha256": "555c86aeb720605d4f15157d0410faed1be9ca46fcc10ef4972adaa82b62d34f"
+        },
+        {
+          "command": 25,
+          "sequence_sha256": "9edab72b39338b3ca90d91cb1c66695910ed41fde44d50dd417917efc3d40ce6"
+        },
+        {
+          "command": 26,
+          "sequence_sha256": "8ac53be065846def7ea75362042ed6f6673f4e589bedeabec89aa22ec48a93d1"
+        },
+        {
+          "command": 27,
+          "sequence_sha256": "8e1be735840c9397c3b2b4e950f5578c017fb2ac87be5438f375cc7d65abcd8c"
+        },
+        {
+          "command": 28,
+          "sequence_sha256": "94b283a4ef1aa6642e29c1b770269059ab8ed97507afb0142c9b923bfe8a3bdb"
+        },
+        {
+          "command": 29,
+          "sequence_sha256": "4b8a1fa9250bcf57484d271346d48b030995470d47e8d35b436abecac4f9ebed"
+        },
+        {
+          "command": 30,
+          "sequence_sha256": "1e8692930b12dd1172723972dd192c5f70aae4c5d042d9b3e565ab6871dace73"
+        },
+        {
+          "command": 31,
+          "sequence_sha256": "119bddc31123ae21687acf3bd5cef0d13391b941bdd9cb83b035d730c603d74f"
+        },
+        {
+          "command": 32,
+          "sequence_sha256": "5f6659cef819c37f03b0930f454245b031a3f61106b4112555d7ac9c952e83d8"
+        },
+        {
+          "command": 33,
+          "sequence_sha256": "6814aeab7494086bfc6a3c73aef4de7635cdbc70f2e07b8e46e7e10038b176c8"
+        },
+        {
+          "command": 34,
+          "sequence_sha256": "4e0dad080d8cc57a6979909f8050d5928c883ca44d82e37345de51ddb594217a"
+        },
+        {
+          "command": 35,
+          "sequence_sha256": "4c986e74f7d7ff8093d924fcf997a37b9f1fb4a8460d81e0856c95bcd83935e9"
+        },
+        {
+          "command": 36,
+          "sequence_sha256": "225498b488dff55cda3555658fc163e0d10b49473c4f56950bfd7b06129dbf0a"
+        },
+        {
+          "command": 37,
+          "sequence_sha256": "87e781f78636c98f85d706d7ac369572309786b43eb331b7bfab0d489ee34b38"
+        },
+        {
+          "command": 38,
+          "sequence_sha256": "6d1fc0d7f3318ae351074d034b27b43ec6c2c1bb78733ce8d77e47e35d2cde24"
+        },
+        {
+          "command": 39,
+          "sequence_sha256": "5555e5043eafdc07b74b6ec3565d45f926d908e2672194cc777be584762a5667"
+        }
+      ],
+      "audio_filter": "low-pass",
+      "lowpass_range": 40
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix_MusicResume.md",
+      "region": "pal",
+      "commands": [
+        {
+          "command": 1,
+          "sequence_sha256": "31b9fad8ab9636ffc71b80b0da087b17f5b2546cfe56bc3d81a38b7a9ce88e88"
+        },
+        {
+          "command": 2,
+          "sequence_sha256": "265f810b6005d0fbddf7d9e7b4c112a79013756562b595b6058a819fac6a0e4c"
+        },
+        {
+          "command": 3,
+          "sequence_sha256": "bae636f62ec1661f5d4f13dec5f0f522eb0ee4ddd5a000eeec944195ef8cb7a0"
+        },
+        {
+          "command": 4,
+          "sequence_sha256": "aa120e81093663d6ce1abf6438c3b396d78edc19028590448ffa7c3f62136287"
+        },
+        {
+          "command": 5,
+          "sequence_sha256": "4905f7481ed412e0dba8ddb4fa071e04b6239f9c6ee152a8c9aedf93b8d561ca"
+        },
+        {
+          "command": 6,
+          "sequence_sha256": "351e0a1b019a3fcc413d5bc562c2554406b6da11ee03967c31c200fa50fa3016"
+        },
+        {
+          "command": 7,
+          "sequence_sha256": "6835cbec3f005374abd3e089cfe7c7c1aef9a4b9d3fe55382b3d387a11ec9454"
+        },
+        {
+          "command": 8,
+          "sequence_sha256": "9aab288eaac96149318f16ccb228b358dcc0da2b884749d5f6868fe71380a73f"
+        },
+        {
+          "command": 9,
+          "sequence_sha256": "30ccd49da8b522befc8d306b3df9fd95594f3d1fcdd55f5c1fde11ca4514b2c0"
+        },
+        {
+          "command": 10,
+          "sequence_sha256": "66a5195353760ec877bdb24a33869e872d66b59eab2514dd72a74d1183280c64"
+        },
+        {
+          "command": 11,
+          "sequence_sha256": "e4433774ca14facc02aba0141dbb75742dbebd2a8e67160a4707bb21234dcc76"
+        },
+        {
+          "command": 12,
+          "sequence_sha256": "e63a69bb1e6004594cb0c3540e984d6da0bbd558300620ec2ce3efead46c67a7"
+        },
+        {
+          "command": 13,
+          "sequence_sha256": "ad5768310548c87a411aa996dba6f01bfb541f137cc79b5b1ff8c7b546d222d0"
+        },
+        {
+          "command": 14,
+          "sequence_sha256": "ba17e6f3b774675acd64ecc9cb6d1727e4788d0ff8eddbc2787ef6172cb59797"
+        },
+        {
+          "command": 15,
+          "sequence_sha256": "f41939fe801d4cddc4d89fe53d54ab9147c28688faa2908ee9ab5a6720b0c714"
+        },
+        {
+          "command": 16,
+          "sequence_sha256": "7c0c4697322808e36f8efe51620d803f349aa13a36065f20540b427e419da522"
+        },
+        {
+          "command": 17,
+          "sequence_sha256": "6bee5b040db00186b8d26402e4496328a66c175960f9fd303906ada9084427f0"
+        },
+        {
+          "command": 18,
+          "sequence_sha256": "c411f8707a2b0ea8c9f0de5e4a24161e79da017df44134def3b5d0ce0326f970"
+        },
+        {
+          "command": 19,
+          "sequence_sha256": "02e1f31fbc7c1a5efb78231f4be5664d11a2a57c34c86115debb828369fbe604"
+        },
+        {
+          "command": 20,
+          "sequence_sha256": "d38c14d46a2fa9d72d0ce295a7d5f5e9757475de800270e75f48dbd5621920df"
+        },
+        {
+          "command": 21,
+          "sequence_sha256": "ab377e872c0749ccbc0435aa6cc4c88ead1742e5ba0a59c19a2cf099e02495f8"
+        },
+        {
+          "command": 22,
+          "sequence_sha256": "3db90ec5a6d1c5ee43a0903e04c9a3dc6815e107e93e85dfeeaf701e3e8fad5a"
+        },
+        {
+          "command": 23,
+          "sequence_sha256": "add5a861b33ec5f510152d8aaf56d4029361922a52654666afd6fe35a48784b8"
+        },
+        {
+          "command": 24,
+          "sequence_sha256": "555c86aeb720605d4f15157d0410faed1be9ca46fcc10ef4972adaa82b62d34f"
+        },
+        {
+          "command": 25,
+          "sequence_sha256": "9edab72b39338b3ca90d91cb1c66695910ed41fde44d50dd417917efc3d40ce6"
+        },
+        {
+          "command": 26,
+          "sequence_sha256": "8ac53be065846def7ea75362042ed6f6673f4e589bedeabec89aa22ec48a93d1"
+        },
+        {
+          "command": 27,
+          "sequence_sha256": "8e1be735840c9397c3b2b4e950f5578c017fb2ac87be5438f375cc7d65abcd8c"
+        },
+        {
+          "command": 28,
+          "sequence_sha256": "94b283a4ef1aa6642e29c1b770269059ab8ed97507afb0142c9b923bfe8a3bdb"
+        },
+        {
+          "command": 29,
+          "sequence_sha256": "4b8a1fa9250bcf57484d271346d48b030995470d47e8d35b436abecac4f9ebed"
+        },
+        {
+          "command": 30,
+          "sequence_sha256": "1e8692930b12dd1172723972dd192c5f70aae4c5d042d9b3e565ab6871dace73"
+        },
+        {
+          "command": 31,
+          "sequence_sha256": "119bddc31123ae21687acf3bd5cef0d13391b941bdd9cb83b035d730c603d74f"
+        },
+        {
+          "command": 32,
+          "sequence_sha256": "5f6659cef819c37f03b0930f454245b031a3f61106b4112555d7ac9c952e83d8"
+        },
+        {
+          "command": 33,
+          "sequence_sha256": "6814aeab7494086bfc6a3c73aef4de7635cdbc70f2e07b8e46e7e10038b176c8"
+        },
+        {
+          "command": 34,
+          "sequence_sha256": "4e0dad080d8cc57a6979909f8050d5928c883ca44d82e37345de51ddb594217a"
+        },
+        {
+          "command": 35,
+          "sequence_sha256": "4c986e74f7d7ff8093d924fcf997a37b9f1fb4a8460d81e0856c95bcd83935e9"
+        },
+        {
+          "command": 36,
+          "sequence_sha256": "225498b488dff55cda3555658fc163e0d10b49473c4f56950bfd7b06129dbf0a"
+        },
+        {
+          "command": 37,
+          "sequence_sha256": "87e781f78636c98f85d706d7ac369572309786b43eb331b7bfab0d489ee34b38"
+        },
+        {
+          "command": 38,
+          "sequence_sha256": "6d1fc0d7f3318ae351074d034b27b43ec6c2c1bb78733ce8d77e47e35d2cde24"
+        },
+        {
+          "command": 39,
+          "sequence_sha256": "5555e5043eafdc07b74b6ec3565d45f926d908e2672194cc777be584762a5667"
+        }
+      ],
+      "audio_filter": "low-pass",
+      "lowpass_range": 40
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix_MusicResume.md",
+      "region": "ntsc-u",
+      "commands": [
+        {
+          "command": 1,
+          "sequence_sha256": "31b9fad8ab9636ffc71b80b0da087b17f5b2546cfe56bc3d81a38b7a9ce88e88"
+        },
+        {
+          "command": 2,
+          "sequence_sha256": "265f810b6005d0fbddf7d9e7b4c112a79013756562b595b6058a819fac6a0e4c"
+        },
+        {
+          "command": 3,
+          "sequence_sha256": "bae636f62ec1661f5d4f13dec5f0f522eb0ee4ddd5a000eeec944195ef8cb7a0"
+        },
+        {
+          "command": 4,
+          "sequence_sha256": "aa120e81093663d6ce1abf6438c3b396d78edc19028590448ffa7c3f62136287"
+        },
+        {
+          "command": 5,
+          "sequence_sha256": "4905f7481ed412e0dba8ddb4fa071e04b6239f9c6ee152a8c9aedf93b8d561ca"
+        },
+        {
+          "command": 6,
+          "sequence_sha256": "351e0a1b019a3fcc413d5bc562c2554406b6da11ee03967c31c200fa50fa3016"
+        },
+        {
+          "command": 7,
+          "sequence_sha256": "6835cbec3f005374abd3e089cfe7c7c1aef9a4b9d3fe55382b3d387a11ec9454"
+        },
+        {
+          "command": 8,
+          "sequence_sha256": "9aab288eaac96149318f16ccb228b358dcc0da2b884749d5f6868fe71380a73f"
+        },
+        {
+          "command": 9,
+          "sequence_sha256": "30ccd49da8b522befc8d306b3df9fd95594f3d1fcdd55f5c1fde11ca4514b2c0"
+        },
+        {
+          "command": 10,
+          "sequence_sha256": "66a5195353760ec877bdb24a33869e872d66b59eab2514dd72a74d1183280c64"
+        },
+        {
+          "command": 11,
+          "sequence_sha256": "e4433774ca14facc02aba0141dbb75742dbebd2a8e67160a4707bb21234dcc76"
+        },
+        {
+          "command": 12,
+          "sequence_sha256": "e63a69bb1e6004594cb0c3540e984d6da0bbd558300620ec2ce3efead46c67a7"
+        },
+        {
+          "command": 13,
+          "sequence_sha256": "ad5768310548c87a411aa996dba6f01bfb541f137cc79b5b1ff8c7b546d222d0"
+        },
+        {
+          "command": 14,
+          "sequence_sha256": "ba17e6f3b774675acd64ecc9cb6d1727e4788d0ff8eddbc2787ef6172cb59797"
+        },
+        {
+          "command": 15,
+          "sequence_sha256": "f41939fe801d4cddc4d89fe53d54ab9147c28688faa2908ee9ab5a6720b0c714"
+        },
+        {
+          "command": 16,
+          "sequence_sha256": "7c0c4697322808e36f8efe51620d803f349aa13a36065f20540b427e419da522"
+        },
+        {
+          "command": 17,
+          "sequence_sha256": "6bee5b040db00186b8d26402e4496328a66c175960f9fd303906ada9084427f0"
+        },
+        {
+          "command": 18,
+          "sequence_sha256": "c411f8707a2b0ea8c9f0de5e4a24161e79da017df44134def3b5d0ce0326f970"
+        },
+        {
+          "command": 19,
+          "sequence_sha256": "02e1f31fbc7c1a5efb78231f4be5664d11a2a57c34c86115debb828369fbe604"
+        },
+        {
+          "command": 20,
+          "sequence_sha256": "d38c14d46a2fa9d72d0ce295a7d5f5e9757475de800270e75f48dbd5621920df"
+        },
+        {
+          "command": 21,
+          "sequence_sha256": "ab377e872c0749ccbc0435aa6cc4c88ead1742e5ba0a59c19a2cf099e02495f8"
+        },
+        {
+          "command": 22,
+          "sequence_sha256": "3db90ec5a6d1c5ee43a0903e04c9a3dc6815e107e93e85dfeeaf701e3e8fad5a"
+        },
+        {
+          "command": 23,
+          "sequence_sha256": "add5a861b33ec5f510152d8aaf56d4029361922a52654666afd6fe35a48784b8"
+        },
+        {
+          "command": 24,
+          "sequence_sha256": "555c86aeb720605d4f15157d0410faed1be9ca46fcc10ef4972adaa82b62d34f"
+        },
+        {
+          "command": 25,
+          "sequence_sha256": "9edab72b39338b3ca90d91cb1c66695910ed41fde44d50dd417917efc3d40ce6"
+        },
+        {
+          "command": 26,
+          "sequence_sha256": "8ac53be065846def7ea75362042ed6f6673f4e589bedeabec89aa22ec48a93d1"
+        },
+        {
+          "command": 27,
+          "sequence_sha256": "8e1be735840c9397c3b2b4e950f5578c017fb2ac87be5438f375cc7d65abcd8c"
+        },
+        {
+          "command": 28,
+          "sequence_sha256": "94b283a4ef1aa6642e29c1b770269059ab8ed97507afb0142c9b923bfe8a3bdb"
+        },
+        {
+          "command": 29,
+          "sequence_sha256": "4b8a1fa9250bcf57484d271346d48b030995470d47e8d35b436abecac4f9ebed"
+        },
+        {
+          "command": 30,
+          "sequence_sha256": "1e8692930b12dd1172723972dd192c5f70aae4c5d042d9b3e565ab6871dace73"
+        },
+        {
+          "command": 31,
+          "sequence_sha256": "119bddc31123ae21687acf3bd5cef0d13391b941bdd9cb83b035d730c603d74f"
+        },
+        {
+          "command": 32,
+          "sequence_sha256": "5f6659cef819c37f03b0930f454245b031a3f61106b4112555d7ac9c952e83d8"
+        },
+        {
+          "command": 33,
+          "sequence_sha256": "6814aeab7494086bfc6a3c73aef4de7635cdbc70f2e07b8e46e7e10038b176c8"
+        },
+        {
+          "command": 34,
+          "sequence_sha256": "4e0dad080d8cc57a6979909f8050d5928c883ca44d82e37345de51ddb594217a"
+        },
+        {
+          "command": 35,
+          "sequence_sha256": "4c986e74f7d7ff8093d924fcf997a37b9f1fb4a8460d81e0856c95bcd83935e9"
+        },
+        {
+          "command": 36,
+          "sequence_sha256": "225498b488dff55cda3555658fc163e0d10b49473c4f56950bfd7b06129dbf0a"
+        },
+        {
+          "command": 37,
+          "sequence_sha256": "87e781f78636c98f85d706d7ac369572309786b43eb331b7bfab0d489ee34b38"
+        },
+        {
+          "command": 38,
+          "sequence_sha256": "6d1fc0d7f3318ae351074d034b27b43ec6c2c1bb78733ce8d77e47e35d2cde24"
+        },
+        {
+          "command": 39,
+          "sequence_sha256": "5555e5043eafdc07b74b6ec3565d45f926d908e2672194cc777be584762a5667"
+        }
+      ],
+      "audio_filter": "low-pass",
+      "lowpass_range": 40
+    },
+    {
+      "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix_MusicResume.md",
+      "region": "ntsc-j",
+      "commands": [
+        {
+          "command": 1,
+          "sequence_sha256": "31b9fad8ab9636ffc71b80b0da087b17f5b2546cfe56bc3d81a38b7a9ce88e88"
+        },
+        {
+          "command": 2,
+          "sequence_sha256": "265f810b6005d0fbddf7d9e7b4c112a79013756562b595b6058a819fac6a0e4c"
+        },
+        {
+          "command": 3,
+          "sequence_sha256": "bae636f62ec1661f5d4f13dec5f0f522eb0ee4ddd5a000eeec944195ef8cb7a0"
+        },
+        {
+          "command": 4,
+          "sequence_sha256": "aa120e81093663d6ce1abf6438c3b396d78edc19028590448ffa7c3f62136287"
+        },
+        {
+          "command": 5,
+          "sequence_sha256": "4905f7481ed412e0dba8ddb4fa071e04b6239f9c6ee152a8c9aedf93b8d561ca"
+        },
+        {
+          "command": 6,
+          "sequence_sha256": "351e0a1b019a3fcc413d5bc562c2554406b6da11ee03967c31c200fa50fa3016"
+        },
+        {
+          "command": 7,
+          "sequence_sha256": "6835cbec3f005374abd3e089cfe7c7c1aef9a4b9d3fe55382b3d387a11ec9454"
+        },
+        {
+          "command": 8,
+          "sequence_sha256": "9aab288eaac96149318f16ccb228b358dcc0da2b884749d5f6868fe71380a73f"
+        },
+        {
+          "command": 9,
+          "sequence_sha256": "30ccd49da8b522befc8d306b3df9fd95594f3d1fcdd55f5c1fde11ca4514b2c0"
+        },
+        {
+          "command": 10,
+          "sequence_sha256": "66a5195353760ec877bdb24a33869e872d66b59eab2514dd72a74d1183280c64"
+        },
+        {
+          "command": 11,
+          "sequence_sha256": "e4433774ca14facc02aba0141dbb75742dbebd2a8e67160a4707bb21234dcc76"
+        },
+        {
+          "command": 12,
+          "sequence_sha256": "e63a69bb1e6004594cb0c3540e984d6da0bbd558300620ec2ce3efead46c67a7"
+        },
+        {
+          "command": 13,
+          "sequence_sha256": "ad5768310548c87a411aa996dba6f01bfb541f137cc79b5b1ff8c7b546d222d0"
+        },
+        {
+          "command": 14,
+          "sequence_sha256": "ba17e6f3b774675acd64ecc9cb6d1727e4788d0ff8eddbc2787ef6172cb59797"
+        },
+        {
+          "command": 15,
+          "sequence_sha256": "f41939fe801d4cddc4d89fe53d54ab9147c28688faa2908ee9ab5a6720b0c714"
+        },
+        {
+          "command": 16,
+          "sequence_sha256": "7c0c4697322808e36f8efe51620d803f349aa13a36065f20540b427e419da522"
+        },
+        {
+          "command": 17,
+          "sequence_sha256": "6bee5b040db00186b8d26402e4496328a66c175960f9fd303906ada9084427f0"
+        },
+        {
+          "command": 18,
+          "sequence_sha256": "c411f8707a2b0ea8c9f0de5e4a24161e79da017df44134def3b5d0ce0326f970"
+        },
+        {
+          "command": 19,
+          "sequence_sha256": "02e1f31fbc7c1a5efb78231f4be5664d11a2a57c34c86115debb828369fbe604"
+        },
+        {
+          "command": 20,
+          "sequence_sha256": "d38c14d46a2fa9d72d0ce295a7d5f5e9757475de800270e75f48dbd5621920df"
+        },
+        {
+          "command": 21,
+          "sequence_sha256": "ab377e872c0749ccbc0435aa6cc4c88ead1742e5ba0a59c19a2cf099e02495f8"
+        },
+        {
+          "command": 22,
+          "sequence_sha256": "3db90ec5a6d1c5ee43a0903e04c9a3dc6815e107e93e85dfeeaf701e3e8fad5a"
+        },
+        {
+          "command": 23,
+          "sequence_sha256": "add5a861b33ec5f510152d8aaf56d4029361922a52654666afd6fe35a48784b8"
+        },
+        {
+          "command": 24,
+          "sequence_sha256": "555c86aeb720605d4f15157d0410faed1be9ca46fcc10ef4972adaa82b62d34f"
+        },
+        {
+          "command": 25,
+          "sequence_sha256": "9edab72b39338b3ca90d91cb1c66695910ed41fde44d50dd417917efc3d40ce6"
+        },
+        {
+          "command": 26,
+          "sequence_sha256": "8ac53be065846def7ea75362042ed6f6673f4e589bedeabec89aa22ec48a93d1"
+        },
+        {
+          "command": 27,
+          "sequence_sha256": "8e1be735840c9397c3b2b4e950f5578c017fb2ac87be5438f375cc7d65abcd8c"
+        },
+        {
+          "command": 28,
+          "sequence_sha256": "94b283a4ef1aa6642e29c1b770269059ab8ed97507afb0142c9b923bfe8a3bdb"
+        },
+        {
+          "command": 29,
+          "sequence_sha256": "4b8a1fa9250bcf57484d271346d48b030995470d47e8d35b436abecac4f9ebed"
+        },
+        {
+          "command": 30,
+          "sequence_sha256": "1e8692930b12dd1172723972dd192c5f70aae4c5d042d9b3e565ab6871dace73"
+        },
+        {
+          "command": 31,
+          "sequence_sha256": "119bddc31123ae21687acf3bd5cef0d13391b941bdd9cb83b035d730c603d74f"
+        },
+        {
+          "command": 32,
+          "sequence_sha256": "5f6659cef819c37f03b0930f454245b031a3f61106b4112555d7ac9c952e83d8"
+        },
+        {
+          "command": 33,
+          "sequence_sha256": "6814aeab7494086bfc6a3c73aef4de7635cdbc70f2e07b8e46e7e10038b176c8"
+        },
+        {
+          "command": 34,
+          "sequence_sha256": "4e0dad080d8cc57a6979909f8050d5928c883ca44d82e37345de51ddb594217a"
+        },
+        {
+          "command": 35,
+          "sequence_sha256": "4c986e74f7d7ff8093d924fcf997a37b9f1fb4a8460d81e0856c95bcd83935e9"
+        },
+        {
+          "command": 36,
+          "sequence_sha256": "225498b488dff55cda3555658fc163e0d10b49473c4f56950bfd7b06129dbf0a"
+        },
+        {
+          "command": 37,
+          "sequence_sha256": "87e781f78636c98f85d706d7ac369572309786b43eb331b7bfab0d489ee34b38"
+        },
+        {
+          "command": 38,
+          "sequence_sha256": "6d1fc0d7f3318ae351074d034b27b43ec6c2c1bb78733ce8d77e47e35d2cde24"
+        },
+        {
+          "command": 39,
+          "sequence_sha256": "5555e5043eafdc07b74b6ec3565d45f926d908e2672194cc777be584762a5667"
+        }
+      ],
+      "audio_filter": "low-pass",
+      "lowpass_range": 40
     }
   ],
   "rom_sha256": {
     "Tatsujin_PAL-to-NTSC_GameOnly.md": "d62721426d2f3558774a1f53f59730db7d6e8af4a839bb7a636f5aed6ef276dd",
-    "Tatsujin_PAL-to-NTSC_GameAndMusic.md": "30ca33843a23f9cc605a412e61279aa07070e3ab2e8926430680dd59ae294c45"
+    "Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix.md": "66d514fec320dde1d7d19fc6c8beecbd60d3e7a9e9122d7f42d7cd860c1cc13c",
+    "Tatsujin_PAL-to-NTSC_GameOnly_MusicResume.md": "391255db735a536f94baac21ffed7a0d8882d50aa9f3fc17321919d2cbd5cd38",
+    "Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix_MusicResume.md": "05c061c3a6879f95707c1c11caf61cf72b4dbc81daedd05d1e8b0613f449a9c7",
+    "Tatsujin_PAL-to-NTSC_GameAndMusic.md": "30ca33843a23f9cc605a412e61279aa07070e3ab2e8926430680dd59ae294c45",
+    "Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix.md": "d30f498ca31b1d01afe6bb96e07f64ac5e972886af72e193306837e2b75ae1d3",
+    "Tatsujin_PAL-to-NTSC_GameAndMusic_MusicResume.md": "6abbc374720ae6ae5f3b7268c5164935397f5112fd6d2dd613909bfbdb24b77c",
+    "Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix_MusicResume.md": "c1b14ab0a7abb2cb1e5fce7f99e6404f266a819608a57a6260b96ef116a2d619"
   },
   "ntsc_gameplay_and_video_unchanged": true,
   "all_39_sound_commands_match_at_each_six_updates": true,
@@ -1827,13 +5451,743 @@
       "byte_for_byte_match": true
     },
     {
+      "patch": "Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix.ips",
+      "rom": "Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix.md",
+      "rom_sha256": "66d514fec320dde1d7d19fc6c8beecbd60d3e7a9e9122d7f42d7cd860c1cc13c",
+      "ips_sha256": "cb2962a4d1d709a68f4a2e56334023d3310a24a9572a26241d62d83f7c858709",
+      "byte_for_byte_match": true
+    },
+    {
+      "patch": "Tatsujin_PAL-to-NTSC_GameOnly_MusicResume.ips",
+      "rom": "Tatsujin_PAL-to-NTSC_GameOnly_MusicResume.md",
+      "rom_sha256": "391255db735a536f94baac21ffed7a0d8882d50aa9f3fc17321919d2cbd5cd38",
+      "ips_sha256": "04cd9c3aff359f5fd5853886063fc34bb6e2f1816aee44caec1ce56359a664ce",
+      "byte_for_byte_match": true
+    },
+    {
+      "patch": "Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix_MusicResume.ips",
+      "rom": "Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix_MusicResume.md",
+      "rom_sha256": "05c061c3a6879f95707c1c11caf61cf72b4dbc81daedd05d1e8b0613f449a9c7",
+      "ips_sha256": "373ca9c64ac92df9ac0a6795451d988dca6651fd0f3942285ac4892d2c83283d",
+      "byte_for_byte_match": true
+    },
+    {
       "patch": "Tatsujin_PAL-to-NTSC_GameAndMusic.ips",
       "rom": "Tatsujin_PAL-to-NTSC_GameAndMusic.md",
       "rom_sha256": "30ca33843a23f9cc605a412e61279aa07070e3ab2e8926430680dd59ae294c45",
       "ips_sha256": "b7a8a2f3be9a5977884c1a41956a7c825e9585e218fc52a10c607ac67b19a100",
       "byte_for_byte_match": true
+    },
+    {
+      "patch": "Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix.ips",
+      "rom": "Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix.md",
+      "rom_sha256": "d30f498ca31b1d01afe6bb96e07f64ac5e972886af72e193306837e2b75ae1d3",
+      "ips_sha256": "9f219c321ae452e8b786bc38508625a4b7d56ba568411c176425e58072611a03",
+      "byte_for_byte_match": true
+    },
+    {
+      "patch": "Tatsujin_PAL-to-NTSC_GameAndMusic_MusicResume.ips",
+      "rom": "Tatsujin_PAL-to-NTSC_GameAndMusic_MusicResume.md",
+      "rom_sha256": "6abbc374720ae6ae5f3b7268c5164935397f5112fd6d2dd613909bfbdb24b77c",
+      "ips_sha256": "0d3c65030a5ef558c99752299e251e5e59f8228cbfe8ff0e2fec6425366aa3ce",
+      "byte_for_byte_match": true
+    },
+    {
+      "patch": "Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix_MusicResume.ips",
+      "rom": "Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix_MusicResume.md",
+      "rom_sha256": "c1b14ab0a7abb2cb1e5fce7f99e6404f266a819608a57a6260b96ef116a2d619",
+      "ips_sha256": "af5bda8ba9dc28f4962783f6fd7e7c50156bc47d9f9cd9b2197ba7ccd9584d91",
+      "byte_for_byte_match": true
     }
   ],
+  "optional_fixes": {
+    "rom_sha256": {
+      "Tatsujin_PAL-to-NTSC_GameOnly.md": "d62721426d2f3558774a1f53f59730db7d6e8af4a839bb7a636f5aed6ef276dd",
+      "Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix.md": "66d514fec320dde1d7d19fc6c8beecbd60d3e7a9e9122d7f42d7cd860c1cc13c",
+      "Tatsujin_PAL-to-NTSC_GameOnly_MusicResume.md": "391255db735a536f94baac21ffed7a0d8882d50aa9f3fc17321919d2cbd5cd38",
+      "Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix_MusicResume.md": "05c061c3a6879f95707c1c11caf61cf72b4dbc81daedd05d1e8b0613f449a9c7",
+      "Tatsujin_PAL-to-NTSC_GameAndMusic.md": "30ca33843a23f9cc605a412e61279aa07070e3ab2e8926430680dd59ae294c45",
+      "Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix.md": "d30f498ca31b1d01afe6bb96e07f64ac5e972886af72e193306837e2b75ae1d3",
+      "Tatsujin_PAL-to-NTSC_GameAndMusic_MusicResume.md": "6abbc374720ae6ae5f3b7268c5164935397f5112fd6d2dd613909bfbdb24b77c",
+      "Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix_MusicResume.md": "c1b14ab0a7abb2cb1e5fce7f99e6404f266a819608a57a6260b96ef116a2d619"
+    },
+    "cases": [
+      {
+        "kind": "bomb",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly.md",
+        "region": "pal",
+        "paused_damage_after_120_frames": 2304,
+        "small_enemy_status": "0xc000",
+        "bullet_status": "0xc000",
+        "resume_and_three_pause_cycles": "PASS"
+      },
+      {
+        "kind": "bomb",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly.md",
+        "region": "ntsc-u",
+        "paused_damage_after_120_frames": 1920,
+        "small_enemy_status": "0xc000",
+        "bullet_status": "0xc000",
+        "resume_and_three_pause_cycles": "PASS"
+      },
+      {
+        "kind": "bomb",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly.md",
+        "region": "ntsc-j",
+        "paused_damage_after_120_frames": 1920,
+        "small_enemy_status": "0xc000",
+        "bullet_status": "0xc000",
+        "resume_and_three_pause_cycles": "PASS"
+      },
+      {
+        "kind": "bomb",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix.md",
+        "region": "pal",
+        "paused_damage_after_120_frames": 0,
+        "small_enemy_status": "0x8000",
+        "bullet_status": "0x8000",
+        "resume_and_three_pause_cycles": "PASS"
+      },
+      {
+        "kind": "bomb",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix.md",
+        "region": "ntsc-u",
+        "paused_damage_after_120_frames": 0,
+        "small_enemy_status": "0x8000",
+        "bullet_status": "0x8000",
+        "resume_and_three_pause_cycles": "PASS"
+      },
+      {
+        "kind": "bomb",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix.md",
+        "region": "ntsc-j",
+        "paused_damage_after_120_frames": 0,
+        "small_enemy_status": "0x8000",
+        "bullet_status": "0x8000",
+        "resume_and_three_pause_cycles": "PASS"
+      },
+      {
+        "kind": "bomb",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_MusicResume.md",
+        "region": "pal",
+        "paused_damage_after_120_frames": 2304,
+        "small_enemy_status": "0xc000",
+        "bullet_status": "0xc000",
+        "resume_and_three_pause_cycles": "PASS"
+      },
+      {
+        "kind": "resume",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_MusicResume.md",
+        "region": "pal",
+        "continuation_frames": 24,
+        "cycles": [
+          {
+            "hold_frames": 90,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "hold_frames": 660,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "hold_frames": 180,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "bomb",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_MusicResume.md",
+        "region": "ntsc-u",
+        "paused_damage_after_120_frames": 1920,
+        "small_enemy_status": "0xc000",
+        "bullet_status": "0xc000",
+        "resume_and_three_pause_cycles": "PASS"
+      },
+      {
+        "kind": "resume",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_MusicResume.md",
+        "region": "ntsc-u",
+        "continuation_frames": 24,
+        "cycles": [
+          {
+            "hold_frames": 90,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "hold_frames": 660,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "hold_frames": 180,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "bomb",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_MusicResume.md",
+        "region": "ntsc-j",
+        "paused_damage_after_120_frames": 1920,
+        "small_enemy_status": "0xc000",
+        "bullet_status": "0xc000",
+        "resume_and_three_pause_cycles": "PASS"
+      },
+      {
+        "kind": "resume",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_MusicResume.md",
+        "region": "ntsc-j",
+        "continuation_frames": 24,
+        "cycles": [
+          {
+            "hold_frames": 90,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "hold_frames": 660,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "hold_frames": 180,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "bomb",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix_MusicResume.md",
+        "region": "pal",
+        "paused_damage_after_120_frames": 0,
+        "small_enemy_status": "0x8000",
+        "bullet_status": "0x8000",
+        "resume_and_three_pause_cycles": "PASS"
+      },
+      {
+        "kind": "resume",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix_MusicResume.md",
+        "region": "pal",
+        "continuation_frames": 24,
+        "cycles": [
+          {
+            "hold_frames": 90,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "hold_frames": 660,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "hold_frames": 180,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "bomb",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix_MusicResume.md",
+        "region": "ntsc-u",
+        "paused_damage_after_120_frames": 0,
+        "small_enemy_status": "0x8000",
+        "bullet_status": "0x8000",
+        "resume_and_three_pause_cycles": "PASS"
+      },
+      {
+        "kind": "resume",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix_MusicResume.md",
+        "region": "ntsc-u",
+        "continuation_frames": 24,
+        "cycles": [
+          {
+            "hold_frames": 90,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "hold_frames": 660,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "hold_frames": 180,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "bomb",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix_MusicResume.md",
+        "region": "ntsc-j",
+        "paused_damage_after_120_frames": 0,
+        "small_enemy_status": "0x8000",
+        "bullet_status": "0x8000",
+        "resume_and_three_pause_cycles": "PASS"
+      },
+      {
+        "kind": "resume",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameOnly_BombPauseFix_MusicResume.md",
+        "region": "ntsc-j",
+        "continuation_frames": 24,
+        "cycles": [
+          {
+            "hold_frames": 90,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "hold_frames": 660,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "hold_frames": 180,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "bomb",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic.md",
+        "region": "pal",
+        "paused_damage_after_120_frames": 2304,
+        "small_enemy_status": "0xc000",
+        "bullet_status": "0xc000",
+        "resume_and_three_pause_cycles": "PASS"
+      },
+      {
+        "kind": "bomb",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic.md",
+        "region": "ntsc-u",
+        "paused_damage_after_120_frames": 1920,
+        "small_enemy_status": "0xc000",
+        "bullet_status": "0xc000",
+        "resume_and_three_pause_cycles": "PASS"
+      },
+      {
+        "kind": "bomb",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic.md",
+        "region": "ntsc-j",
+        "paused_damage_after_120_frames": 1920,
+        "small_enemy_status": "0xc000",
+        "bullet_status": "0xc000",
+        "resume_and_three_pause_cycles": "PASS"
+      },
+      {
+        "kind": "bomb",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix.md",
+        "region": "pal",
+        "paused_damage_after_120_frames": 0,
+        "small_enemy_status": "0x8000",
+        "bullet_status": "0x8000",
+        "resume_and_three_pause_cycles": "PASS"
+      },
+      {
+        "kind": "bomb",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix.md",
+        "region": "ntsc-u",
+        "paused_damage_after_120_frames": 0,
+        "small_enemy_status": "0x8000",
+        "bullet_status": "0x8000",
+        "resume_and_three_pause_cycles": "PASS"
+      },
+      {
+        "kind": "bomb",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix.md",
+        "region": "ntsc-j",
+        "paused_damage_after_120_frames": 0,
+        "small_enemy_status": "0x8000",
+        "bullet_status": "0x8000",
+        "resume_and_three_pause_cycles": "PASS"
+      },
+      {
+        "kind": "bomb",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_MusicResume.md",
+        "region": "pal",
+        "paused_damage_after_120_frames": 2304,
+        "small_enemy_status": "0xc000",
+        "bullet_status": "0xc000",
+        "resume_and_three_pause_cycles": "PASS"
+      },
+      {
+        "kind": "resume",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_MusicResume.md",
+        "region": "pal",
+        "continuation_frames": 24,
+        "cycles": [
+          {
+            "hold_frames": 90,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "hold_frames": 660,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "hold_frames": 180,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "bomb",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_MusicResume.md",
+        "region": "ntsc-u",
+        "paused_damage_after_120_frames": 1920,
+        "small_enemy_status": "0xc000",
+        "bullet_status": "0xc000",
+        "resume_and_three_pause_cycles": "PASS"
+      },
+      {
+        "kind": "resume",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_MusicResume.md",
+        "region": "ntsc-u",
+        "continuation_frames": 24,
+        "cycles": [
+          {
+            "hold_frames": 90,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "hold_frames": 660,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "hold_frames": 180,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "bomb",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_MusicResume.md",
+        "region": "ntsc-j",
+        "paused_damage_after_120_frames": 1920,
+        "small_enemy_status": "0xc000",
+        "bullet_status": "0xc000",
+        "resume_and_three_pause_cycles": "PASS"
+      },
+      {
+        "kind": "resume",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_MusicResume.md",
+        "region": "ntsc-j",
+        "continuation_frames": 24,
+        "cycles": [
+          {
+            "hold_frames": 90,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "hold_frames": 660,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "hold_frames": 180,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "bomb",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix_MusicResume.md",
+        "region": "pal",
+        "paused_damage_after_120_frames": 0,
+        "small_enemy_status": "0x8000",
+        "bullet_status": "0x8000",
+        "resume_and_three_pause_cycles": "PASS"
+      },
+      {
+        "kind": "resume",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix_MusicResume.md",
+        "region": "pal",
+        "continuation_frames": 24,
+        "cycles": [
+          {
+            "hold_frames": 90,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "hold_frames": 660,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "hold_frames": 180,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "bomb",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix_MusicResume.md",
+        "region": "ntsc-u",
+        "paused_damage_after_120_frames": 0,
+        "small_enemy_status": "0x8000",
+        "bullet_status": "0x8000",
+        "resume_and_three_pause_cycles": "PASS"
+      },
+      {
+        "kind": "resume",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix_MusicResume.md",
+        "region": "ntsc-u",
+        "continuation_frames": 24,
+        "cycles": [
+          {
+            "hold_frames": 90,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "hold_frames": 660,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "hold_frames": 180,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "bomb",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix_MusicResume.md",
+        "region": "ntsc-j",
+        "paused_damage_after_120_frames": 0,
+        "small_enemy_status": "0x8000",
+        "bullet_status": "0x8000",
+        "resume_and_three_pause_cycles": "PASS"
+      },
+      {
+        "kind": "resume",
+        "file": "output/reverse/Tatsujin_PAL-to-NTSC_GameAndMusic_BombPauseFix_MusicResume.md",
+        "region": "ntsc-j",
+        "continuation_frames": 24,
+        "cycles": [
+          {
+            "hold_frames": 90,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "hold_frames": 660,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "hold_frames": 180,
+            "sequencer_frozen": true,
+            "resume_preserves_position": true,
+            "continuation_matches_short_pause": true,
+            "paused_ac_rms": [
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      }
+    ],
+    "audio_filter": "low-pass",
+    "lowpass_range": 40
+  },
   "logical_update_comparison": [
     {
       "updates": 120,
@@ -1907,5 +6261,6 @@
         "pause": 0
       }
     }
-  ]
+  ],
+  "core_sha256": "f99759ecb5cb39a16698434a532f0b950fdc6241d6ae30bdbf776ce0d3352756"
 }
