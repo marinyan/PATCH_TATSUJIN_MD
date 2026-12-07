@@ -1,6 +1,6 @@
 # チェックサム一覧
 
-8種類とも未修正ROMへ1本だけ適用します。出力ROMは1 MiBです。
+10種類とも未修正ROMへ1本だけ適用します。出力ROMは1 MiBです。
 
 ## Tatsujin_MusicOnly.ips
 
@@ -49,3 +49,15 @@
 - IPS SHA-256：`cda142392ec57127b2fd12ab7d7b6b288a0e138edb354c28f3ea3e3ba3098e7e`
 - 適用後ROM SHA-256：`f2645b60ec8ce41077190b034f97f180b4d67c5fef70dcd0eca14cc13bde3808`
 - ROMチェックサム：`0x5542`
+
+## Tatsujin_PAL-to-NTSC_GameOnly.ips
+
+- IPS SHA-256：`5032ea9b8d9bccff84f11e9f84791450e88b52737e55f6657024de25c122cfe7`
+- 適用後ROM SHA-256：`d62721426d2f3558774a1f53f59730db7d6e8af4a839bb7a636f5aed6ef276dd`
+- ROMチェックサム：`0x7d64`
+
+## Tatsujin_PAL-to-NTSC_GameAndMusic.ips
+
+- IPS SHA-256：`b7a8a2f3be9a5977884c1a41956a7c825e9585e218fc52a10c607ac67b19a100`
+- 適用後ROM SHA-256：`30ca33843a23f9cc605a412e61279aa07070e3ab2e8926430680dd59ae294c45`
+- ROMチェックサム：`0x2962`
